@@ -15,6 +15,7 @@
 **Criterio de aceptación 3**: Dado que el pago ha sido registrado con éxito, cuando el apoderado consulte su estado de cuenta, entonces el sistema debe reflejar el nuevo saldo y marcar los meses correspondientes como "Pagados" en tiempo real.
 
 **_Importancia HU_**: Esta HU es crítica porque transforma el sistema de una simple libreta de notas a una herramienta de automatización financiera, reduce el error humano en el cobro y permite al tesorero gestionar la morosidad de forma inteligente, aplicando los pagos a los meses que corresponden por antigüedad.
+
 --- 
 
 ### HU-02: Consulta de Estado Familiar
