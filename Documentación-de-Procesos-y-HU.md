@@ -2,7 +2,7 @@
 
 ## 1. Historias de Usuario (HU)
 
-### HU-01: Gestión de Cobros
+### HU001: Gestión de Cobros
 
 **Yo como**: Tesorero de Grupo. \
 **Quiero**: Que el sistema asigne automáticamente las cuotas mensuales y me permita registrar pagos basados en los comprobantes recibidos. \
@@ -18,7 +18,7 @@
 
 --- 
 
-### HU-02: Consulta de Estado Familiar
+### HU002: Consulta de Estado Familiar
 
 **Yo como**: Apoderado. \
 **Quiero**: Visualizar el desglose de deudas pendientes de mis beneficiarios asociados. \
@@ -32,7 +32,7 @@
 
 ---
 
-### HU-03: Acceso a Información de Beneficiarios
+### HU003: Acceso a Información de Beneficiarios
 
 **Yo como**: Dirigente de Unidad. \
 **Quiero**: Consultar la ficha médica y/o datos de los beneficiarios de mi unidad. \
