@@ -4,17 +4,17 @@
 
 ### HU-01: Gestión de Cobros
 
-Yo como: Tesorero de Grupo. \
-Quiero: Que el sistema asigne automáticamente las cuotas mensuales y me permita registrar pagos basados en los comprobantes recibidos. \
-Para: Eliminar la carga manual de cobros recurrentes y asegurar que el saldo de cada beneficiario esté siempre actualizado de forma fidedigna.
+**Yo como**: Tesorero de Grupo. \
+**Quiero**: Que el sistema asigne automáticamente las cuotas mensuales y me permita registrar pagos basados en los comprobantes recibidos. \
+**Para**: Eliminar la carga manual de cobros recurrentes y asegurar que el saldo de cada beneficiario esté siempre actualizado de forma fidedigna.
 
-Criterio de aceptación 1: Dado que es el primer día de cada mes, cuando el sistema ejecuta su proceso programado, entonces se debe crear automáticamente una entidad Deuda con el monto de la "Cuota Mensual" para todos los beneficiarios activos del grupo.
+**Criterio de aceptación 1**: Dado que es el primer día de cada mes, cuando el sistema ejecuta su proceso programado, entonces se debe crear automáticamente una entidad Deuda con el monto de la "Cuota Mensual" para todos los beneficiarios activos del grupo.
 
-Criterio de aceptación 2: Dado que he recibido un comprobante de pago vía correo electrónico, cuando ingreso al perfil del beneficiario en el sistema y registro el monto pagado, entonces el sistema debe descontar o eliminar las deudas más antiguas (meses vencidos) hasta agotar el saldo ingresado.
+**Criterio de aceptación 2**: Dado que he recibido un comprobante de pago vía correo electrónico, cuando ingreso al perfil del beneficiario en el sistema y registro el monto pagado, entonces el sistema debe descontar o eliminar las deudas más antiguas (meses vencidos) hasta agotar el saldo ingresado.
 
-Criterio de aceptación 3: Dado que el pago ha sido registrado con éxito, cuando el apoderado consulte su estado de cuenta, entonces el sistema debe reflejar el nuevo saldo y marcar los meses correspondientes como "Pagados" en tiempo real.
+**Criterio de aceptación 3**: Dado que el pago ha sido registrado con éxito, cuando el apoderado consulte su estado de cuenta, entonces el sistema debe reflejar el nuevo saldo y marcar los meses correspondientes como "Pagados" en tiempo real.
 
-Importancia HU: Esta HU es crítica porque transforma el sistema de una simple libreta de notas a una herramienta de automatización financiera, reduce el error humano en el cobro y permite al tesorero gestionar la morosidad de forma inteligente, aplicando los pagos a los meses que corresponden por antigüedad.
+**_Importancia HU_**: Esta HU es crítica porque transforma el sistema de una simple libreta de notas a una herramienta de automatización financiera, reduce el error humano en el cobro y permite al tesorero gestionar la morosidad de forma inteligente, aplicando los pagos a los meses que corresponden por antigüedad.
 --- 
 
 ### HU-02: Consulta de Estado Familiar
