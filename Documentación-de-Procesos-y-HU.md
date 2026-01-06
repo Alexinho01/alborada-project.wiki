@@ -6,7 +6,7 @@
 
 Yo como: Tesorero de Grupo. \
 Quiero: Que el sistema asigne automáticamente las cuotas mensuales y me permita registrar pagos basados en los comprobantes recibidos. \
-Para: Eliminar la carga manual de cobros recurrentes y asegurar que el saldo de cada beneficiario esté siempre actualizado de forma fidedigna.\
+Para: Eliminar la carga manual de cobros recurrentes y asegurar que el saldo de cada beneficiario esté siempre actualizado de forma fidedigna.
 
 Criterio de aceptación 1: Dado que es el primer día de cada mes, cuando el sistema ejecuta su proceso programado, entonces se debe crear automáticamente una entidad Deuda con el monto de la "Cuota Mensual" para todos los beneficiarios activos del grupo.
 
