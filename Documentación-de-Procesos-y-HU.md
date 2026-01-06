@@ -21,7 +21,7 @@ Importancia HU: Esta HU es crítica porque transforma el sistema de una simple l
 
 **Yo como**: Apoderado. \
 **Quiero**: Visualizar el desglose de deudas pendientes de mis beneficiarios asociados. \
-**Para**: Conocer mis compromisos financieros y recibir información relevante de la unidad de forma oportuna.\
+**Para**: Conocer mis compromisos financieros y recibir información relevante de la unidad de forma oportuna.
 
 **Criterio de aceptación 1**: Dado que he iniciado sesión en la plataforma, cuando accedo al módulo de consulta, entonces el sistema debe filtrar y mostrar únicamente la información vinculada a mis beneficiarios directos.
 
@@ -35,7 +35,7 @@ Importancia HU: Esta HU es crítica porque transforma el sistema de una simple l
 
 **Yo como**: Dirigente de Unidad. \
 **Quiero**: Consultar la ficha médica y/o datos de los beneficiarios de mi unidad. \
-**Para**: Tener acceso inmediato a información, que resulte útil en ese momento (numero de participantes, inscritos, pagos, etc).\
+**Para**: Tener acceso inmediato a información, que resulte útil en ese momento (numero de participantes, inscritos, pagos, etc).
 
 **Criterio de aceptación 1**: Dado que tengo el rol de dirigente asignado a una unidad específica, cuando ingreso al perfil de un scout de mi sección, entonces el sistema debe permitir la visualización de su ficha médica, autorizaciones y pagos.
 
