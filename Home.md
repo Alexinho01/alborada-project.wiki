@@ -5,6 +5,6 @@ Este proyecto/aplicación está pensado para organizaciones que deban tener regi
 También en general este proyecto se realizara de la manera mas ordenada posible para que cualquier colaborador pueda ayudar con todo el contexto necesario.
 
 ---
-1. [Diagrama de Contexto](#)
+1. [Diagrama de Contexto](https://github.com/Alexinho01/alborada-project/wiki/Contexto-del-Proyecto#11-diagrama-de-contexto-y-actores-relevantes)
 2. [Modelo de Dominio](#)
 
