@@ -51,5 +51,57 @@ Responsable de la plataforma, se encarga de la integridad, seguridad y disponibi
 
 
 ## 1.2 Modelo de Dominio
+```mermaid
+classDiagram
+    class Unidad {
+        nombre
+        fondosDisponibles
+    }
 
+    class Beneficiario {
+        nombre
+        rut
+        fechaNacimiento
+    }
 
+    class FichaMedica {
+        grupoSanguineo
+        alergias
+        autorizacionFirmada
+    }
+
+    class Deuda {
+        monto
+        motivo
+        estado
+    }
+
+    class Pago {
+        fecha
+        montoInformado
+        estaValidado
+    }
+
+    class Apoderado {
+        nombre
+        telefono
+    }
+
+    class Tesorero {
+        nombre
+    }
+
+    class Dirigente {
+        nombre
+    }
+
+    Unidad "1" -- "1..*" Beneficiario : contiene
+    Apoderado "1" -- "1..*" Beneficiario : es-responsable-de
+    Dirigente "1..*" -- "1" Unidad : gestiona
+    Beneficiario "1" -- "1" FichaMedica : posee
+    Beneficiario "1" -- "0..*" Deuda : contrae
+    Deuda "1" -- "0..1" Pago : se-cancela-con
+    Tesorero "1" -- "*" Deuda : supervisa
+```
+
+Este modelo representación gráfica que interpreta la lógica del grupo, este modelo sirve para visualizar y comprender cómo interactúan los elementos significativos antes de la implementación. Se trata de un mapa de contexto que organiza el sistema en torno a la gestión de las Unidades y la protección de datos sensibles de los Beneficiarios (como su Ficha Médica), vinculándolos con un flujo financiero transparente donde se registran Deudas y se validan Pagos bajo la supervisión de roles específicos como el Tesorero, el Dirigente y el Apoderado.
