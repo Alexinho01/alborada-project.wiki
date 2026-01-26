@@ -50,7 +50,7 @@ Responsable de la plataforma, se encarga de la integridad, seguridad y disponibi
 - Accesos: Control total sobre la infraestructura del sistema y gestión de roles.
 
 
-## 1.2 Modelo de Dominio
+## 1.3 Modelo de Dominio
 ```mermaid
 classDiagram
     direction TB
@@ -76,3 +76,9 @@ classDiagram
 ```
 
 Este modelo representación gráfica que interpreta la lógica del grupo, este modelo sirve para visualizar y comprender cómo interactúan los elementos significativos antes de la implementación. Se trata de un mapa de contexto que organiza el sistema en torno a la gestión de las Unidades y la protección de datos sensibles de los Beneficiarios (como su Ficha Médica), vinculándolos con un flujo financiero transparente donde se registran Deudas y se validan Pagos bajo la supervisión de roles específicos como el Tesorero, el Dirigente y el Apoderado.
+
+## 1.3 Modelo de Datos
+![alt](https://github.com/Alexinho01/alborada-project/blob/master/docs/db-schema-v1.png)
+
+
+
