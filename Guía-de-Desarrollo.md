@@ -45,6 +45,8 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `POST /api/valores/credencial` | Proponer una corrección de la credencial | Administrador | HU023 |
 | `POST /api/valores/{id}/confirmar` | Confirmar esa corrección | Tesorero y Responsable de Grupo | HU023 |
 | `GET /api/beneficiarios` | Ver los beneficiarios que permite el rol | Con sesión | HU002 |
+| `GET /api/beneficiarios/{id}` | Ver los datos y apoderados de un beneficiario | Según el rol | HU003 |
+| `GET /api/unidades` | Ver la lista de unidades | Con sesión | HU014 |
 | `GET /api/beneficiarios/{id}/deudas` | Ver las deudas de un beneficiario | Según el rol, salvo Asistente de Unidad | HU002 |
 | `GET /api/atrasados` | Ver quién tiene deudas atrasadas | Tesorero, administrador, responsables y Asistente de Grupo | HU021 |
 | `POST /api/cobros` | Cobrar a una unidad o a todo el grupo | Tesorero y administrador | HU005 |
