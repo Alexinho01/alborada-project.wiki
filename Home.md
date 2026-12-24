@@ -40,6 +40,6 @@ El sistema se construye por etapas. En cada una se hace primero el backend y des
 | 4 | Receso, retiro y cambio de unidad | Por crear | Pendiente |
 | 5 | Vista del dirigente y ficha médica | HU003 | Pendiente |
 | 6 | Dinero de la unidad y rendiciones | Por crear | Pendiente |
-| 7 | Eventos y noticias | HU025 | Noticias se adelanta y se hace después de las vistas del apoderado. |
+| 7 | Eventos y noticias | HU025 | Noticias se adelantó: backend listo, pantallas en desarrollo. |
 
 El pago en línea (HU004) se hará al final, cuando el grupo elija la pasarela.

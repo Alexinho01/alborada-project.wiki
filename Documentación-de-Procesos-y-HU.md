@@ -28,7 +28,7 @@
 | **HU022** | Corrección de Cobros Extraordinarios | Corregir o anular un cobro hecho a una unidad o al grupo. | `In progress` | [#22](https://github.com/Alexinho01/alborada-project/issues/22) |
 | **HU023** | Cambio de la Credencial Fuera de Abril | El administrador propone el valor y lo confirman el Tesorero y el Responsable de Grupo. | `In progress` | [#23](https://github.com/Alexinho01/alborada-project/issues/23) |
 | **HU024** | Inicio, Pagos y Perfil del Apoderado | Ver en una sola parte si está al día, qué debe y qué pagó. | `In progress` | [#24](https://github.com/Alexinho01/alborada-project/issues/24) |
-| **HU025** | Noticias del Grupo y las Unidades | Informar a las familias de una unidad o de todo el grupo. | `Ready` | [#25](https://github.com/Alexinho01/alborada-project/issues/25) |
+| **HU025** | Noticias del Grupo y las Unidades | Informar a las familias de una unidad o de todo el grupo. | `In progress` | [#25](https://github.com/Alexinho01/alborada-project/issues/25) |
 
 
 ## 2. Diagramas de Secuencia
