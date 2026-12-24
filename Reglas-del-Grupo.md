@@ -76,7 +76,7 @@ El sistema todavía no los considera \*.
 - Lo obligatorio va directo al grupo. Se paga igual, aunque no se venda.
 - Un beneficio puede no tener obligatorias. En ese caso nadie queda debiendo y todo lo vendido va al saldo de cada beneficiario.
 - Lo que se vende de más queda como saldo a favor del beneficiario, sin descontar el costo.
-- El saldo sirve para pagar cuotas, campamentos o eventos, y se puede guardar para el año siguiente.
+- El saldo sirve para pagar cuotas, la credencial, campamentos o eventos, y se puede guardar para el año siguiente.
 - El saldo también puede pagar deudas de un hermano \*.
 - Lo que se gasta en hacer el beneficio se anota como gasto.
 - Si el beneficiario se retira, su saldo queda para el grupo.
