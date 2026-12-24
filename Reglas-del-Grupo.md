@@ -19,7 +19,8 @@ Es el nombre que el grupo le da a la inscripción o registro anual. La exige la 
 
 - Valor: $14.500.
 - Quién la paga: beneficiarios, dirigentes y guiadoras. También los apoderados que indique el tesorero.
-- El dinero de la credencial es para la Asociación. No queda en el grupo ni se reparte a las unidades.
+- El dinero de la credencial es para la Asociación. El apoderado le paga al tesorero, y el tesorero le paga a la Asociación en un solo pago como grupo.
+- Ese dinero no queda en el grupo ni se reparte a las unidades.
 - Se paga una vez por temporada. La temporada va de abril a enero.
 - Cuándo se crea: en abril, con el precio de toda la temporada. Se puede pagar hasta el 31 de enero.
 - Desde el 1 de febrero, la que no se pagó queda vencida. Ya no se puede pagar ni se suma a la deuda.
@@ -76,8 +77,21 @@ El sistema todavía no los considera \*.
 - Un pago es de una sola persona. Dos hermanos son dos pagos.
 - Un pago con error se anula, no se borra. Queda guardado quién lo anuló, cuándo y por qué, y sus deudas vuelven a quedar pendientes.
 - Para anular un pago antiguo se anulan primero los de meses más nuevos \*.
+- El pago de una credencial se puede anular solo hasta el 31 de enero, mientras dura su temporada.
 
-### 2.1 Estados de una deuda
+### 2.1 A dónde va el dinero
+
+```mermaid
+graph LR
+    A[Apoderado] -- "Cuota y credencial" --> T[Tesorero]
+    T -- "Credenciales, en un solo pago" --> S[Asociación]
+    T -- "Cuotas" --> R{Reparto}
+    R --> F[Formación]
+    R --> U[Unidad]
+    R --> G[Grupo]
+```
+
+### 2.2 Estados de una deuda
 
 ```mermaid
 stateDiagram-v2
