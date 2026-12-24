@@ -224,7 +224,7 @@ graph TD
 
 ``` mermaid
 graph TD
-    A[El dirigente compra con su dinero] --> B[Sube la compra con su comprobante y motivo]
+    A[El dirigente compra con su dinero] --> B[Sube la compra con su boleta y motivo]
     B --> C[El sistema junta las compras del mes de la unidad]
     C --> D{"¿El tesorero del grupo la acepta?"}
     D -- "Sí" --> E[Se suma a la transferencia del mes]
