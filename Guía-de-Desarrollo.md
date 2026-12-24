@@ -45,6 +45,11 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `GET /api/beneficiarios/{id}/deudas` | Ver las deudas de un beneficiario | Según el rol, salvo Asistente de Unidad | HU002 |
 | `GET /api/atrasados` | Ver quién tiene deudas atrasadas | Tesorero, administrador, responsables y Asistente de Grupo | HU021 |
 | `POST /api/cobros` | Cobrar a una unidad o a todo el grupo | Tesorero y administrador | HU005 |
+| `GET /api/cobros` | Ver los cobros extraordinarios y cuántos los pagaron | Tesorero y administrador | HU022 |
+| `PUT /api/cobros/{id}` | Corregir un cobro completo | Tesorero y administrador | HU022 |
+| `POST /api/cobros/{id}/anular` | Anular un cobro completo con su motivo | Tesorero y administrador | HU022 |
+| `POST /api/credenciales/{deudaId}/anular` | Anular una credencial agregada por error | Tesorero y administrador | HU022 |
+| `GET /api/mis-deudas` | Ver la credencial propia | Con sesión | HU017 |
 | `GET /api/credenciales` | Ver las credenciales de dirigentes y apoderados | Tesorero y administrador | HU017 |
 | `POST /api/credenciales` | Agregar una credencial | Tesorero y administrador | HU017 |
 | `GET /api/pagos` | Ver el historial de pagos | Tesorero y administrador | HU018 |
