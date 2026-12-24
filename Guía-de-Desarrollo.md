@@ -40,7 +40,10 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `POST /api/beneficiarios/inscribir` | Inscribir con su apoderado | Dirigentes y administrador | HU014 |
 | `POST /api/beneficiarios/{id}/apoderados` | Agregar al segundo apoderado | Dirigentes de la unidad y administrador | HU015 |
 | `DELETE /api/beneficiarios/{id}/apoderados/{apoderadoId}` | Quitar a un apoderado | Dirigentes de la unidad y administrador | HU015 |
-| `GET` y `POST /api/valores` | Ver y cambiar valores | Tesorero y administrador | HU020 |
+| `GET /api/valores` | Ver los valores y las propuestas | Tesorero, administrador y Responsable de Grupo | HU020 |
+| `POST /api/valores` | Cambiar un valor | Tesorero y administrador | HU020 |
+| `POST /api/valores/credencial` | Proponer una corrección de la credencial | Administrador | HU023 |
+| `POST /api/valores/{id}/confirmar` | Confirmar esa corrección | Tesorero y Responsable de Grupo | HU023 |
 | `GET /api/beneficiarios` | Ver los beneficiarios que permite el rol | Con sesión | HU002 |
 | `GET /api/beneficiarios/{id}/deudas` | Ver las deudas de un beneficiario | Según el rol, salvo Asistente de Unidad | HU002 |
 | `GET /api/atrasados` | Ver quién tiene deudas atrasadas | Tesorero, administrador, responsables y Asistente de Grupo | HU021 |

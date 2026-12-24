@@ -100,6 +100,7 @@ erDiagram
     cobros |o--o{ deudas : agrupa
     unidades |o--o{ cobros : "recibe cobro"
     usuarios ||--o{ pagos : registra
+    usuarios |o--o{ valores : "propone y confirma"
     usuarios ||--o{ enlaces_acceso : recibe
     usuarios |o--o{ registro_cambios : genera
 
@@ -161,6 +162,9 @@ erDiagram
         varchar tipo
         numeric monto
         date desde
+        bigint propuesto_por FK
+        bigint confirmado_tesorero FK
+        bigint confirmado_responsable FK
     }
     enlaces_acceso {
         bigint id PK
