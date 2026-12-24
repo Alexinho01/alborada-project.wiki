@@ -21,8 +21,8 @@
 | **HU015** | Segundo Apoderado | Agregar o quitar un segundo apoderado. | `In progress` | [#15](https://github.com/Alexinho01/alborada-project/issues/15) |
 | **HU016** | Edición de Cuentas | Corregir datos, cambiar roles o desactivar una cuenta. | `Backlog` | [#16](https://github.com/Alexinho01/alborada-project/issues/16) |
 | **HU017** | Creación de Cuotas y Credencial | El sistema crea las cuotas de cada mes y la credencial de cada año. | `In progress` | [#17](https://github.com/Alexinho01/alborada-project/issues/17) |
-| **HU018** | Registro de Pagos | El tesorero marca lo que recibió y el sistema suma. | `Backlog` | [#18](https://github.com/Alexinho01/alborada-project/issues/18) |
-| **HU019** | Anulación de Pagos | Corregir un pago mal registrado sin borrarlo. | `Backlog` | [#19](https://github.com/Alexinho01/alborada-project/issues/19) |
+| **HU018** | Registro de Pagos | El tesorero marca lo que recibió y el sistema suma. | `In progress` | [#18](https://github.com/Alexinho01/alborada-project/issues/18) |
+| **HU019** | Anulación de Pagos | Corregir un pago mal registrado sin borrarlo. | `In progress` | [#19](https://github.com/Alexinho01/alborada-project/issues/19) |
 | **HU020** | Valores del Año | Cambiar el valor de la cuota y la credencial. | `In progress` | [#20](https://github.com/Alexinho01/alborada-project/issues/20) |
 | **HU021** | Lista de Atrasados | Quién debe y cuánto, según el rol. | `Backlog` | [#21](https://github.com/Alexinho01/alborada-project/issues/21) |
 
