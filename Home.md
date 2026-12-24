@@ -39,7 +39,7 @@ El sistema se construye por etapas. En cada una se hace primero el backend y des
 | 3 | Cuotas, credencial, pagos y atrasados | HU001, HU002, HU005, HU017 a HU024, HU026 a HU028 | Backend listo. Pantallas del apoderado y del tesorero en revisión. Faltan las de dirigentes. |
 | 4 | Receso, retiro y cambio de unidad | Por crear | Pendiente |
 | 5 | Vista del dirigente y ficha médica | HU003 | Pendiente |
-| 6 | Dinero de la unidad y rendiciones | Por crear | Pendiente |
+| 6 | Dinero de la unidad, beneficios y rendiciones | HU029 a HU031 | Beneficios en diseño. Rendiciones pendientes. |
 | 7 | Eventos y noticias | HU025 | Noticias se adelantó: backend y pantallas listos, en revisión. |
 
 El pago en línea (HU004) se hará al final, cuando el grupo elija la pasarela.

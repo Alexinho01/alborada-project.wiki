@@ -60,6 +60,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D31** | El saldo de la unidad se calcula con lo pagado y se acumula \*. | La unidad cuenta solo con dinero que existe. |
 | **D32** | Las compras del mes de una unidad se juntan en una sola rendición y se devuelven a su tesorero de unidad. | El tesorero del grupo hace una sola transferencia por unidad. |
 | **D56** | Las cuotas se reparten en tercios entre grupo, formación y unidad \*. | Es lo que se hizo en 2025. |
+| **D58** | Lo que un beneficiario vende de más en un beneficio queda como saldo suyo, separado del dinero del grupo. | Ese dinero es para sus propios pagos y se guarda de un año a otro. |
 | **D48** | El dinero de la credencial se cuenta aparte. | Es de la Asociación. Sumarlo mostraría un saldo que el grupo no puede gastar. |
 
 ## 5. Noticias

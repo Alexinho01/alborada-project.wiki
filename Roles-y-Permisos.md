@@ -25,6 +25,8 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Cambiar valores y crear cobros | Sí | Sí | No | No | No | No |
 | Cambiar el valor de la credencial fuera de abril | Sí | Sí | No | No | No | No |
 | Ver la planilla y el reparto de las cuotas | Sí | Sí | No | No | No | No |
+| Crear beneficios y anotar ventas | Sí | Sí | No | No | No | No |
+| Ver el saldo de un beneficiario | Sí | Sí | No | No | No | Los de sus beneficiarios |
 | Registrar y anular pagos | Sí | Sí | No | No | No | No |
 | Ver deudas | Todas | Todas | Todas | Su unidad | Solo la credencial | Las de sus beneficiarios |
 | Ver su propia credencial | Sí | Sí | Sí | Sí | Sí | Sí |
