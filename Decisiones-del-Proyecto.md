@@ -47,6 +47,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D44** | Un cobro extraordinario se corrige o se anula completo. | El tesorero arregla el error una vez y no familia por familia. |
 | **D45** | Las deudas de un cobro extraordinario se unen en la tabla `cobros`. | Permite corregirlas todas a la vez. |
 | **D46** | Cambiar la credencial fuera de abril necesita la confirmación del Tesorero y del Responsable de Grupo. | La pagan casi todos, y una sola persona no debe cambiar su valor a mitad de temporada. |
+| **D47** | La credencial que no se pagó en su temporada vence y no se arrastra. | Vale por un año. Pagarla después de la temporada no sirve, y en abril comienza otra. |
 
 ## 4. Receso y dinero de la unidad
 

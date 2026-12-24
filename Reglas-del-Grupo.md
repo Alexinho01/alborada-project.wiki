@@ -15,13 +15,16 @@ Estas reglas explican cómo funciona el grupo y cómo las aplica el sistema.
 
 ### 1.2 Credencial
 
-Es el nombre que el grupo le da a la inscripción o registro anual.
+Es el nombre que el grupo le da a la inscripción o registro anual. La exige la Asociación de Guías y Scouts de Chile.
 
 - Valor: $14.500.
 - Quién la paga: beneficiarios, dirigentes y guiadoras. También los apoderados que indique el tesorero.
-- Cuándo se crea: en abril. Se puede pagar hasta el 31 de enero.
+- Se paga una vez por temporada. La temporada va de abril a enero.
+- Cuándo se crea: en abril, con el precio de toda la temporada. Se puede pagar hasta el 31 de enero.
+- Desde el 1 de febrero, la que no se pagó queda vencida. Ya no se puede pagar ni se suma a la deuda.
+- En abril se crea la de la temporada nueva. La anterior no se arrastra.
 - Siempre se paga completa, también si la persona entra en enero \*.
-- Es requisito para participar en actividades. El sistema muestra quién no la tiene pagada, pero no bloquea a nadie.
+- Una persona activa sin la credencial pagada no puede participar en campamentos ni actividades. El sistema muestra quién no la tiene, y los dirigentes aplican la regla.
 - Deber la credencial no impide pagar cuotas.
 - Si se agrega por error a un apoderado, se anula con un motivo.
 - Cada dirigente o apoderado puede ver la suya.
@@ -81,12 +84,14 @@ stateDiagram-v2
     Pagada --> Pendiente: se anula el pago
     Pendiente --> Perdonada: la persona queda en receso o retiro
     Pendiente --> Anulada: se anula el cobro extraordinario
+    Pendiente --> Vencida: la credencial no se pagó hasta el 31 de enero
     Pagada --> [*]
+    Vencida --> [*]
     Perdonada --> [*]
     Anulada --> [*]
 ```
 
-Una deuda atrasada es una deuda pendiente que pasó su plazo.
+Una deuda atrasada es una cuota o un cobro extraordinario pendiente que pasó su plazo. Se puede pagar tarde. La credencial no se atrasa, vence.
 
 ## 3. Beneficiarios y apoderados
 
