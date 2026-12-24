@@ -42,6 +42,9 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `DELETE /api/beneficiarios/{id}/apoderados/{apoderadoId}` | Quitar a un apoderado | Dirigentes de la unidad y administrador | HU015 |
 | `GET` y `POST /api/valores` | Ver y cambiar valores | Tesorero y administrador | HU020 |
 | `POST /api/credenciales` | Agregar una credencial | Tesorero y administrador | HU017 |
+| `GET /api/pagos` | Ver el historial de pagos | Tesorero y administrador | HU018 |
+| `POST /api/pagos` | Registrar un pago | Tesorero y administrador | HU018 |
+| `POST /api/pagos/{id}/anular` | Anular un pago con su motivo | Tesorero y administrador | HU019 |
 
 Después de entrar o salir, el frontend debe llamar a `GET /api/sesion` antes de enviar otro cambio. Esa llamada renueva la protección CSRF. Sin ella, el servidor responde 403.
 

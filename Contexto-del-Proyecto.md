@@ -97,6 +97,7 @@ erDiagram
     beneficiarios |o--o{ deudas : debe
     usuarios |o--o{ deudas : "debe credencial"
     pagos |o--o{ deudas : cancela
+    usuarios ||--o{ pagos : registra
     usuarios ||--o{ enlaces_acceso : recibe
     usuarios |o--o{ registro_cambios : genera
 
@@ -139,6 +140,11 @@ erDiagram
         bigint id PK
         timestamp fecha
         numeric monto
+        varchar medio
+        bigint registrado_por FK
+        bigint anulado_por FK
+        timestamp anulado_fecha
+        text anulado_motivo
     }
     valores {
         bigint id PK

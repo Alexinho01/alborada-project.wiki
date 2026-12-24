@@ -5,10 +5,10 @@
 | ID | Título | Descripción| Estado | Link |
 | :--- | :--- | :--- | :--- | :--- |
 | **HU001** | Gestión de Cobros | Generación automática de deudas mensuales. Se divide en HU017 a HU021. | `In progress` | [#1](https://github.com/Alexinho01/alborada-project/issues/1) |
-| **HU002** | Estado de Deuda | Consulta de Estado Beneficiario/a | `Backlog` | [#2](https://github.com/Alexinho01/alborada-project/issues/2) |
+| **HU002** | Estado de Deuda | Consulta de Estado Beneficiario/a | `In progress` | [#2](https://github.com/Alexinho01/alborada-project/issues/2) |
 | **HU003** | Acceso a Información | Acceso a Información de Beneficiarios | `Backlog` | [#3](https://github.com/Alexinho01/alborada-project/issues/3) |
 | **HU004** | Pago de deudas | Pago de deudas asociadas a beneficiario | `Backlog` | [#4](https://github.com/Alexinho01/alborada-project/issues/4) |
-| **HU005** | Creación Masiva de Deudas | El tesorero cobra a una unidad o a todo el grupo. | `Backlog` | [#5](https://github.com/Alexinho01/alborada-project/issues/5) |
+| **HU005** | Creación Masiva de Deudas | El tesorero cobra a una unidad o a todo el grupo. | `In progress` | [#5](https://github.com/Alexinho01/alborada-project/issues/5) |
 | **HU006** | Acceso al Sistema | Cada persona entra con su cuenta y ve lo de su rol. Se divide en HU007 a HU012 y HU016. | `In progress` | [#6](https://github.com/Alexinho01/alborada-project/issues/6) |
 | **HU007** | Creación de Cuentas | El administrador crea las cuentas y envía el enlace. | `In progress` | [#7](https://github.com/Alexinho01/alborada-project/issues/7) |
 | **HU008** | Creación y Recuperación de Contraseña | Cada persona define su contraseña con un enlace. | `In progress` | [#8](https://github.com/Alexinho01/alborada-project/issues/8) |
@@ -24,7 +24,7 @@
 | **HU018** | Registro de Pagos | El tesorero marca lo que recibió y el sistema suma. | `In progress` | [#18](https://github.com/Alexinho01/alborada-project/issues/18) |
 | **HU019** | Anulación de Pagos | Corregir un pago mal registrado sin borrarlo. | `In progress` | [#19](https://github.com/Alexinho01/alborada-project/issues/19) |
 | **HU020** | Valores del Año | Cambiar el valor de la cuota y la credencial. | `In progress` | [#20](https://github.com/Alexinho01/alborada-project/issues/20) |
-| **HU021** | Lista de Atrasados | Quién debe y cuánto, según el rol. | `Backlog` | [#21](https://github.com/Alexinho01/alborada-project/issues/21) |
+| **HU021** | Lista de Atrasados | Quién debe y cuánto, según el rol. | `In progress` | [#21](https://github.com/Alexinho01/alborada-project/issues/21) |
 
 
 ## 2. Diagramas de Secuencia
