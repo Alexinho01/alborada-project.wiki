@@ -152,10 +152,12 @@ Lo que ya se pagó se queda en la unidad anterior.
 - Cada cuota se reparte entre formación, unidad y grupo. Los porcentajes están por definir \*.
 - El saldo de la unidad se calcula con lo pagado \*.
 - Lo que no se gasta se acumula \*.
-- El dirigente compra con su dinero y sube cada compra con su comprobante y un motivo breve.
-- El sistema junta las compras del mes en una sola rendición. El tesorero acepta o rechaza cada compra y transfiere el total aceptado.
+- Cualquier dirigente de la unidad compra con su dinero y sube cada compra con su comprobante y un motivo breve.
+- El sistema junta las compras del mes de toda la unidad en una sola rendición. El tesorero del grupo acepta o rechaza cada compra.
+- El total aceptado se devuelve en una sola transferencia al tesorero de unidad, y el tesorero del grupo la registra. Cada unidad define quién es su tesorero de unidad.
 - Hay una semana para rendir el mes anterior. Lo que se rinde después no se considera.
-- Para gastar más que el saldo, se hace una solicitud al tesorero.
+- Para gastar más que el saldo, la unidad hace una solicitud al tesorero.
+- El tesorero anota los gastos que se pagan con el dinero del grupo y de formación.
 
 ## 7. Acciones delicadas
 

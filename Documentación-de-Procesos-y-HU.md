@@ -225,10 +225,12 @@ graph TD
 ``` mermaid
 graph TD
     A[El dirigente compra con su dinero] --> B[Sube la compra con su comprobante y motivo]
-    B --> C[El sistema junta las compras del mes]
-    C --> D{"¿El tesorero la acepta?"}
+    B --> C[El sistema junta las compras del mes de la unidad]
+    C --> D{"¿El tesorero del grupo la acepta?"}
     D -- "Sí" --> E[Se suma a la transferencia del mes]
     D -- No --> F[No se devuelve]
+    E --> G[El tesorero del grupo transfiere al tesorero de unidad]
+    G --> H[Registra la transferencia y se descuenta del saldo de la unidad]
 ```
 
 ### 3.9 Publicación de una Noticia (HU025)

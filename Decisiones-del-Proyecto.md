@@ -58,7 +58,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D29** | El receso cuenta desde la fecha pedida, aunque se confirme después. | El apoderado no paga por la demora. |
 | **D30** | En un receso se perdonan las cuotas pendientes, pero no la credencial \*. | La persona deja de participar, pero su registro anual ya se cobró. |
 | **D31** | El saldo de la unidad se calcula con lo pagado y se acumula \*. | La unidad cuenta solo con dinero que existe. |
-| **D32** | Las compras del mes se juntan en una sola rendición. | El tesorero hace una sola transferencia. |
+| **D32** | Las compras del mes de una unidad se juntan en una sola rendición y se devuelven a su tesorero de unidad. | El tesorero del grupo hace una sola transferencia por unidad. |
 | **D48** | El dinero de la credencial se cuenta aparte. | Es de la Asociación. Sumarlo mostraría un saldo que el grupo no puede gastar. |
 
 ## 5. Noticias

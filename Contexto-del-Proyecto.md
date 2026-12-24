@@ -210,6 +210,7 @@ La [primera versión del modelo](https://github.com/Alexinho01/alborada-project/
 | Cuota | Pago mensual del beneficiario. En las tablas aparece como `CUOTA_MENSUAL` |
 | Cobro extraordinario | Cobro aparte de la cuota y la credencial. En las tablas aparece como `BENEFICIOS` |
 | Receso | Tiempo en que un beneficiario deja de participar y no se le cobran cuotas |
-| Rendición | Compras del mes que un dirigente presenta para recuperar su dinero |
+| Rendición | Compras del mes que los dirigentes de una unidad presentan para recuperar su dinero |
+| Tesorero de unidad | Dirigente que recibe la transferencia de la rendición de su unidad |
 | Consejo de Grupo | Reunión donde el grupo toma sus decisiones |
 | Enlace | Dirección de un solo uso para crear o cambiar la contraseña |
