@@ -58,6 +58,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D30** | En un receso se perdonan las cuotas pendientes, pero no la credencial \*. | La persona deja de participar, pero su registro anual ya se cobró. |
 | **D31** | El saldo de la unidad se calcula con lo pagado y se acumula \*. | La unidad cuenta solo con dinero que existe. |
 | **D32** | Las compras del mes se juntan en una sola rendición. | El tesorero hace una sola transferencia. |
+| **D48** | El dinero de la credencial se cuenta aparte. | Es de la Asociación. Sumarlo mostraría un saldo que el grupo no puede gastar. |
 
 ## 5. Técnicas
 

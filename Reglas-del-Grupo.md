@@ -19,6 +19,7 @@ Es el nombre que el grupo le da a la inscripción o registro anual. La exige la 
 
 - Valor: $14.500.
 - Quién la paga: beneficiarios, dirigentes y guiadoras. También los apoderados que indique el tesorero.
+- El dinero de la credencial es para la Asociación. No queda en el grupo ni se reparte a las unidades.
 - Se paga una vez por temporada. La temporada va de abril a enero.
 - Cuándo se crea: en abril, con el precio de toda la temporada. Se puede pagar hasta el 31 de enero.
 - Desde el 1 de febrero, la que no se pagó queda vencida. Ya no se puede pagar ni se suma a la deuda.
@@ -50,7 +51,8 @@ Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los
 - El valor nuevo rige desde abril. Enero, febrero y marzo quedan con el anterior.
 - El tesorero o el administrador lo ingresan antes del 1 de abril \*, porque ese día se crean las cuotas.
 - El valor de la credencial cambia en abril, porque vale para toda la temporada.
-- El administrador puede cambiarlo en otro mes, si lo confirman el Tesorero y el Responsable de Grupo.
+- Si quedó mal puesto, el administrador puede corregirlo en otro mes. Rige cuando lo confirman el Tesorero y el Responsable de Grupo, que deben ser personas distintas entre sí y distintas del administrador que lo propuso.
+- Al corregirlo, las credenciales pagadas mantienen su monto y las pendientes toman el valor corregido.
 - Las cuotas pagadas y las de meses que ya comenzaron mantienen su monto. Las pendientes de meses que aún no comienzan toman el valor nuevo.
 
 ### 1.5 Cobros extraordinarios
@@ -132,6 +134,7 @@ Lo que ya se pagó se queda en la unidad anterior.
 
 ## 6. Dinero de la unidad
 
+- La credencial no cuenta como dinero del grupo ni de la unidad, porque es de la Asociación.
 - Cada cuota se reparte entre formación, unidad y grupo. Los porcentajes están por definir \*.
 - El saldo de la unidad se calcula con lo pagado \*.
 - Lo que no se gasta se acumula \*.
