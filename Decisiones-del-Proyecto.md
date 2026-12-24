@@ -46,7 +46,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D43** | Para cobrar a todo el grupo se escribe el monto en palabras. | Un cero de más llegaría a todas las familias. Escribirlo obliga a revisar la cifra. |
 | **D44** | Un cobro extraordinario se corrige o se anula completo. | El tesorero arregla el error una vez y no familia por familia. |
 | **D45** | Las deudas de un cobro extraordinario se unen en la tabla `cobros`. | Permite corregirlas todas a la vez. |
-| **D46** | Cambiar la credencial fuera de abril necesita la confirmación del Tesorero y del Responsable de Grupo. | La pagan casi todos, y una sola persona no debe cambiar su valor a mitad de temporada. |
+| **D46** | El tesorero cambia el valor de la credencial en cualquier mes de la temporada, con un motivo. | Un valor mal puesto se debe poder corregir rápido. El cambio queda en el registro con su motivo. |
 | **D47** | La credencial que no se pagó en su temporada vence y no se arrastra. | Vale por un año. Pagarla después de la temporada no sirve, y en abril comienza otra. |
 | **D49** | El pago de una credencial no se anula después de su temporada. | Quedaría vencida y no se podría volver a registrar. |
 
@@ -59,6 +59,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D30** | En un receso se perdonan las cuotas pendientes, pero no la credencial \*. | La persona deja de participar, pero su registro anual ya se cobró. |
 | **D31** | El saldo de la unidad se calcula con lo pagado y se acumula \*. | La unidad cuenta solo con dinero que existe. |
 | **D32** | Las compras del mes de una unidad se juntan en una sola rendición y se devuelven a su tesorero de unidad. | El tesorero del grupo hace una sola transferencia por unidad. |
+| **D56** | Las cuotas se reparten en tercios entre grupo, formación y unidad \*. | Es lo que se hizo en 2025. |
 | **D48** | El dinero de la credencial se cuenta aparte. | Es de la Asociación. Sumarlo mostraría un saldo que el grupo no puede gastar. |
 
 ## 5. Noticias
@@ -77,6 +78,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D50** | La interfaz usa los colores, las letras y la insignia del manual de marca, y se diseña primero para celular. | Las familias reconocen al grupo, y lo que cabe en una pantalla chica también funciona en una grande. | El tema matcha de Astryx, de tonos verdes |
 | **D51** | El apoderado tiene tres vistas: Inicio, Pagos y Mi perfil. En celular van en una barra abajo y en computador, arriba. | Son pocas opciones y quedan a mano. Los demás roles tienen más, por eso usan un menú lateral. | Un mismo menú para todos los roles |
 | **D52** | Las cuotas se muestran mes a mes, como pagadas o debidas. | La cuota cambia poco de valor, y lo que la familia necesita saber es qué mes le falta. | Un gráfico de barras |
+| **D57** | El tesorero ve una planilla por unidad, con los meses en columnas. En computador usa un menú al lado. | Sigue el orden del Excel que ya conoce, y sus secciones no caben arriba. | Una lista simple de personas |
 | **D34** | Código y tablas simples. | Cualquier colaborador debe entenderlos al leerlos. | Capas y patrones que no hacen falta |
 | **D35** | La sesión usa una cookie segura. | Se puede cerrar desde el servidor en cualquier momento. | JWT |
 | **D36** | Las contraseñas se guardan cifradas con BCrypt. | No se pueden recuperar, ni siquiera con acceso a la base de datos. | |

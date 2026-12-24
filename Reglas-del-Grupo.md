@@ -52,7 +52,7 @@ Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los
 - El valor nuevo rige desde abril. Enero, febrero y marzo quedan con el anterior.
 - El tesorero o el administrador lo ingresan antes del 1 de abril \*, porque ese día se crean las cuotas.
 - El valor de la credencial cambia en abril, porque vale para toda la temporada.
-- Si quedó mal puesto, el administrador puede corregirlo en otro mes. Rige cuando lo confirman el Tesorero y el Responsable de Grupo, que deben ser personas distintas entre sí y distintas del administrador que lo propuso.
+- Si quedó mal puesto, el tesorero o el administrador lo corrige en otro mes de la temporada y escribe el motivo. Rige desde ese momento.
 - Al corregirlo, las credenciales pagadas mantienen su monto y las pendientes toman el valor corregido.
 - Las cuotas pagadas y las de meses que ya comenzaron mantienen su monto. Las pendientes de meses que aún no comienzan toman el valor nuevo.
 
@@ -149,7 +149,7 @@ Lo que ya se pagó se queda en la unidad anterior.
 ## 6. Dinero de la unidad
 
 - La credencial no cuenta como dinero del grupo ni de la unidad, porque es de la Asociación.
-- Cada cuota se reparte entre formación, unidad y grupo. Los porcentajes están por definir \*.
+- Cada cuota se reparte en tercios entre formación, unidad y grupo \*. Los pesos que sobran al dividir quedan en el grupo \*.
 - El saldo de la unidad se calcula con lo pagado \*.
 - Lo que no se gasta se acumula \*.
 - Cualquier dirigente de la unidad compra con su dinero y sube cada compra con su boleta y un motivo breve. Sin boleta no se puede enviar.

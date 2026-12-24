@@ -29,6 +29,9 @@
 | **HU023** | Cambio de la Credencial Fuera de Abril | El administrador propone el valor y lo confirman el Tesorero y el Responsable de Grupo. | `In progress` | [#23](https://github.com/Alexinho01/alborada-project/issues/23) |
 | **HU024** | Inicio, Pagos y Perfil del Apoderado | Ver en una sola parte si está al día, qué debe y qué pagó. | `In progress` | [#24](https://github.com/Alexinho01/alborada-project/issues/24) |
 | **HU025** | Noticias del Grupo y las Unidades | Informar a las familias de una unidad o de todo el grupo. | `In progress` | [#25](https://github.com/Alexinho01/alborada-project/issues/25) |
+| **HU026** | Inicio del Tesorero | Ver el dinero del grupo, de formación y de cada unidad al entrar. | `In review` | [#26](https://github.com/Alexinho01/alborada-project/issues/26) |
+| **HU027** | Planilla de Cuotas por Unidad | Trabajar con el mismo orden del Excel, sin escribir los totales a mano. | `In review` | [#27](https://github.com/Alexinho01/alborada-project/issues/27) |
+| **HU028** | Cambio de la Credencial por el Tesorero | Corregir su valor en cualquier mes de la temporada. Reemplaza las confirmaciones de la HU023. | `In review` | [#28](https://github.com/Alexinho01/alborada-project/issues/28) |
 
 
 ## 2. Diagramas de Secuencia
@@ -195,15 +198,16 @@ graph TD
     H -- No --> J
 ```
 
-### 3.6 Cambio de la Credencial Fuera de Abril (HU023)
+### 3.6 Cambio de la Credencial Fuera de Abril (HU028)
 
 ``` mermaid
 graph TD
-    A[El administrador propone el valor nuevo] --> B[Queda pendiente para el Tesorero y el Responsable de Grupo]
-    B --> C{"¿Confirmaron los dos?"}
-    C -- No --> D[Sigue el valor anterior]
-    C -- "Sí" --> E[Rige el valor nuevo]
-    E --> F[Queda en el registro de cambios]
+    A[El tesorero escribe el valor nuevo y el motivo] --> B{"¿Estamos entre abril y enero?"}
+    B -- No --> C[Se rechaza: la temporada terminó]
+    B -- "Sí" --> D[Rige desde ese momento]
+    D --> E[Las credenciales pendientes toman el valor nuevo]
+    D --> F[Las pagadas mantienen su monto]
+    D --> G[Queda en el registro de cambios]
 ```
 
 ### 3.7 Receso o Retiro (etapa 4)
