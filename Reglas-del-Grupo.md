@@ -23,6 +23,8 @@ Es el nombre que el grupo le da a la inscripción o registro anual.
 - Siempre se paga completa, también si la persona entra en enero \*.
 - Es requisito para participar en actividades. El sistema muestra quién no la tiene pagada, pero no bloquea a nadie.
 - Deber la credencial no impide pagar cuotas.
+- Si se agrega por error a un apoderado, se anula con un motivo.
+- Cada dirigente o apoderado puede ver la suya.
 - A un tesorero que no es dirigente no se le crea sola, pero se le puede agregar \*.
 
 ### 1.3 Primer mes de una persona nueva
@@ -44,7 +46,8 @@ Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los
 - Los valores se revisan en el primer Consejo de Grupo, a fines de marzo.
 - El valor nuevo rige desde abril. Enero, febrero y marzo quedan con el anterior.
 - El tesorero o el administrador lo ingresan antes del 1 de abril \*, porque ese día se crean las cuotas.
-- Una deuda que ya existe mantiene su monto.
+- El valor de la credencial cambia solo en abril, porque vale para toda la temporada.
+- Las cuotas pagadas y las de meses que ya comenzaron mantienen su monto. Las pendientes de meses que aún no comienzan toman el valor nuevo.
 
 ### 1.5 Cobros extraordinarios
 
@@ -53,7 +56,7 @@ Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los
 - Cada uno tiene motivo, monto y fecha de plazo.
 - Un dirigente no crea cobros.
 - Antes de cobrar a todo el grupo, el tesorero escribe el monto en palabras. Por ejemplo, para $150.000 escribe "ciento cincuenta mil".
-- Un cobro con error se corrige o se anula completo, con un motivo. Si alguien ya lo pagó, primero se anulan esos pagos.
+- Un cobro con error se corrige o se anula completo, con un motivo. El motivo y el plazo se pueden corregir siempre. Si alguien ya lo pagó, se anulan primero esos pagos antes de cambiar el monto o anular el cobro.
 
 ### 1.6 Descuentos y becas
 

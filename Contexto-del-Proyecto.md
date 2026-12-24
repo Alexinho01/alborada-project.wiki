@@ -97,6 +97,8 @@ erDiagram
     beneficiarios |o--o{ deudas : debe
     usuarios |o--o{ deudas : "debe credencial"
     pagos |o--o{ deudas : cancela
+    cobros |o--o{ deudas : agrupa
+    unidades |o--o{ cobros : "recibe cobro"
     usuarios ||--o{ pagos : registra
     usuarios ||--o{ enlaces_acceso : recibe
     usuarios |o--o{ registro_cambios : genera
@@ -135,6 +137,14 @@ erDiagram
         bigint beneficiario_id FK
         bigint usuario_id FK
         bigint pago_id FK
+        bigint cobro_id FK
+    }
+    cobros {
+        bigint id PK
+        text motivo
+        numeric monto
+        date vence
+        bigint unidad_id FK
     }
     pagos {
         bigint id PK
@@ -178,6 +188,7 @@ erDiagram
 | `beneficiarios_apoderados` | Quién es apoderado de quién |
 | `deudas` | Cuotas, credenciales y cobros extraordinarios. Cada deuda es de un beneficiario o de un usuario, nunca de los dos |
 | `pagos` | Los pagos registrados |
+| `cobros` | Los cobros extraordinarios. La unidad queda vacía si es para todo el grupo |
 | `valores` | El valor de la cuota y la credencial, y desde cuándo rige |
 | `enlaces_acceso` | Los enlaces para crear la contraseña |
 | `registro_cambios` | Quién hizo cada cambio y cuándo |

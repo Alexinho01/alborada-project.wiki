@@ -33,7 +33,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D15** | Si el sistema estuvo apagado, al encender crea lo que falta. | Un corte no deja meses sin cobrar. |
 | **D16** | No puede existir dos veces la misma cuota o credencial para una persona. | Evita cobrar dos veces. |
 | **D17** | Los valores se cambian desde el sistema, con el mes desde el que rigen. | El tesorero no depende de un programador. |
-| **D18** | Una deuda creada mantiene su monto. | Un cambio de valor no altera lo que una familia ya debía. |
+| **D18** | Un valor nuevo no cambia las cuotas pagadas ni las de meses que ya comenzaron. Sí cambia las pendientes de meses futuros. | Nadie paga más por un mes que ya debía, y todos pagan lo mismo por el mismo mes. |
 | **D19** | La primera cuota depende del día 15 \*. | Quien entra a fin de mes no paga un mes que casi no usó. |
 | **D20** | La credencial se paga completa en cualquier mes \*. | El registro es anual. |
 | **D21** | Las cuotas se adelantan hasta marzo \*. | En abril puede cambiar el valor. |
@@ -45,6 +45,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D27** | El pago en línea queda para el final. Las opciones son Khipu y Fintoc \*. | El sistema ya sirve con pagos en efectivo y transferencia. |
 | **D43** | Para cobrar a todo el grupo se escribe el monto en palabras. | Un cero de más llegaría a todas las familias. Escribirlo obliga a revisar la cifra. |
 | **D44** | Un cobro extraordinario se corrige o se anula completo. | El tesorero arregla el error una vez y no familia por familia. |
+| **D45** | Las deudas de un cobro extraordinario se unen en la tabla `cobros`. | Permite corregirlas todas a la vez. |
 
 ## 4. Receso y dinero de la unidad
 

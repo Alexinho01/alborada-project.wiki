@@ -25,6 +25,8 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Cambiar valores y crear cobros | Sí | Sí | No | No | No | No |
 | Registrar y anular pagos | Sí | Sí | No | No | No | No |
 | Ver deudas | Todas | Todas | Todas | Su unidad | Solo la credencial | Las de sus beneficiarios |
+| Ver su propia credencial | Sí | Sí | Sí | Sí | Sí | Sí |
+| Corregir y anular cobros extraordinarios | Sí | Sí | No | No | No | No |
 | Ver quién pagó | Sí | Sí | No | No | No | No |
 
 ## 3. Reglas de acceso
@@ -40,4 +42,4 @@ Cada cambio guarda quién lo hizo, con qué rol, la fecha, la hora y qué cambi�
 
 - No se edita ni se borra desde el sistema.
 - Guarda números de identificación. No guarda nombres, RUT ni contraseñas.
-- También registrará las consultas a información sensible, incluidas las del administrador.
+- También registrará quién abre una ficha médica, incluido el administrador. Ver deudas no se registra, porque llenaría el historial y costaría encontrar lo importante.
