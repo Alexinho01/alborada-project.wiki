@@ -205,6 +205,8 @@ La [primera versión del modelo](https://github.com/Alexinho01/alborada-project/
 | Credencial | Inscripción o registro anual. En las tablas aparece como `REGISTRO` |
 | Cuota | Pago mensual del beneficiario. En las tablas aparece como `CUOTA_MENSUAL` |
 | Cobro extraordinario | Cobro aparte de la cuota y la credencial. En las tablas aparece como `BENEFICIOS` |
+| Beneficio | Venta que organiza el comité de apoderados, como una rifa o un plato único |
+| Saldo a favor | Dinero que un beneficiario junta al vender más de lo obligatorio en un beneficio |
 | Receso | Tiempo en que un beneficiario deja de participar y no se le cobran cuotas |
 | Rendición | Compras del mes que los dirigentes de una unidad presentan para recuperar su dinero |
 | Tesorero de unidad | Dirigente que recibe la transferencia de la rendición de su unidad |

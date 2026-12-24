@@ -69,6 +69,18 @@ Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los
 
 El sistema todavía no los considera \*.
 
+### 1.7 Beneficios
+
+- Son ventas que organiza el comité de apoderados, como rifas, platos únicos y lotas. El tesorero es parte del comité.
+- Cada beneficio tiene un valor por venta y una cantidad obligatoria.
+- Lo obligatorio va directo al grupo. Se paga igual, aunque no se venda.
+- Lo que se vende de más queda como saldo a favor del beneficiario, sin descontar el costo.
+- El saldo sirve para pagar cuotas, campamentos o eventos, y se puede guardar para el año siguiente.
+- El saldo también puede pagar deudas de un hermano \*.
+- Lo que se gasta en hacer el beneficio se anota como gasto.
+- Si el beneficiario se retira, su saldo queda para el grupo.
+- Por ejemplo, con una hoja de $2.500 y 2 obligatorias, quien vende 6 deja $5.000 al grupo y junta $10.000 de saldo.
+
 ## 2. Pagos
 
 - El dinero llega directo al tesorero, en efectivo o por transferencia. No pasa por un dirigente.
