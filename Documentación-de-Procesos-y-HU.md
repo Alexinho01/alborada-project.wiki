@@ -16,8 +16,8 @@
 | **HU010** | Cambio de Rol | Elegir con qué rol se trabaja. | `In progress` | [#10](https://github.com/Alexinho01/alborada-project/issues/10) |
 | **HU011** | Registro de Cambios | Quién hizo cada cambio y cuándo. | `In progress` | [#11](https://github.com/Alexinho01/alborada-project/issues/11) |
 | **HU012** | Envío de Enlace por Correo | El sistema envía el enlace al correo. | `Backlog` | [#12](https://github.com/Alexinho01/alborada-project/issues/12) |
-| **HU013** | Gestión de Beneficiarios y Apoderados | Beneficiarios de la unidad y sus apoderados. Se divide en HU014 y HU015. | `Backlog` | [#13](https://github.com/Alexinho01/alborada-project/issues/13) |
-| **HU014** | Inscripción de Beneficiario | Inscribir al beneficiario con su apoderado. | `Backlog` | [#14](https://github.com/Alexinho01/alborada-project/issues/14) |
+| **HU013** | Gestión de Beneficiarios y Apoderados | Beneficiarios de la unidad y sus apoderados. Se divide en HU014 y HU015. | `In progress` | [#13](https://github.com/Alexinho01/alborada-project/issues/13) |
+| **HU014** | Inscripción de Beneficiario | Inscribir al beneficiario con su apoderado. | `In progress` | [#14](https://github.com/Alexinho01/alborada-project/issues/14) |
 | **HU015** | Segundo Apoderado | Agregar o quitar un segundo apoderado. | `Backlog` | [#15](https://github.com/Alexinho01/alborada-project/issues/15) |
 
 
