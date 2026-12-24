@@ -28,24 +28,29 @@
 
 
 ## 2. Diagramas de Secuencia
-### 2.1 Flujo de Cobro Mensual (HU001)
+### 2.1 Flujo de Cobro Mensual (HU001, HU017)
+
+El sistema revisa los cobros todos los días a las 00:10 y también al encender. Solo crea lo que falta.
+
 ``` mermaid
 sequenceDiagram
     autonumber
-    participant T as Tesorero 
-    participant B as Spring Boot API 
+    participant R as Tarea diaria
+    participant B as Spring Boot API
     participant DB as DATABASE
-    participant E as Servicio Mensajeria
 
-    T->>B: Inicia proceso de cobro mensual
+    R->>B: Revisa los cobros pendientes
     B->>DB: Consulta beneficiarios activos
-    DB-->>B: Lista de scouts
-    loop Por cada scout
-        B->>DB: Registra nueva Deuda (Mes Actual)
+    DB-->>B: Lista de beneficiarios
+    loop Por cada beneficiario
+        B->>DB: Busca su última cuota y el valor vigente
+        B->>DB: Crea las cuotas que falten hasta este mes
     end
-    B->>E: Envía notificaciones a Apoderados
-    E-->>T: Reporte de cobros generados
-``` 
+    opt De abril a enero
+        B->>DB: Crea la credencial que falte a beneficiarios y dirigentes
+    end
+    B->>DB: Guarda en el registro cuántos cobros creó
+```
 
 ### 2.2 Pago de deudas (HU004)
 
@@ -84,4 +89,111 @@ sequenceDiagram
     B->>DB: SELECT deudas
     DB-->>B: Lista actualizada
     B-->>A: Muestra: "¡Tu deuda está al día!"
-``` 
+```
+
+### 2.3 Inicio de Sesión (HU009, HU010)
+
+``` mermaid
+sequenceDiagram
+    autonumber
+    participant P as Persona
+    participant B as Spring Boot API
+    participant DB as DATABASE
+
+    P->>B: Correo o teléfono, y contraseña
+    B->>DB: Busca la cuenta
+    alt Datos correctos
+        B-->>P: Entra con el último rol que usó
+        opt Tiene varios roles
+            P->>B: Elige otro rol
+            B->>DB: Comprueba que tenga ese rol
+            B-->>P: Muestra lo de ese rol
+        end
+    else Datos incorrectos
+        B->>DB: Suma un intento fallido
+        B-->>P: Mensaje de error
+        Note over B, DB: Con 5 intentos seguidos se bloquea 15 minutos
+    end
+```
+
+## 3. Diagramas de Flujo
+### 3.1 Inscripción de un Beneficiario (HU014)
+
+``` mermaid
+graph TD
+    A[El dirigente ingresa los datos del beneficiario y su apoderado] --> B{"¿Puede inscribir en esa unidad?"}
+    B -- No --> X[Se rechaza]
+    B -- "Sí" --> C{"¿El RUT ya está inscrito?"}
+    C -- "Sí" --> X
+    C -- No --> D{"¿El apoderado ya tiene cuenta?"}
+    D -- "Sí" --> E[Se usa la misma cuenta]
+    D -- No --> F[Se crea la cuenta y su enlace]
+    E --> G[Se guarda el beneficiario con su apoderado]
+    F --> G
+    G --> H[Se crean la primera cuota y la credencial]
+    H --> I{"¿Es una cuenta nueva?"}
+    I -- "Sí" --> J[Se envía el enlace para crear la contraseña]
+    I -- No --> K[El dirigente confirma que el apoderado puede entrar]
+```
+
+Todo se guarda junto. Si un paso falla, no se guarda nada.
+
+### 3.2 Creación de la Contraseña (HU008)
+
+``` mermaid
+graph TD
+    A[La persona abre su enlace] --> B{"¿Tiene menos de 48 horas y no se ha usado?"}
+    B -- "Sí" --> C[Crea su contraseña]
+    C --> D[Se cierran sus otras sesiones]
+    D --> E[Entra con su correo o teléfono]
+    B -- No --> F[Pide otro al administrador]
+    F --> A
+```
+
+### 3.3 Registro de un Pago (HU018)
+
+``` mermaid
+graph TD
+    A[El tesorero recibe efectivo o una transferencia] --> B[Marca las deudas y el medio de pago]
+    B --> C{"¿Alguna ya está pagada?"}
+    C -- "Sí" --> X[Se rechaza]
+    C -- No --> D{"¿Queda una cuota anterior sin pagar?"}
+    D -- "Sí" --> Y[Pide pagar primero la anterior]
+    D -- No --> E[El sistema suma el total]
+    E --> F[Las deudas quedan pagadas]
+```
+
+### 3.4 Anulación de un Pago (HU019)
+
+``` mermaid
+graph TD
+    A[El tesorero elige el pago y escribe el motivo] --> B{"¿Hay cuotas más nuevas pagadas? *"}
+    B -- "Sí" --> C[Pide anular primero las más nuevas]
+    B -- No --> D[El pago queda anulado en el historial]
+    D --> E[Sus deudas vuelven a quedar pendientes]
+```
+
+### 3.5 Receso o Retiro (etapa 4)
+
+``` mermaid
+graph TD
+    A[El Responsable de Unidad pide el receso desde una fecha] --> B[Confirma en dos pasos]
+    B --> C[El tesorero lo confirma]
+    C --> D[La persona queda inactiva desde la fecha pedida]
+    D --> E["Se perdonan sus cuotas pendientes *"]
+    E --> F[No se crean más cuotas]
+    F --> G{"¿Vuelve?"}
+    G -- "Sí" --> H["Se activa y paga según la regla del día 15 *"]
+    G -- No --> I[Su historial se conserva]
+```
+
+### 3.6 Rendición de Compras (etapa 6)
+
+``` mermaid
+graph TD
+    A[El dirigente compra con su dinero] --> B[Sube la compra con su comprobante y motivo]
+    B --> C[El sistema junta las compras del mes]
+    C --> D{"¿El tesorero la acepta?"}
+    D -- "Sí" --> E[Se suma a la transferencia del mes]
+    D -- No --> F[No se devuelve]
+```

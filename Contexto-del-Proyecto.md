@@ -9,10 +9,10 @@ graph LR
     A[Apoderados/as]
     S[Administrador]
 
-    T -- "Carga deudas y valida pagos" --> Core
+    T -- "Define cobros y registra pagos" --> Core
     Core -- "Genera estados financieros" --> T
 
-    D -- "Sube fichas médicas y datos" --> Core
+    D -- "Inscribe beneficiarios y apoderados" --> Core
     Core -- "Muestra estado de la unidad" --> D
 
     A -- "Consulta deuda de beneficiario" --> Core
@@ -28,19 +28,23 @@ graph LR
 
 Es el administrador financiero del sistema, su objetivo principal es garantizar la transparencia y el orden de las cuentas del grupo.
 
-- Responsabilidades: Crear y asignar deudas a los beneficiarios, validar comprobantes de pago manuales, generar reportes financieros globales y gestionar dinero de las unidades.
+- Responsabilidades: Definir los valores del año y los cobros extraordinarios, registrar y anular pagos, revisar atrasados, confirmar recesos y gestionar dinero de las unidades.
 - Accesos: Posee acceso de lectura y escritura a módulos contables de todas las unidades del grupo.
 
 ### 2. Dirigentes y Guiadoras
 
 Encargados de cada unidad (Manada, bandada, Tropa, Compañía, Pioneros y Caminantes), proveen al sistema de datos y rinden cuentas de unidad a tesorería.
-- Responsabilidades: Cargar y gestionar información de los beneficiarios (fichas médicas, autorizaciones y datos personales) y consultar el estado de deuda de su unidad para autorizar la participación en actividades y revisar estado financiero de la propia unidad.
+- Responsabilidades: Inscribir beneficiarios con sus apoderados, mantener sus datos y revisar el estado financiero de la propia unidad.
 - Accesos: Su acceso está restringido únicamente a los datos de los beneficiarios y el estado financiero de su propia unidad.
+- Responsable de Unidad: Ve quién debe y cuánto en su unidad, y solicita recesos, retiros y cambios de unidad.
+- Asistente de Unidad: Ve los datos de los beneficiarios y si tienen la credencial pagada, pero no las demás deudas.
+- Responsable y Asistente de Grupo: Ven todas las unidades. El dinero solo lo consultan. El Responsable de Grupo define quién es Responsable de cada unidad.
 
 ### 3. Apoderados/as
 
 Usuario que representa al beneficiario ante el grupo, su interacción es principalmente de consulta y recepción de información.
-- Responsabilidades: Visualizar el desglose de deudas pendientes, descargar comprobantes de pago y recibir comunicados oficiales de la unidad.
+- Responsabilidades: Visualizar el desglose de deudas pendientes, revisar sus pagos y recibir comunicados oficiales de la unidad.
+- Cada beneficiario tiene uno o dos apoderados, con los mismos permisos.
 - Accesos: Solo puede visualizar información vinculada a sus propios beneficiarios asociados.
 
 ### 4. Administrador
@@ -48,6 +52,8 @@ Usuario que representa al beneficiario ante el grupo, su interacción es princip
 Responsable de la plataforma, se encarga de la integridad, seguridad y disponibilidad del sistema.
 - Responsabilidades: Gestión de cuentas de usuario, configuración de niveles de seguridad, mantenimiento de la base de datos y soporte técnico.
 - Accesos: Control total sobre la infraestructura del sistema y gestión de roles.
+
+El detalle de lo que puede hacer cada uno está en [Roles y Permisos](Roles-y-Permisos).
 
 
 ## 1.3 Modelo de Dominio
@@ -62,7 +68,7 @@ classDiagram
     class Beneficiario { nombre, rut}
     class FichaMedica { enfermedades, alergias, autorizacionFirmada }
     class Deuda { monto, motivo, estado }
-    class Pago { fecha, montoInformado, estaValidado }
+    class Pago { fecha, total, medio }
 
     Dirigente "1..* " -- " 1" Unidad : gestiona
     Unidad "1 " -- " 1..*" Beneficiario : contiene
@@ -71,14 +77,118 @@ classDiagram
     
     Beneficiario "1 " -- " 1" FichaMedica : posee
     Beneficiario "1 " -- " 0..*" Deuda : contrae
-    Deuda "1 " -- " 0..1" Pago : cancela-con
+    Dirigente "1 " -- " 0..*" Deuda : paga-credencial
+    Deuda "1..* " -- " 0..1" Pago : cancela-con
     Tesorero "1 " -- " *" Deuda : supervisa
 ```
 
-Este modelo representación gráfica que interpreta la lógica del grupo, este modelo sirve para visualizar y comprender cómo interactúan los elementos significativos antes de la implementación. Se trata de un mapa de contexto que organiza el sistema en torno a la gestión de las Unidades y la protección de datos sensibles de los Beneficiarios (como su Ficha Médica), vinculándolos con un flujo financiero transparente donde se registran Deudas y se validan Pagos bajo la supervisión de roles específicos como el Tesorero, el Dirigente y el Apoderado.
+Este modelo es una representación gráfica que interpreta la lógica del grupo y sirve para visualizar y comprender cómo interactúan los elementos significativos antes de la implementación. Se trata de un mapa de contexto que organiza el sistema en torno a la gestión de las Unidades y la protección de datos sensibles de los Beneficiarios (como su Ficha Médica), vinculándolos con un flujo financiero transparente donde se registran Deudas y Pagos bajo la supervisión de roles específicos como el Tesorero, el Dirigente y el Apoderado.
 
-## 1.3 Modelo de Datos
-![alt](https://github.com/Alexinho01/alborada-project/blob/master/docs/db-schema-v1.png)
+## 1.4 Modelo de Datos
 
+```mermaid
+erDiagram
+    unidades ||--o{ beneficiarios : contiene
+    unidades |o--o{ usuarios : agrupa
+    usuarios ||--o{ usuarios_roles : tiene
+    roles ||--o{ usuarios_roles : asigna
+    beneficiarios ||--|{ beneficiarios_apoderados : "queda a cargo de"
+    usuarios ||--o{ beneficiarios_apoderados : "es apoderado"
+    beneficiarios |o--o{ deudas : debe
+    usuarios |o--o{ deudas : "debe credencial"
+    pagos |o--o{ deudas : cancela
+    usuarios ||--o{ enlaces_acceso : recibe
+    usuarios |o--o{ registro_cambios : genera
 
+    unidades {
+        bigint id PK
+        varchar nombre
+    }
+    usuarios {
+        bigint id PK
+        varchar nombre
+        varchar email
+        varchar telefono
+        varchar contrasena
+        boolean activo
+        varchar ultimo_rol
+        bigint unidad_id FK
+    }
+    beneficiarios {
+        bigint id PK
+        varchar nombre
+        varchar rut
+        date fecha_nacimiento
+        varchar direccion
+        boolean activo
+        bigint unidad_id FK
+    }
+    deudas {
+        bigint id PK
+        varchar tipo
+        numeric monto
+        varchar estado
+        varchar mes_ref
+        text motivo
+        date vence
+        bigint beneficiario_id FK
+        bigint usuario_id FK
+        bigint pago_id FK
+    }
+    pagos {
+        bigint id PK
+        timestamp fecha
+        numeric monto
+    }
+    valores {
+        bigint id PK
+        varchar tipo
+        numeric monto
+        date desde
+    }
+    enlaces_acceso {
+        bigint id PK
+        varchar codigo
+        timestamp vence
+        boolean usado
+        bigint usuario_id FK
+    }
+    registro_cambios {
+        bigint id PK
+        varchar rol
+        timestamp fecha
+        varchar accion
+        text detalle
+        bigint usuario_id FK
+    }
+```
 
+| Tabla | Qué guarda |
+| :--- | :--- |
+| `unidades` | Las seis unidades del grupo |
+| `usuarios` | Las cuentas de todas las personas que entran al sistema |
+| `roles` y `usuarios_roles` | Los roles y quién los tiene |
+| `beneficiarios` | Los datos de cada beneficiario |
+| `beneficiarios_apoderados` | Quién es apoderado de quién |
+| `deudas` | Cuotas, credenciales y cobros extraordinarios. Cada deuda es de un beneficiario o de un usuario, nunca de los dos |
+| `pagos` | Los pagos registrados |
+| `valores` | El valor de la cuota y la credencial, y desde cuándo rige |
+| `enlaces_acceso` | Los enlaces para crear la contraseña |
+| `registro_cambios` | Quién hizo cada cambio y cuándo |
+
+La [primera versión del modelo](https://github.com/Alexinho01/alborada-project/blob/master/docs/db-schema-v1.png) se conserva como referencia.
+
+## 1.5 Glosario
+
+| Palabra | Qué significa |
+| :--- | :--- |
+| Beneficiario/a | Niño, niña o joven que participa en una unidad |
+| Unidad | Golondrinas, Lobatos, Guías, Scouts, Pioneros o Caminantes |
+| Dirigente o guiadora | Persona adulta a cargo de una unidad |
+| Credencial | Inscripción o registro anual. En las tablas aparece como `REGISTRO` |
+| Cuota | Pago mensual del beneficiario. En las tablas aparece como `CUOTA_MENSUAL` |
+| Cobro extraordinario | Cobro aparte de la cuota y la credencial. En las tablas aparece como `BENEFICIOS` |
+| Receso | Tiempo en que un beneficiario deja de participar y no se le cobran cuotas |
+| Rendición | Compras del mes que un dirigente presenta para recuperar su dinero |
+| Consejo de Grupo | Reunión donde el grupo toma sus decisiones |
+| Enlace | Dirección de un solo uso para crear o cambiar la contraseña |

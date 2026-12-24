@@ -1,0 +1,141 @@
+# Reglas del Grupo
+
+Estas reglas explican cómo funciona el grupo y cómo las aplica el sistema.
+
+## 1. Cobros
+
+### 1.1 Cuota mensual
+
+- Valor: $7.000.
+- Quién la paga: solo los beneficiarios activos.
+- Cuándo se crea: el día 1 de cada mes, los 12 meses del año. La crea el sistema.
+- Plazo: hasta el día 15. Desde el 16 aparece como atrasada.
+- Orden: no se puede pagar un mes si se debe uno anterior.
+- Adelanto: se pueden pagar meses futuros, hasta marzo \*. En abril puede cambiar el valor.
+
+### 1.2 Credencial
+
+Es el nombre que el grupo le da a la inscripción o registro anual.
+
+- Valor: $14.500.
+- Quién la paga: beneficiarios, dirigentes y guiadoras. También los apoderados que indique el tesorero.
+- Cuándo se crea: en abril. Se puede pagar hasta el 31 de enero.
+- Siempre se paga completa, también si la persona entra en enero \*.
+- Es requisito para participar en actividades. El sistema muestra quién no la tiene pagada, pero no bloquea a nadie.
+- Deber la credencial no impide pagar cuotas.
+- A un tesorero que no es dirigente no se le crea sola, pero se le puede agregar \*.
+
+### 1.3 Primer mes de una persona nueva
+
+Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los cobros parten cuando se inscriben.
+
+| Día de inscripción | Primera cuota \* |
+| :--- | :--- |
+| Del 1 al 15 | La de ese mes |
+| Del 16 en adelante | La del mes siguiente |
+
+| Mes de inscripción | Credencial |
+| :--- | :--- |
+| Abril a enero | Se crea al inscribir |
+| Febrero y marzo | Se espera a la de abril |
+
+### 1.4 Valores del año
+
+- Los valores se revisan en el primer Consejo de Grupo, a fines de marzo.
+- El valor nuevo rige desde abril. Enero, febrero y marzo quedan con el anterior.
+- El tesorero o el administrador lo ingresan antes del 1 de abril \*, porque ese día se crean las cuotas.
+- Una deuda que ya existe mantiene su monto.
+
+### 1.5 Cobros extraordinarios
+
+- Son cobros aparte de la cuota y la credencial, por ejemplo un campamento.
+- Los define el tesorero, para una unidad o para todo el grupo.
+- Cada uno tiene motivo, monto y fecha de plazo.
+- Un dirigente no crea cobros.
+
+### 1.6 Descuentos y becas
+
+El sistema todavía no los considera \*.
+
+## 2. Pagos
+
+- El dinero llega directo al tesorero, en efectivo o por transferencia. No pasa por un dirigente.
+- Se marcan las deudas que se pagan y el sistema calcula el total. Nadie escribe montos.
+- La cuota y la credencial se pagan completas. Los abonos son solo para eventos.
+- Un pago es de una sola persona. Dos hermanos son dos pagos.
+- Un pago con error se anula, no se borra. Queda guardado quién lo anuló, cuándo y por qué, y sus deudas vuelven a quedar pendientes.
+- Para anular un pago antiguo se anulan primero los de meses más nuevos \*.
+
+### 2.1 Estados de una deuda
+
+```mermaid
+stateDiagram-v2
+    [*] --> Pendiente: se crea la deuda
+    Pendiente --> Pagada: el tesorero registra el pago
+    Pagada --> Pendiente: se anula el pago
+    Pendiente --> Perdonada: la persona queda en receso o retiro
+    Pagada --> [*]
+    Perdonada --> [*]
+```
+
+Una deuda atrasada es una deuda pendiente que pasó su plazo.
+
+## 3. Beneficiarios y apoderados
+
+- Todo beneficiario tiene al menos un apoderado y como máximo dos.
+- Los dos apoderados tienen los mismos permisos, y cada uno usa su propia cuenta.
+- Un apoderado puede tener varios beneficiarios con la misma cuenta.
+- Cualquier dirigente de la unidad puede agregar o quitar al segundo apoderado.
+- Al quitar a un apoderado, deja de ver a ese beneficiario. Su cuenta no se borra.
+- Los dos apoderados ven que una deuda está pagada y en qué fecha. Quién la pagó lo ven solo el tesorero y el administrador.
+
+## 4. Receso y retiro
+
+Los dos funcionan igual. La persona queda inactiva y nunca se borra.
+
+- Lo solicita el Responsable de Unidad, indicando desde qué fecha.
+- El tesorero lo confirma. Rige desde la fecha pedida, así el apoderado no paga por la demora.
+- El tesorero y el administrador también pueden marcarlo directamente.
+- Mientras dure no se crean cuotas.
+- Las cuotas pendientes se perdonan y quedan en el historial \*.
+- La credencial no se perdona. Si la persona vuelve ese año, la debe pagar.
+- Las cuotas pagadas por adelantado no se devuelven \*.
+- Al volver se aplica la regla del día 15 \*.
+
+## 5. Cambio de unidad
+
+Solo se puede pasar a la unidad siguiente, y un dirigente de esa unidad debe aceptar.
+
+```mermaid
+graph LR
+    G[Golondrinas] --> GU[Guías]
+    L[Lobatos] --> S[Scouts]
+    GU --> P[Pioneros]
+    S --> P
+    P --> C[Caminantes]
+```
+
+Lo que ya se pagó se queda en la unidad anterior.
+
+## 6. Dinero de la unidad
+
+- Cada cuota se reparte entre formación, unidad y grupo. Los porcentajes están por definir \*.
+- El saldo de la unidad se calcula con lo pagado \*.
+- Lo que no se gasta se acumula \*.
+- El dirigente compra con su dinero y sube cada compra con su comprobante y un motivo breve.
+- El sistema junta las compras del mes en una sola rendición. El tesorero acepta o rechaza cada compra y transfiere el total aceptado.
+- Hay una semana para rendir el mes anterior. Lo que se rinde después no se considera.
+- Para gastar más que el saldo, se hace una solicitud al tesorero.
+
+## 7. Acciones delicadas
+
+El receso, el retiro y el cambio de unidad se confirman en dos pasos. Primero el sistema pregunta si la persona está segura y después le pide escribir un texto.
+
+## 8. Privacidad
+
+- Se guardan solo los datos que el grupo necesita.
+- Del beneficiario: nombre, RUT, fecha de nacimiento, unidad y dirección. La dirección es opcional.
+- Del apoderado: nombre y correo o teléfono.
+- El apoderado autoriza el uso de los datos. Se guardan la fecha y el texto que aceptó \*.
+- La autorización para enviar avisos por WhatsApp se pide por separado.
+- La ficha médica todavía no se guarda \*.

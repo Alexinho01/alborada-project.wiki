@@ -5,6 +5,41 @@ Este proyecto/aplicación está pensado para organizaciones que deban tener regi
 También en general este proyecto se realizara de la manera mas ordenada posible para que cualquier colaborador pueda ayudar con todo el contexto necesario.
 
 ---
-1. [Diagrama de Contexto](https://github.com/Alexinho01/alborada-project/wiki/Contexto-del-Proyecto#11-diagrama-de-contexto-y-actores-relevantes)
-2. [Modelo de Dominio](#)
+## 1. Por dónde empezar
 
+Si acabas de llegar al proyecto, lee las páginas en este orden:
+
+1. [Contexto del Proyecto](Contexto-del-Proyecto): qué problema resuelve, quiénes lo usan, glosario y modelos.
+2. [Reglas del Grupo](Reglas-del-Grupo): cuotas, credencial, pagos, receso, unidades y eventos.
+3. [Roles y Permisos](Roles-y-Permisos): qué ve y qué hace cada persona.
+4. [Documentación de Procesos y HU](Documentación-de-Procesos-y-HU): historias de usuario y diagramas de cada proceso.
+5. [Decisiones del Proyecto](Decisiones-del-Proyecto): qué se decidió y por qué.
+6. [Guía de Desarrollo](Guía-de-Desarrollo): cómo está hecho, cómo correrlo y cómo colaborar.
+
+## 2. Dónde encontrar cada cosa
+
+| Quiero saber... | Página |
+| :--- | :--- |
+| Cuánto se cobra y cuándo | [Reglas del Grupo, 1](Reglas-del-Grupo#1-cobros) |
+| Qué pasa cuando alguien se va o vuelve | [Reglas del Grupo, 4](Reglas-del-Grupo#4-receso-y-retiro) |
+| Quién puede registrar un pago | [Roles y Permisos, 2](Roles-y-Permisos#2-tabla-de-permisos) |
+| Cómo se crea una cuenta | [Documentación de Procesos, 3.1](Documentación-de-Procesos-y-HU#31-inscripción-de-un-beneficiario-hu014) |
+| Por qué se eligió algo | [Decisiones del Proyecto](Decisiones-del-Proyecto) |
+| Qué tablas existen | [Contexto del Proyecto, 1.4](Contexto-del-Proyecto#14-modelo-de-datos) |
+| Qué falta por hacer | La tabla de etapas, aquí abajo |
+
+## 3. Etapas del proyecto
+
+El sistema se construye por etapas. En cada una se hace primero el backend y después las pantallas.
+
+| Etapa | Contenido | HU | Estado |
+| :--- | :--- | :--- | :--- |
+| 1 | Cuentas, inicio de sesión, roles y registro de cambios | HU006 a HU012, HU016 | Backend listo. Faltan el correo, la edición de cuentas y las pantallas. |
+| 2 | Beneficiarios y apoderados | HU013 a HU015 | Backend listo. Faltan las pantallas y la autorización de datos. |
+| 3 | Cuotas, credencial, pagos y atrasados | HU001, HU002, HU005, HU017 a HU021 | En desarrollo |
+| 4 | Receso, retiro y cambio de unidad | Por crear | Pendiente |
+| 5 | Vista del dirigente y ficha médica | HU003 | Pendiente |
+| 6 | Dinero de la unidad y rendiciones | Por crear | Pendiente |
+| 7 | Eventos y avisos | Por crear | Pendiente |
+
+El pago en línea (HU004) se hará al final, cuando el grupo elija la pasarela.

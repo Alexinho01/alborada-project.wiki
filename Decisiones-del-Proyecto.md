@@ -1,0 +1,70 @@
+# Decisiones del Proyecto
+
+Cada decisión dice qué se eligió y por qué. Las reglas completas están en [Reglas del Grupo](Reglas-del-Grupo).
+
+## 1. Cuentas y acceso
+
+| ID | Decisión | Por qué |
+| :--- | :--- | :--- |
+| **D01** | Se entra con correo o con teléfono. | No todos los apoderados tienen correo. |
+| **D02** | Cada persona crea su contraseña con un enlace que sirve una vez y dura 48 horas. | Nadie más conoce la contraseña, tampoco el administrador. |
+| **D03** | El enlace se envía por correo. Quien no tiene correo lo recibe por WhatsApp. | Llega a todas las familias. |
+| **D04** | Solo el administrador entrega un segundo enlace. | Con un enlace se cambia la contraseña. Si lo diera un dirigente, podría entrar a la cuenta de una familia de otra unidad. |
+| **D05** | Después de 5 intentos fallidos seguidos, la cuenta se bloquea 15 minutos. | Dificulta adivinar contraseñas. |
+| **D06** | Al crear una contraseña nueva se cierran las demás sesiones de esa cuenta. | Si alguien había entrado sin permiso, queda fuera. |
+| **D07** | Cada persona trabaja con un rol a la vez. | Es claro qué puede hacer, y el registro muestra con qué rol lo hizo. |
+
+## 2. Beneficiarios y apoderados
+
+| ID | Decisión | Por qué |
+| :--- | :--- | :--- |
+| **D08** | El beneficiario se inscribe junto con su apoderado. | Ningún beneficiario queda sin una persona responsable. |
+| **D09** | Puede haber hasta dos apoderados con los mismos permisos. | Muchas familias comparten la responsabilidad. |
+| **D10** | Si el apoderado ya tiene cuenta, se usa la misma. | Quien tiene varios hijos entra una sola vez y los ve a todos. |
+| **D11** | Las personas no se borran, quedan inactivas. | Se conserva el historial de pagos, y pueden volver. |
+| **D12** | La fecha de nacimiento es obligatoria y la dirección es opcional. | Se piden solo los datos que el grupo necesita. |
+| **D13** | El RUT se revisa y se guarda siempre con el mismo formato. | Evita inscribir dos veces a la misma persona. |
+
+## 3. Cobros y pagos
+
+| ID | Decisión | Por qué |
+| :--- | :--- | :--- |
+| **D14** | El sistema crea las cuotas y la credencial. | El tesorero no las carga una por una y no se olvida ninguna. |
+| **D15** | Si el sistema estuvo apagado, al encender crea lo que falta. | Un corte no deja meses sin cobrar. |
+| **D16** | No puede existir dos veces la misma cuota o credencial para una persona. | Evita cobrar dos veces. |
+| **D17** | Los valores se cambian desde el sistema, con el mes desde el que rigen. | El tesorero no depende de un programador. |
+| **D18** | Una deuda creada mantiene su monto. | Un cambio de valor no altera lo que una familia ya debía. |
+| **D19** | La primera cuota depende del día 15 \*. | Quien entra a fin de mes no paga un mes que casi no usó. |
+| **D20** | La credencial se paga completa en cualquier mes \*. | El registro es anual. |
+| **D21** | Las cuotas se adelantan hasta marzo \*. | En abril puede cambiar el valor. |
+| **D22** | Las cuotas se pagan en orden. | No quedan meses antiguos sin pagar entre meses pagados. |
+| **D23** | El sistema calcula el total del pago. | Evita errores al escribir montos. |
+| **D24** | Los pagos se anulan con un motivo, no se borran. | Todo cambio en el dinero se puede revisar después. |
+| **D25** | Para anular un pago antiguo se anulan primero los más nuevos \*. | Mantiene el orden de las cuotas. |
+| **D26** | Solo el tesorero y el administrador crean cobros y registran pagos. | El dinero tiene responsables claros. |
+| **D27** | El pago en línea queda para el final. Las opciones son Khipu y Fintoc \*. | El sistema ya sirve con pagos en efectivo y transferencia. |
+
+## 4. Receso y dinero de la unidad
+
+| ID | Decisión | Por qué |
+| :--- | :--- | :--- |
+| **D28** | El receso y el retiro funcionan igual. | Una sola regla es más fácil de entender y de aplicar. |
+| **D29** | El receso cuenta desde la fecha pedida, aunque se confirme después. | El apoderado no paga por la demora. |
+| **D30** | En un receso se perdonan las cuotas pendientes, pero no la credencial \*. | La persona deja de participar, pero su registro anual ya se cobró. |
+| **D31** | El saldo de la unidad se calcula con lo pagado y se acumula \*. | La unidad cuenta solo con dinero que existe. |
+| **D32** | Las compras del mes se juntan en una sola rendición. | El tesorero hace una sola transferencia. |
+
+## 5. Técnicas
+
+| ID | Decisión | Por qué | Qué se descartó |
+| :--- | :--- | :--- | :--- |
+| **D33** | Backend con Java 25 y Spring Boot 4. Frontend con React 19 y Astryx. | Están separados y se comunican por la API. | |
+| **D34** | Código y tablas simples. | Cualquier colaborador debe entenderlos al leerlos. | Capas y patrones que no hacen falta |
+| **D35** | La sesión usa una cookie segura. | Se puede cerrar desde el servidor en cualquier momento. | JWT |
+| **D36** | Las contraseñas se guardan cifradas con BCrypt. | No se pueden recuperar, ni siquiera con acceso a la base de datos. | |
+| **D37** | La API responde con objetos propios y nunca con las entidades. | Evita entregar por error datos de menores. | Devolver las entidades |
+| **D38** | Los identificadores son números. | Son simples de leer. La protección está en los permisos. | UUID |
+| **D39** | Las pruebas usan PostgreSQL en una base aparte. | Se prueba con el mismo motor que se usará de verdad. | H2 y Testcontainers |
+| **D40** | Hibernate actualiza las tablas mientras no haya datos reales. | Es más rápido al comenzar. Se volverá a evaluar antes de guardar datos reales. | Flyway, por ahora |
+| **D41** | El correo se enviará con Brevo, usando SMTP común. | El dominio del grupo ya estaba registrado ahí, y se puede cambiar de servicio sin tocar el código. | La cuenta de correo de una persona |
+| **D42** | Las fechas de cobro usan la hora de Chile. | El servidor puede estar en otro país. | |
