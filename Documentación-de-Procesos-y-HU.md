@@ -27,6 +27,7 @@
 | **HU021** | Lista de Atrasados | Quién debe y cuánto, según el rol. | `In progress` | [#21](https://github.com/Alexinho01/alborada-project/issues/21) |
 | **HU022** | Corrección de Cobros Extraordinarios | Corregir o anular un cobro hecho a una unidad o al grupo. | `In progress` | [#22](https://github.com/Alexinho01/alborada-project/issues/22) |
 | **HU023** | Cambio de la Credencial Fuera de Abril | El administrador propone el valor y lo confirman el Tesorero y el Responsable de Grupo. | `In progress` | [#23](https://github.com/Alexinho01/alborada-project/issues/23) |
+| **HU024** | Inicio, Pagos y Perfil del Apoderado | Ver en una sola parte si está al día, qué debe y qué pagó. | `In progress` | [#24](https://github.com/Alexinho01/alborada-project/issues/24) |
 
 
 ## 2. Diagramas de Secuencia

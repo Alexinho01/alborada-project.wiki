@@ -4,7 +4,7 @@
 
 ```mermaid
 graph LR
-    U[Navegador] --> F["Frontend<br/>React 19 y Astryx<br/>(por crear)"]
+    U[Navegador] --> F["Frontend<br/>React 19 y Astryx<br/>(en construcción)"]
     F -- "API /api" --> C[Controllers]
     subgraph Backend [Backend Spring Boot 4]
         C --> S[Services]

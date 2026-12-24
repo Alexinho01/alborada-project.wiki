@@ -66,7 +66,9 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | ID | Decisión | Por qué | Qué se descartó |
 | :--- | :--- | :--- | :--- |
 | **D33** | Backend con Java 25 y Spring Boot 4. Frontend con React 19 y Astryx. | Están separados y se comunican por la API. | |
-| **D50** | La interfaz usa el tema matcha de Astryx y se diseña primero para celular. | Sus verdes naturales calzan con un grupo scout, y lo que cabe en una pantalla chica también funciona en una grande. | |
+| **D50** | La interfaz usa los colores, las letras y la insignia del manual de marca, y se diseña primero para celular. | Las familias reconocen al grupo, y lo que cabe en una pantalla chica también funciona en una grande. | El tema matcha de Astryx, de tonos verdes |
+| **D51** | El apoderado tiene tres vistas: Inicio, Pagos y Mi perfil. En celular van en una barra abajo. | Son pocas opciones y quedan a mano. Los demás roles tienen más, por eso usan un menú lateral. | Un mismo menú para todos los roles |
+| **D52** | Las cuotas se muestran mes a mes, como pagadas o debidas. | La cuota cambia poco de valor, y lo que la familia necesita saber es qué mes le falta. | Un gráfico de barras |
 | **D34** | Código y tablas simples. | Cualquier colaborador debe entenderlos al leerlos. | Capas y patrones que no hacen falta |
 | **D35** | La sesión usa una cookie segura. | Se puede cerrar desde el servidor en cualquier momento. | JWT |
 | **D36** | Las contraseñas se guardan cifradas con BCrypt. | No se pueden recuperar, ni siquiera con acceso a la base de datos. | |
