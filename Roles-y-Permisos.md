@@ -29,6 +29,7 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Ver deudas | Todas | Todas | Todas | Su unidad | Solo la credencial | Las de sus beneficiarios |
 | Ver su propia credencial | Sí | Sí | Sí | Sí | Sí | Sí |
 | Corregir y anular cobros extraordinarios | Sí | Sí | No | No | No | No |
+| Ver RUT, dirección y fecha de nacimiento | Sí | No | Sí | Su unidad | Su unidad | Los de sus beneficiarios |
 | Ver quién pagó | Sí | Sí | No | No | No | No |
 
 ## 3. Reglas de acceso
