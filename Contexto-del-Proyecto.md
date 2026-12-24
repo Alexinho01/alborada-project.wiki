@@ -99,6 +99,10 @@ erDiagram
     pagos |o--o{ deudas : cancela
     cobros |o--o{ deudas : agrupa
     unidades |o--o{ cobros : "recibe cobro"
+    beneficiarios ||--o{ movimientos_saldo : "junta y usa saldo"
+    cobros |o--o{ movimientos_saldo : "deja saldo"
+    pagos |o--o{ movimientos_saldo : "usa o crea saldo"
+    usuarios ||--o{ movimientos_saldo : registra
     usuarios ||--o{ pagos : registra
     usuarios ||--o{ enlaces_acceso : recibe
     usuarios |o--o{ registro_cambios : genera
@@ -143,8 +147,20 @@ erDiagram
         bigint id PK
         text motivo
         numeric monto
+        numeric valor_venta
+        integer obligatorias
         date vence
         bigint unidad_id FK
+    }
+    movimientos_saldo {
+        bigint id PK
+        bigint beneficiario_id FK
+        timestamp fecha
+        numeric monto
+        text motivo
+        bigint cobro_id FK
+        bigint pago_id FK
+        bigint registrado_por FK
     }
     pagos {
         bigint id PK

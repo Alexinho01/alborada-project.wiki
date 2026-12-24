@@ -54,6 +54,17 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `GET /api/cobros` | Ver los cobros extraordinarios y cuántos los pagaron | Tesorero y administrador | HU022 |
 | `PUT /api/cobros/{id}` | Corregir un cobro completo | Tesorero y administrador | HU022 |
 | `POST /api/cobros/{id}/anular` | Anular un cobro completo con su motivo | Tesorero y administrador | HU022 |
+| `GET /api/beneficios` | Ver los beneficios y cuánto juntó cada uno | Tesorero y administrador | HU029 |
+| `POST /api/beneficios` | Crear un beneficio | Tesorero y administrador | HU029 |
+| `PUT /api/beneficios/{id}` | Corregir el nombre o el plazo | Tesorero y administrador | HU029 |
+| `POST /api/beneficios/{id}/anular` | Anular un beneficio con su motivo | Tesorero y administrador | HU029 |
+| `GET /api/beneficios/{id}/ventas` | Ver cuánto vendió cada beneficiario | Tesorero y administrador | HU029 |
+| `POST /api/beneficios/{id}/ventas` | Anotar una venta | Tesorero y administrador | HU029 |
+| `POST /api/beneficios/{id}/ventas/{beneficiarioId}/anular` | Anular una venta con su motivo | Tesorero y administrador | HU029 |
+| `GET /api/saldos` | Ver el saldo de cada beneficiario | Tesorero y administrador | HU029 |
+| `POST /api/saldos` | Cargar un saldo anterior o corregirlo | Tesorero y administrador | HU029 |
+| `GET /api/saldos/disponibles` | Ver los saldos que sirven para un pago | Tesorero y administrador | HU030 |
+| `GET /api/beneficiarios/{id}/saldo` | Ver el saldo y sus movimientos | Tesorero, administrador y sus apoderados | HU031 |
 | `POST /api/credenciales/{deudaId}/anular` | Anular una credencial agregada por error | Tesorero y administrador | HU022 |
 | `GET /api/mis-deudas` | Ver la credencial propia | Con sesión | HU017 |
 | `GET /api/noticias` | Leer las noticias, de 20 en 20 | Con sesión, según su rol y unidad | HU025 |

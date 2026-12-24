@@ -32,9 +32,9 @@
 | **HU026** | Inicio del Tesorero | Ver el dinero del grupo, de formación y de cada unidad al entrar. | `In review` | [#26](https://github.com/Alexinho01/alborada-project/issues/26) |
 | **HU027** | Planilla de Cuotas por Unidad | Trabajar con el mismo orden del Excel, sin escribir los totales a mano. | `In review` | [#27](https://github.com/Alexinho01/alborada-project/issues/27) |
 | **HU028** | Cambio de la Credencial por el Tesorero | Corregir su valor en cualquier mes de la temporada. Reemplaza las confirmaciones de la HU023. | `In review` | [#28](https://github.com/Alexinho01/alborada-project/issues/28) |
-| **HU029** | Beneficios del Comité | Crear rifas y otras ventas, y anotar cuánto vendió cada beneficiario. | `In progress` | [#29](https://github.com/Alexinho01/alborada-project/issues/29) |
-| **HU030** | Pago con Saldo del Beneficiario | Pagar cuotas, campamentos o eventos con lo que juntó al vender. | `In progress` | [#30](https://github.com/Alexinho01/alborada-project/issues/30) |
-| **HU031** | Saldo a Favor del Beneficiario | El apoderado ve el saldo y en qué se usó. | `In progress` | [#31](https://github.com/Alexinho01/alborada-project/issues/31) |
+| **HU029** | Beneficios del Comité | Crear rifas y otras ventas, y anotar cuánto vendió cada beneficiario. | `In review` | [#29](https://github.com/Alexinho01/alborada-project/issues/29) |
+| **HU030** | Pago con Saldo del Beneficiario | Pagar cuotas, campamentos o eventos con lo que juntó al vender. | `In review` | [#30](https://github.com/Alexinho01/alborada-project/issues/30) |
+| **HU031** | Saldo a Favor del Beneficiario | El apoderado ve el saldo y en qué se usó. | `In review` | [#31](https://github.com/Alexinho01/alborada-project/issues/31) |
 
 
 ## 2. Diagramas de Secuencia
