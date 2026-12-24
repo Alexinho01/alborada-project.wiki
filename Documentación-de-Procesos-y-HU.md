@@ -4,7 +4,7 @@
 
 | ID | Título | Descripción| Estado | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **HU001** | Gestión de Cobros | Generación automática de deudas mensuales. Se divide en HU017 a HU021. | `In progress` | [#1](https://github.com/Alexinho01/alborada-project/issues/1) |
+| **HU001** | Gestión de Cobros | Generación automática de deudas mensuales. Se divide en HU017 a HU021 y HU023. | `In progress` | [#1](https://github.com/Alexinho01/alborada-project/issues/1) |
 | **HU002** | Estado de Deuda | Consulta de Estado Beneficiario/a | `In progress` | [#2](https://github.com/Alexinho01/alborada-project/issues/2) |
 | **HU003** | Acceso a Información | Acceso a Información de Beneficiarios | `Backlog` | [#3](https://github.com/Alexinho01/alborada-project/issues/3) |
 | **HU004** | Pago de deudas | Pago de deudas asociadas a beneficiario | `Backlog` | [#4](https://github.com/Alexinho01/alborada-project/issues/4) |
@@ -26,6 +26,7 @@
 | **HU020** | Valores del Año | Cambiar el valor de la cuota y la credencial. | `In progress` | [#20](https://github.com/Alexinho01/alborada-project/issues/20) |
 | **HU021** | Lista de Atrasados | Quién debe y cuánto, según el rol. | `In progress` | [#21](https://github.com/Alexinho01/alborada-project/issues/21) |
 | **HU022** | Corrección de Cobros Extraordinarios | Corregir o anular un cobro hecho a una unidad o al grupo. | `In progress` | [#22](https://github.com/Alexinho01/alborada-project/issues/22) |
+| **HU023** | Cambio de la Credencial Fuera de Abril | El administrador propone el valor y lo confirman el Tesorero y el Responsable de Grupo. | `Backlog` | [#23](https://github.com/Alexinho01/alborada-project/issues/23) |
 
 
 ## 2. Diagramas de Secuencia
@@ -192,7 +193,18 @@ graph TD
     H -- No --> J
 ```
 
-### 3.6 Receso o Retiro (etapa 4)
+### 3.6 Cambio de la Credencial Fuera de Abril (HU023)
+
+``` mermaid
+graph TD
+    A[El administrador propone el valor nuevo] --> B[Queda pendiente para el Tesorero y el Responsable de Grupo]
+    B --> C{"¿Confirmaron los dos?"}
+    C -- No --> D[Sigue el valor anterior]
+    C -- "Sí" --> E[Rige el valor nuevo]
+    E --> F[Queda en el registro de cambios]
+```
+
+### 3.7 Receso o Retiro (etapa 4)
 
 ``` mermaid
 graph TD
@@ -206,7 +218,7 @@ graph TD
     G -- No --> I[Su historial se conserva]
 ```
 
-### 3.7 Rendición de Compras (etapa 6)
+### 3.8 Rendición de Compras (etapa 6)
 
 ``` mermaid
 graph TD

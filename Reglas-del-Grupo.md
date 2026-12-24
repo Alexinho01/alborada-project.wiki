@@ -29,7 +29,7 @@ Es el nombre que el grupo le da a la inscripción o registro anual.
 
 ### 1.3 Primer mes de una persona nueva
 
-Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los cobros parten cuando se inscriben.
+Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los cobros parten cuando se inscriben. En marzo no hay inscripciones, porque no hay actividades.
 
 | Día de inscripción | Primera cuota \* |
 | :--- | :--- |
@@ -46,7 +46,8 @@ Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los
 - Los valores se revisan en el primer Consejo de Grupo, a fines de marzo.
 - El valor nuevo rige desde abril. Enero, febrero y marzo quedan con el anterior.
 - El tesorero o el administrador lo ingresan antes del 1 de abril \*, porque ese día se crean las cuotas.
-- El valor de la credencial cambia solo en abril, porque vale para toda la temporada.
+- El valor de la credencial cambia en abril, porque vale para toda la temporada.
+- El administrador puede cambiarlo en otro mes, si lo confirman el Tesorero y el Responsable de Grupo.
 - Las cuotas pagadas y las de meses que ya comenzaron mantienen su monto. Las pendientes de meses que aún no comienzan toman el valor nuevo.
 
 ### 1.5 Cobros extraordinarios
