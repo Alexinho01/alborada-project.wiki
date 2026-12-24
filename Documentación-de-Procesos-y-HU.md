@@ -4,10 +4,21 @@
 
 | ID | Título | Descripción| Estado | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **HU001** | Gestión de Cobros | Generación automática de deudas mensuales. | `Backlog` | [#1](https://github.com/Alexinho01/alborada-project/issues/1) |
+| **HU001** | Gestión de Cobros | Generación automática de deudas mensuales. | `In progress` | [#1](https://github.com/Alexinho01/alborada-project/issues/1) |
 | **HU002** | Estado de Deuda | Consulta de Estado Beneficiario/a | `Backlog` | [#2](https://github.com/Alexinho01/alborada-project/issues/2) |
 | **HU003** | Acceso a Información | Acceso a Información de Beneficiarios | `Backlog` | [#3](https://github.com/Alexinho01/alborada-project/issues/3) |
 | **HU004** | Pago de deudas | Pago de deudas asociadas a beneficiario | `Backlog` | [#4](https://github.com/Alexinho01/alborada-project/issues/4) |
+| **HU005** | Creación Masiva de Deudas | El tesorero cobra a una unidad o a todo el grupo. | `Backlog` | [#5](https://github.com/Alexinho01/alborada-project/issues/5) |
+| **HU006** | Acceso al Sistema | Cada persona entra con su cuenta y ve lo de su rol. Se divide en HU007 a HU012. | `In progress` | [#6](https://github.com/Alexinho01/alborada-project/issues/6) |
+| **HU007** | Creación de Cuentas | El administrador crea las cuentas y envía el enlace. | `In progress` | [#7](https://github.com/Alexinho01/alborada-project/issues/7) |
+| **HU008** | Creación y Recuperación de Contraseña | Cada persona define su contraseña con un enlace. | `In progress` | [#8](https://github.com/Alexinho01/alborada-project/issues/8) |
+| **HU009** | Inicio de Sesión | Entrar con correo o teléfono. | `In progress` | [#9](https://github.com/Alexinho01/alborada-project/issues/9) |
+| **HU010** | Cambio de Rol | Elegir con qué rol se trabaja. | `In progress` | [#10](https://github.com/Alexinho01/alborada-project/issues/10) |
+| **HU011** | Registro de Cambios | Quién hizo cada cambio y cuándo. | `In progress` | [#11](https://github.com/Alexinho01/alborada-project/issues/11) |
+| **HU012** | Envío de Enlace por Correo | El sistema envía el enlace al correo. | `Backlog` | [#12](https://github.com/Alexinho01/alborada-project/issues/12) |
+| **HU013** | Gestión de Beneficiarios y Apoderados | Beneficiarios de la unidad y sus apoderados. Se divide en HU014 y HU015. | `Backlog` | [#13](https://github.com/Alexinho01/alborada-project/issues/13) |
+| **HU014** | Inscripción de Beneficiario | Inscribir al beneficiario con su apoderado. | `Backlog` | [#14](https://github.com/Alexinho01/alborada-project/issues/14) |
+| **HU015** | Segundo Apoderado | Agregar o quitar un segundo apoderado. | `Backlog` | [#15](https://github.com/Alexinho01/alborada-project/issues/15) |
 
 
 ## 2. Diagramas de Secuencia

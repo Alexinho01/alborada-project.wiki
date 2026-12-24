@@ -67,7 +67,7 @@ classDiagram
     Dirigente "1..* " -- " 1" Unidad : gestiona
     Unidad "1 " -- " 1..*" Beneficiario : contiene
     
-    Apoderado "1  " -- "  1..*" Beneficiario : responsable
+    Apoderado "1..2  " -- "  1..*" Beneficiario : responsable
     
     Beneficiario "1 " -- " 1" FichaMedica : posee
     Beneficiario "1 " -- " 0..*" Deuda : contrae
