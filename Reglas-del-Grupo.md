@@ -52,6 +52,8 @@ Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los
 - Los define el tesorero, para una unidad o para todo el grupo.
 - Cada uno tiene motivo, monto y fecha de plazo.
 - Un dirigente no crea cobros.
+- Antes de cobrar a todo el grupo, el tesorero escribe el monto en palabras. Por ejemplo, para $150.000 escribe "ciento cincuenta mil".
+- Un cobro con error se corrige o se anula completo, con un motivo. Si alguien ya lo pagó, primero se anulan esos pagos.
 
 ### 1.6 Descuentos y becas
 
@@ -74,8 +76,10 @@ stateDiagram-v2
     Pendiente --> Pagada: el tesorero registra el pago
     Pagada --> Pendiente: se anula el pago
     Pendiente --> Perdonada: la persona queda en receso o retiro
+    Pendiente --> Anulada: se anula el cobro extraordinario
     Pagada --> [*]
     Perdonada --> [*]
+    Anulada --> [*]
 ```
 
 Una deuda atrasada es una deuda pendiente que pasó su plazo.
@@ -129,7 +133,7 @@ Lo que ya se pagó se queda en la unidad anterior.
 
 ## 7. Acciones delicadas
 
-El receso, el retiro y el cambio de unidad se confirman en dos pasos. Primero el sistema pregunta si la persona está segura y después le pide escribir un texto.
+El receso, el retiro y el cambio de unidad se confirman en dos pasos. Primero el sistema pregunta si la persona está segura y después le pide escribir un texto. En un cobro a todo el grupo, el texto es el monto en palabras.
 
 ## 8. Privacidad
 

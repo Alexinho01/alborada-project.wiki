@@ -25,6 +25,7 @@
 | **HU019** | Anulación de Pagos | Corregir un pago mal registrado sin borrarlo. | `In progress` | [#19](https://github.com/Alexinho01/alborada-project/issues/19) |
 | **HU020** | Valores del Año | Cambiar el valor de la cuota y la credencial. | `In progress` | [#20](https://github.com/Alexinho01/alborada-project/issues/20) |
 | **HU021** | Lista de Atrasados | Quién debe y cuánto, según el rol. | `In progress` | [#21](https://github.com/Alexinho01/alborada-project/issues/21) |
+| **HU022** | Corrección de Cobros Extraordinarios | Corregir o anular un cobro hecho a una unidad o al grupo. | `Backlog` | [#22](https://github.com/Alexinho01/alborada-project/issues/22) |
 
 
 ## 2. Diagramas de Secuencia
@@ -173,7 +174,25 @@ graph TD
     D --> E[Sus deudas vuelven a quedar pendientes]
 ```
 
-### 3.5 Receso o Retiro (etapa 4)
+### 3.5 Cobro Extraordinario (HU005, HU022)
+
+``` mermaid
+graph TD
+    A[El tesorero ingresa motivo, monto y plazo] --> B{"¿Es para todo el grupo?"}
+    B -- "Sí" --> C["Escribe el monto en palabras<br/>150000: ciento cincuenta mil"]
+    C --> D{"¿Coincide con el monto?"}
+    D -- No --> C
+    D -- "Sí" --> E[Se crea una deuda por beneficiario]
+    B -- No --> E
+    E --> F{"¿Tenía un error?"}
+    F -- No --> G[Las familias pagan]
+    F -- "Sí" --> H{"¿Alguien ya pagó?"}
+    H -- "Sí" --> I[Se anulan primero esos pagos]
+    I --> J[Se corrige o se anula el cobro completo]
+    H -- No --> J
+```
+
+### 3.6 Receso o Retiro (etapa 4)
 
 ``` mermaid
 graph TD
@@ -187,7 +206,7 @@ graph TD
     G -- No --> I[Su historial se conserva]
 ```
 
-### 3.6 Rendición de Compras (etapa 6)
+### 3.7 Rendición de Compras (etapa 6)
 
 ``` mermaid
 graph TD

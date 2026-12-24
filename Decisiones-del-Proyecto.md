@@ -43,6 +43,8 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D25** | Para anular un pago antiguo se anulan primero los más nuevos \*. | Mantiene el orden de las cuotas. |
 | **D26** | Solo el tesorero y el administrador crean cobros y registran pagos. | El dinero tiene responsables claros. |
 | **D27** | El pago en línea queda para el final. Las opciones son Khipu y Fintoc \*. | El sistema ya sirve con pagos en efectivo y transferencia. |
+| **D43** | Para cobrar a todo el grupo se escribe el monto en palabras. | Un cero de más llegaría a todas las familias. Escribirlo obliga a revisar la cifra. |
+| **D44** | Un cobro extraordinario se corrige o se anula completo. | El tesorero arregla el error una vez y no familia por familia. |
 
 ## 4. Receso y dinero de la unidad
 
