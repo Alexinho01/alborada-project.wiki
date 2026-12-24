@@ -31,6 +31,9 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Corregir y anular cobros extraordinarios | Sí | Sí | No | No | No | No |
 | Ver RUT, dirección y fecha de nacimiento | Sí | No | Sí | Su unidad | Su unidad | Los de sus beneficiarios |
 | Ver quién pagó | Sí | Sí | No | No | No | No |
+| Publicar noticias | Grupo o unidad | Grupo o unidad | Grupo o unidad | Su unidad | Su unidad | No |
+| Corregir noticias | Las suyas | Las suyas | Las suyas | Las suyas | Las suyas | No |
+| Quitar noticias | Todas | Las suyas | Las suyas | Las suyas | Las suyas | No |
 
 ## 3. Reglas de acceso
 

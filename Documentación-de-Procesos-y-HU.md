@@ -28,6 +28,7 @@
 | **HU022** | Corrección de Cobros Extraordinarios | Corregir o anular un cobro hecho a una unidad o al grupo. | `In progress` | [#22](https://github.com/Alexinho01/alborada-project/issues/22) |
 | **HU023** | Cambio de la Credencial Fuera de Abril | El administrador propone el valor y lo confirman el Tesorero y el Responsable de Grupo. | `In progress` | [#23](https://github.com/Alexinho01/alborada-project/issues/23) |
 | **HU024** | Inicio, Pagos y Perfil del Apoderado | Ver en una sola parte si está al día, qué debe y qué pagó. | `In progress` | [#24](https://github.com/Alexinho01/alborada-project/issues/24) |
+| **HU025** | Noticias del Grupo y las Unidades | Informar a las familias de una unidad o de todo el grupo. | `Ready` | [#25](https://github.com/Alexinho01/alborada-project/issues/25) |
 
 
 ## 2. Diagramas de Secuencia
@@ -228,4 +229,20 @@ graph TD
     C --> D{"¿El tesorero la acepta?"}
     D -- "Sí" --> E[Se suma a la transferencia del mes]
     D -- No --> F[No se devuelve]
+```
+
+### 3.9 Publicación de una Noticia (HU025)
+
+```mermaid
+flowchart TD
+    A[Escribir el título y el texto] --> B{"¿Quién publica?"}
+    B -->|Dirigente de unidad| C[Va a su unidad]
+    B -->|Dirigente de grupo, Tesorero o Administrador| D[Elige todo el grupo o una unidad]
+    C --> E[Revisar cómo queda]
+    D --> E
+    E --> F{"¿Está bien?"}
+    F -->|No| A
+    F -->|Sí| G[Publicar]
+    G --> H[La ven las familias que corresponde]
+    G --> I[Queda en el registro de cambios]
 ```

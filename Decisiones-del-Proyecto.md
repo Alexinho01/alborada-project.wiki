@@ -61,13 +61,21 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D32** | Las compras del mes se juntan en una sola rendición. | El tesorero hace una sola transferencia. |
 | **D48** | El dinero de la credencial se cuenta aparte. | Es de la Asociación. Sumarlo mostraría un saldo que el grupo no puede gastar. |
 
-## 5. Técnicas
+## 5. Noticias
+
+| ID | Decisión | Por qué |
+| :--- | :--- | :--- |
+| **D53** | Un dirigente de unidad publica solo para su unidad. Los dirigentes de grupo, el Tesorero y el Administrador eligen una unidad o todo el grupo. | Cada familia recibe la información que le corresponde. |
+| **D54** | Las noticias van sin fotos. | En las fotos aparecen menores, y publicarlas necesita la autorización de sus familias. |
+| **D55** | Una noticia quitada se oculta, no se borra. | Se puede revisar qué se informó y quién lo hizo. |
+
+## 6. Técnicas
 
 | ID | Decisión | Por qué | Qué se descartó |
 | :--- | :--- | :--- | :--- |
 | **D33** | Backend con Java 25 y Spring Boot 4. Frontend con React 19 y Astryx. | Están separados y se comunican por la API. | |
 | **D50** | La interfaz usa los colores, las letras y la insignia del manual de marca, y se diseña primero para celular. | Las familias reconocen al grupo, y lo que cabe en una pantalla chica también funciona en una grande. | El tema matcha de Astryx, de tonos verdes |
-| **D51** | El apoderado tiene tres vistas: Inicio, Pagos y Mi perfil. En celular van en una barra abajo. | Son pocas opciones y quedan a mano. Los demás roles tienen más, por eso usan un menú lateral. | Un mismo menú para todos los roles |
+| **D51** | El apoderado tiene tres vistas: Inicio, Pagos y Mi perfil. En celular van en una barra abajo y en computador, arriba. | Son pocas opciones y quedan a mano. Los demás roles tienen más, por eso usan un menú lateral. | Un mismo menú para todos los roles |
 | **D52** | Las cuotas se muestran mes a mes, como pagadas o debidas. | La cuota cambia poco de valor, y lo que la familia necesita saber es qué mes le falta. | Un gráfico de barras |
 | **D34** | Código y tablas simples. | Cualquier colaborador debe entenderlos al leerlos. | Capas y patrones que no hacen falta |
 | **D35** | La sesión usa una cookie segura. | Se puede cerrar desde el servidor en cualquier momento. | JWT |

@@ -169,3 +169,4 @@ El receso, el retiro y el cambio de unidad se confirman en dos pasos. Primero el
 - El apoderado autoriza el uso de los datos. Se guardan la fecha y el texto que aceptó \*.
 - La autorización para enviar avisos por WhatsApp se pide por separado.
 - La ficha médica todavía no se guarda \*.
+- En las noticias no se escriben nombres de quienes deben ni datos de salud, porque las leen muchas familias.
