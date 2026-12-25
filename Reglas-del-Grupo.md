@@ -169,7 +169,8 @@ Lo que ya se pagó se queda en la unidad anterior.
 - El sistema junta las compras del mes de toda la unidad en una sola rendición. El tesorero del grupo acepta o rechaza cada compra.
 - El total aceptado se devuelve en una sola transferencia al tesorero de unidad, y el tesorero del grupo la registra. Cada unidad define quién es su tesorero de unidad.
 - Hay una semana para rendir el mes anterior. Lo que se rinde después no se considera.
-- Para gastar más que el saldo, la unidad hace una solicitud al tesorero.
+- Para gastar más que el saldo, la unidad hace una solicitud al tesorero. Si la acepta, lo que falta sale del dinero del grupo.
+- El tesorero revisa las compras cuando quiera y hace un solo pago por unidad, desde el día 8 del mes siguiente.
 - El tesorero anota los gastos que se pagan con el dinero del grupo y de formación.
 
 ## 7. Acciones delicadas
