@@ -114,10 +114,18 @@ erDiagram
     reuniones ||--o{ asistencias : anota
     beneficiarios ||--o{ asistencias : tiene
     unidades |o--o{ eventos : organiza
+    unidades |o--o{ gastos : compra
+    usuarios ||--o{ gastos : sube
+    gastos ||--|| boletas : tiene
+    unidades ||--o{ transferencias : recibe
+    transferencias |o--o{ gastos : devuelve
+    cobros |o--o{ gastos : "tiene gastos"
+    usuarios |o--o{ unidades : "es tesorero de unidad"
 
     unidades {
         bigint id PK
         varchar nombre
+        bigint tesorero_id FK
     }
     usuarios {
         bigint id PK
@@ -223,6 +231,35 @@ erDiagram
         timestamp anulado_fecha
         text anulado_motivo
     }
+    gastos {
+        bigint id PK
+        text que
+        text para_que
+        bigint monto
+        date fecha
+        varchar sale_de
+        varchar estado
+        text motivo
+        bigint unidad_id FK
+        bigint cobro_id FK
+        bigint usuario_id FK
+        bigint transferencia_id FK
+    }
+    boletas {
+        bigint id PK
+        text tipo
+        bytea archivo
+        bigint gasto_id FK
+    }
+    transferencias {
+        bigint id PK
+        varchar mes
+        date fecha
+        bigint monto
+        bigint unidad_id FK
+        bigint recibe_id FK
+        bigint registrada_por FK
+    }
     valores {
         bigint id PK
         varchar tipo
@@ -248,7 +285,7 @@ erDiagram
 
 | Tabla | Qué guarda |
 | :--- | :--- |
-| `unidades` | Las seis unidades del grupo |
+| `unidades` | Las seis unidades del grupo y su tesorero de unidad |
 | `usuarios` | Las cuentas de todas las personas que entran al sistema |
 | `roles` y `usuarios_roles` | Los roles y quién los tiene |
 | `beneficiarios` | Los datos de cada beneficiario, su etapa, su contacto de emergencia y si entregó sus papeles |
@@ -262,6 +299,9 @@ erDiagram
 | `reuniones` | Los días de cada unidad, con o sin actividad |
 | `asistencias` | Si cada beneficiario vino, faltó o justificó en una reunión |
 | `eventos` | El calendario. La unidad queda vacía si es de todo el grupo |
+| `gastos` | Las compras de las unidades y los gastos del grupo y de formación |
+| `boletas` | La foto o el PDF de cada boleta |
+| `transferencias` | Lo que se devolvió a cada unidad, una vez por mes |
 | `valores` | El valor de la cuota y la credencial, y desde cuándo rige |
 | `enlaces_acceso` | Los enlaces para crear la contraseña |
 | `registro_cambios` | Quién hizo cada cambio y cuándo |

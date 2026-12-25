@@ -83,6 +83,18 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `GET /api/eventos` | Ver el calendario | Con sesión, según su rol | HU035 |
 | `POST`, `PUT` y `DELETE /api/eventos` | Ingresar, corregir o quitar un evento | Dirigentes en su unidad. Los del grupo: dirigentes de grupo, tesorero y comité. Todos: administrador | HU035 |
 | `PUT` y `DELETE /api/usuarios/{id}/comite` | Dar o quitar el rol del comité | Administrador | HU036 |
+| `GET /api/rendiciones/unidad` | Ver la rendición de un mes de la unidad | Dirigentes de la unidad | HU037 |
+| `POST /api/rendiciones/compras` | Subir una compra con su boleta | Dirigentes de la unidad | HU037 |
+| `PUT /api/rendiciones/tesorero-unidad` | Elegir al tesorero de unidad | Responsable de Unidad | HU037 |
+| `GET /api/rendiciones` | Ver las rendiciones de un mes de todas las unidades | Tesorero y administrador | HU038 |
+| `GET /api/rendiciones/pendientes` | Ver las rendiciones que faltan por revisar o transferir | Tesorero y administrador | HU038 |
+| `GET /api/rendiciones/{unidadId}/{mes}` | Ver la rendición de una unidad | Tesorero y administrador | HU038 |
+| `PUT /api/gastos/{id}/revision` | Aceptar o rechazar una compra | Tesorero y administrador | HU038 |
+| `POST /api/rendiciones/{unidadId}/{mes}/transferencia` | Registrar la transferencia y cerrar el mes | Tesorero y administrador | HU038 |
+| `GET /api/gastos` | Ver los gastos del grupo y de formación | Tesorero y administrador | HU040 |
+| `POST /api/gastos` | Anotar un gasto con su boleta | Tesorero y administrador | HU040 |
+| `POST /api/gastos/{id}/anular` | Anular un gasto con su motivo | Tesorero y administrador | HU040 |
+| `GET /api/boletas/{gastoId}` | Ver una boleta | Dirigentes de la unidad que compró, tesorero y administrador | HU037, HU040 |
 | `GET /api/credenciales` | Ver las credenciales de dirigentes y apoderados | Tesorero y administrador | HU017 |
 | `POST /api/credenciales` | Agregar una credencial | Tesorero y administrador | HU017 |
 | `GET /api/pagos` | Ver el historial de pagos | Tesorero y administrador | HU018 |

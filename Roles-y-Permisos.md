@@ -42,6 +42,12 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Cambiar patrulla, etapa, papeles y contacto | Sí | No | No | Su unidad | Su unidad | No |
 | Ver la asistencia | Sí | No | Sí | Su unidad | Su unidad | No |
 | Pasar la lista | No | No | No | Su unidad | Su unidad | No |
+| Subir compras con su boleta | No | No | No | Su unidad | Su unidad | No |
+| Elegir al tesorero de unidad | No | No | No | Su unidad | No | No |
+| Ver el dinero de la unidad | Todas | Todas | No | Su unidad | No | No |
+| Revisar rendiciones y registrar la transferencia | Sí | Sí | No | No | No | No |
+| Anotar y anular gastos del grupo y de formación | Sí | Sí | No | No | No | No |
+| Ver boletas | Todas | Todas | No | Las de su unidad | Las de su unidad | No |
 | Ver el calendario | Todo | Todo | Todo | Todo | Todo | El del grupo y el de sus beneficiarios activos |
 | Ingresar eventos | Todos | Los del grupo | Los del grupo | Su unidad | Su unidad | No |
 
