@@ -58,7 +58,7 @@ Las personas nuevas tienen cerca de dos semanas de prueba fuera del sistema. Los
 
 ### 1.5 Cobros extraordinarios
 
-- Son cobros aparte de la cuota y la credencial, por ejemplo un campamento.
+- Son cobros aparte de la cuota y la credencial, por ejemplo los materiales de una unidad.
 - Los define el tesorero, para una unidad o para todo el grupo.
 - Cada uno tiene motivo, monto y fecha de plazo.
 - Un dirigente no crea cobros.
@@ -82,11 +82,35 @@ El sistema todavía no los considera \*.
 - Si el beneficiario se retira, su saldo queda para el grupo.
 - Por ejemplo, con una hoja de $2.500 y 2 obligatorias, quien vende 6 deja $5.000 al grupo y junta $10.000 de saldo.
 
+### 1.8 Campamentos
+
+- El tesorero anota cada costo, como los buses, el camión y la estadía, y elige quiénes van.
+- El precio sale de dividir los costos entre los que pagan. Sube a la centena siguiente.
+- Pagan los beneficiarios y los apoderados que van. Los dirigentes en general no pagan.
+- El camión se divide solo entre los beneficiarios.
+- La estadía de los dirigentes se divide entre los beneficiarios y apoderados que van.
+- En cada costo se elige si también lo pagan los apoderados \*.
+- Las familias pueden pagar en varias veces hasta el plazo.
+- El grupo le paga a cada proveedor. Si todavía falta por juntar, pone la diferencia.
+- Si alguien se baja, el precio de los demás no cambia \*.
+- Lo que sobra o falta al final va al dinero del grupo o sale de él \*.
+- Los apoderados ven los costos y entre cuántas personas se dividen.
+
+Ejemplo con 65 beneficiarios, sin apoderados que paguen:
+
+| Costo | Cuenta | Total |
+| :--- | :--- | ---: |
+| Buses | 2 x $720.000 | $1.440.000 |
+| Camión | Uno solo | $600.000 |
+| Estadía | 84 personas x 7 días x $8.000 | $4.704.000 |
+| **Total** | | **$6.744.000** |
+| **Cada beneficiario** | $6.744.000 / 65, a la centena siguiente | **$103.800** |
+
 ## 2. Pagos
 
 - El dinero llega directo al tesorero, en efectivo o por transferencia. No pasa por un dirigente.
 - Se marcan las deudas que se pagan y el sistema calcula el total. Nadie escribe montos.
-- La cuota y la credencial se pagan completas. Los abonos son solo para eventos.
+- La cuota y la credencial se pagan completas. Los abonos son solo para campamentos y otros eventos.
 - Un pago es de una sola persona. Dos hermanos son dos pagos.
 - Un pago con error se anula, no se borra. Queda guardado quién lo anuló, cuándo y por qué, y sus deudas vuelven a quedar pendientes.
 - Para anular un pago antiguo se anulan primero los de meses más nuevos \*.

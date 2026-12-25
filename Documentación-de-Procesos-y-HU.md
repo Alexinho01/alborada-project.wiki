@@ -44,6 +44,10 @@
 | **HU038** | Revisión de Rendiciones | El tesorero revisa las compras y registra la devolución. | `In review` | [#38](https://github.com/Alexinho01/alborada-project/issues/38) |
 | **HU039** | Solicitud para Gastar Más | La unidad pide dinero antes de gastar más de lo que tiene. | `In progress` | [#39](https://github.com/Alexinho01/alborada-project/issues/39) |
 | **HU040** | Gastos del Grupo y de Formación | El tesorero anota cada gasto con su boleta. | `In review` | [#40](https://github.com/Alexinho01/alborada-project/issues/40) |
+| **HU041** | Creación de un Campamento | El tesorero anota los costos y el sistema calcula el precio. | `Ready` | [#41](https://github.com/Alexinho01/alborada-project/issues/41) |
+| **HU042** | Abonos de un Campamento | Las familias pagan en varias veces. | `Ready` | [#42](https://github.com/Alexinho01/alborada-project/issues/42) |
+| **HU043** | Desglose del Campamento | El apoderado ve por qué cuesta lo que cuesta. | `Ready` | [#43](https://github.com/Alexinho01/alborada-project/issues/43) |
+| **HU044** | Gastos de un Campamento | Compara lo previsto, lo juntado y lo gastado. | `Ready` | [#44](https://github.com/Alexinho01/alborada-project/issues/44) |
 
 
 ## 2. Diagramas de Secuencia
@@ -280,4 +284,20 @@ flowchart TD
     G -->|Sí| H[Aparece en el calendario]
     E -->|No| H
     H --> I[Queda en el registro de cambios]
+```
+
+### 3.11 Campamento (HU041 a HU044)
+
+```mermaid
+flowchart TD
+    A[El tesorero anota los costos] --> B[Elige quiénes van]
+    B --> C[El sistema calcula el precio por persona]
+    C --> D{"¿Está bien?"}
+    D -->|No| A
+    D -->|Sí| E[Cada persona que paga queda con su deuda]
+    E --> F[Las familias ven el desglose y abonan]
+    E --> G[El grupo le paga a los proveedores]
+    G --> H[El tesorero sube cada boleta]
+    F --> I[El sistema compara lo juntado con lo gastado]
+    H --> I
 ```

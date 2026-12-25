@@ -51,6 +51,8 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D46** | El tesorero cambia el valor de la credencial en cualquier mes de la temporada, con un motivo. | Un valor mal puesto se debe poder corregir rápido. El cambio queda en el registro con su motivo. |
 | **D47** | La credencial que no se pagó en su temporada vence y no se arrastra. | Vale por un año. Pagarla después de la temporada no sirve, y en abril comienza otra. |
 | **D49** | El pago de una credencial no se anula después de su temporada. | Quedaría vencida y no se podría volver a registrar. |
+| **D66** | El precio de un campamento lo calcula el sistema con sus costos y quiénes van. | Evita sacar la cuenta en una planilla y permite mostrarles el desglose a las familias. |
+| **D67** | El dinero de cada campamento se cuenta aparte del dinero del grupo. | Se ve si lo juntado alcanza para lo que se debe pagar. |
 
 ## 4. Receso y dinero de la unidad
 
