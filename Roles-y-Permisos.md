@@ -10,6 +10,7 @@
 | Asistente de Grupo | Ve todas las unidades y apoya al Responsable de Grupo. |
 | Responsable de Unidad | Está a cargo de su unidad y sabe quién debe y cuánto. |
 | Asistente de Unidad | Apoya en su unidad. Solo ve si la credencial está pagada. |
+| Comité de Apoderados | Ingresa las actividades de todo el grupo. Lo usan la presidencia y la secretaría del comité. |
 | Apoderado | Ve a los beneficiarios a su cargo, sus deudas y sus pagos. |
 
 Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba a la derecha elige con cuál trabaja y ve solo lo de ese rol. Al entrar, el sistema parte con el último que usó.
@@ -33,10 +34,18 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Corregir y anular cobros extraordinarios | Sí | Sí | No | No | No | No |
 | Ver RUT, dirección y fecha de nacimiento | Sí | No | Sí | Su unidad | Su unidad | Los de sus beneficiarios |
 | Ver quién pagó | Sí | Sí | No | No | No | No |
-| Leer noticias | Todas | Todas | Todas | Su unidad y el grupo | Su unidad y el grupo | Las del grupo y las de sus beneficiarios activos |
-| Publicar noticias | Grupo o unidad | Grupo o unidad | Grupo o unidad | Su unidad | Su unidad | No |
-| Corregir noticias | Las suyas | Las suyas | Las suyas | Las suyas | Las suyas | No |
-| Quitar noticias | Todas | Las suyas | Las suyas | Las suyas | Las suyas | No |
+| Leer avisos | Todos | Todos | Todos | Su unidad y el grupo | Su unidad y el grupo | Los del grupo y los de sus beneficiarios activos |
+| Publicar avisos | Grupo o unidad | Grupo o unidad | Grupo o unidad | Su unidad | Su unidad | No |
+| Corregir avisos | Los suyos | Los suyos | Los suyos | Los suyos | Los suyos | No |
+| Quitar avisos | Todos | Los suyos | Los suyos | Los suyos | Los suyos | No |
+| Ver patrulla, etapa, papeles y contacto de emergencia | Sí | No | Sí | Su unidad | Su unidad | No |
+| Cambiar patrulla, etapa, papeles y contacto | Sí | No | No | Su unidad | Su unidad | No |
+| Ver la asistencia | Sí | No | Sí | Su unidad | Su unidad | No |
+| Pasar la lista | No | No | No | Su unidad | Su unidad | No |
+| Ver el calendario | Todo | Todo | Todo | Todo | Todo | El del grupo y el de sus beneficiarios activos |
+| Ingresar eventos | Todos | Los del grupo | Los del grupo | Su unidad | Su unidad | No |
+
+El Comité de Apoderados ve todo el calendario e ingresa los eventos del grupo. No ve beneficiarios, cobros, pagos ni asistencia. Quien además es apoderado cambia de rol para ver lo de su familia.
 
 ## 3. Reglas de acceso
 

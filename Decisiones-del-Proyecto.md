@@ -24,6 +24,8 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D11** | Las personas no se borran, quedan inactivas. | Se conserva el historial de pagos, y pueden volver. |
 | **D12** | La fecha de nacimiento es obligatoria y la dirección es opcional. | Se piden solo los datos que el grupo necesita. |
 | **D13** | El RUT se revisa y se guarda siempre con el mismo formato. | Evita inscribir dos veces a la misma persona. |
+| **D62** | La etapa actual la pone el dirigente cuando la entrega. La que corresponde por edad la calcula el sistema. | Se nota de inmediato a quién le falta avanzar. |
+| **D63** | La asistencia no cuenta los días sin actividad. | A nadie le baja el porcentaje por una reunión que no se hizo. |
 
 ## 3. Cobros y pagos
 
@@ -63,13 +65,16 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D58** | Lo que un beneficiario vende de más en un beneficio queda como saldo suyo, separado del dinero del grupo. | Ese dinero es para sus propios pagos y se guarda de un año a otro. |
 | **D48** | El dinero de la credencial se cuenta aparte. | Es de la Asociación. Sumarlo mostraría un saldo que el grupo no puede gastar. |
 
-## 5. Noticias
+## 5. Avisos y calendario
 
 | ID | Decisión | Por qué |
 | :--- | :--- | :--- |
 | **D53** | Un dirigente de unidad publica solo para su unidad. Los dirigentes de grupo, el Tesorero y el Administrador eligen una unidad o todo el grupo. | Cada familia recibe la información que le corresponde. |
-| **D54** | Las noticias van sin fotos. | En las fotos aparecen menores, y publicarlas necesita la autorización de sus familias. |
-| **D55** | Una noticia quitada se oculta, no se borra. | Se puede revisar qué se informó y quién lo hizo. |
+| **D54** | Los avisos van sin fotos. | En las fotos aparecen menores, y publicarlas necesita la autorización de sus familias. |
+| **D55** | Un aviso quitado se oculta, no se borra. | Se puede revisar qué se informó y quién lo hizo. |
+| **D59** | Existe un calendario de todo el grupo, además del de cada unidad. | Los dirigentes saben cuándo otra unidad tiene un evento y evitan que coincidan. |
+| **D60** | Si dos eventos coinciden, el sistema avisa y deja guardar. | A veces dos unidades salen el mismo día a propósito. |
+| **D61** | El Comité de Apoderados tiene su propio rol, solo para el calendario. | Organiza las actividades del grupo y no necesita ver datos de otras familias. |
 
 ## 6. Técnicas
 
@@ -77,7 +82,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | :--- | :--- | :--- | :--- |
 | **D33** | Backend con Java 25 y Spring Boot 4. Frontend con React 19 y Astryx. | Están separados y se comunican por la API. | |
 | **D50** | La interfaz usa los colores, las letras y la insignia del manual de marca, y se diseña primero para celular. | Las familias reconocen al grupo, y lo que cabe en una pantalla chica también funciona en una grande. | El tema matcha de Astryx, de tonos verdes |
-| **D51** | El apoderado tiene tres vistas: Inicio, Pagos y Mi perfil. En celular van en una barra abajo y en computador, arriba. | Son pocas opciones y quedan a mano. Los demás roles tienen más, por eso usan un menú lateral. | Un mismo menú para todos los roles |
+| **D51** | El apoderado tiene cuatro vistas: Inicio, Pagos, Avisos y Mi perfil. En celular van en una barra abajo y en computador, arriba. | Son pocas opciones y quedan a mano. Los demás roles tienen más, por eso usan un menú lateral. | Un mismo menú para todos los roles |
 | **D52** | Las cuotas se muestran mes a mes, como pagadas o debidas. | La cuota cambia poco de valor, y lo que la familia necesita saber es qué mes le falta. | Un gráfico de barras |
 | **D57** | El tesorero ve una planilla por unidad, con los meses en columnas. En computador usa un menú al lado. | Sigue el orden del Excel que ya conoce, y sus secciones no caben arriba. | Una lista simple de personas |
 | **D34** | Código y tablas simples. | Cualquier colaborador debe entenderlos al leerlos. | Capas y patrones que no hacen falta |

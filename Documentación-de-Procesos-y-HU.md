@@ -27,14 +27,19 @@
 | **HU021** | Lista de Atrasados | Quién debe y cuánto, según el rol. | `In progress` | [#21](https://github.com/Alexinho01/alborada-project/issues/21) |
 | **HU022** | Corrección de Cobros Extraordinarios | Corregir o anular un cobro hecho a una unidad o al grupo. | `In progress` | [#22](https://github.com/Alexinho01/alborada-project/issues/22) |
 | **HU023** | Cambio de la Credencial Fuera de Abril | El administrador propone el valor y lo confirman el Tesorero y el Responsable de Grupo. | `In progress` | [#23](https://github.com/Alexinho01/alborada-project/issues/23) |
-| **HU024** | Inicio, Pagos y Perfil del Apoderado | Ver en una sola parte si está al día, qué debe y qué pagó. | `In progress` | [#24](https://github.com/Alexinho01/alborada-project/issues/24) |
-| **HU025** | Noticias del Grupo y las Unidades | Informar a las familias de una unidad o de todo el grupo. | `In progress` | [#25](https://github.com/Alexinho01/alborada-project/issues/25) |
-| **HU026** | Inicio del Tesorero | Ver el dinero del grupo, de formación y de cada unidad al entrar. | `In review` | [#26](https://github.com/Alexinho01/alborada-project/issues/26) |
-| **HU027** | Planilla de Cuotas por Unidad | Trabajar con el mismo orden del Excel, sin escribir los totales a mano. | `In review` | [#27](https://github.com/Alexinho01/alborada-project/issues/27) |
-| **HU028** | Cambio de la Credencial por el Tesorero | Corregir su valor en cualquier mes de la temporada. Reemplaza las confirmaciones de la HU023. | `In review` | [#28](https://github.com/Alexinho01/alborada-project/issues/28) |
-| **HU029** | Beneficios del Comité | Crear rifas y otras ventas, y anotar cuánto vendió cada beneficiario. | `In review` | [#29](https://github.com/Alexinho01/alborada-project/issues/29) |
-| **HU030** | Pago con Saldo del Beneficiario | Pagar cuotas, campamentos o eventos con lo que juntó al vender. | `In review` | [#30](https://github.com/Alexinho01/alborada-project/issues/30) |
-| **HU031** | Saldo a Favor del Beneficiario | El apoderado ve el saldo y en qué se usó. | `In review` | [#31](https://github.com/Alexinho01/alborada-project/issues/31) |
+| **HU024** | Inicio, Pagos y Perfil del Apoderado | Ver en una sola parte si está al día, qué debe y qué pagó. | `Done` | [#24](https://github.com/Alexinho01/alborada-project/issues/24) |
+| **HU025** | Noticias del Grupo y las Unidades | Informar a las familias de una unidad o de todo el grupo. | `Done` | [#25](https://github.com/Alexinho01/alborada-project/issues/25) |
+| **HU026** | Inicio del Tesorero | Ver el dinero del grupo, de formación y de cada unidad al entrar. | `Done` | [#26](https://github.com/Alexinho01/alborada-project/issues/26) |
+| **HU027** | Planilla de Cuotas por Unidad | Trabajar con el mismo orden del Excel, sin escribir los totales a mano. | `Done` | [#27](https://github.com/Alexinho01/alborada-project/issues/27) |
+| **HU028** | Cambio de la Credencial por el Tesorero | Corregir su valor en cualquier mes de la temporada. Reemplaza las confirmaciones de la HU023. | `Done` | [#28](https://github.com/Alexinho01/alborada-project/issues/28) |
+| **HU029** | Beneficios del Comité | Crear rifas y otras ventas, y anotar cuánto vendió cada beneficiario. | `Done` | [#29](https://github.com/Alexinho01/alborada-project/issues/29) |
+| **HU030** | Pago con Saldo del Beneficiario | Pagar cuotas, campamentos o eventos con lo que juntó al vender. | `Done` | [#30](https://github.com/Alexinho01/alborada-project/issues/30) |
+| **HU031** | Saldo a Favor del Beneficiario | El apoderado ve el saldo y en qué se usó. | `Done` | [#31](https://github.com/Alexinho01/alborada-project/issues/31) |
+| **HU032** | Avisos con el Logo de la Unidad | Reconocer de un vistazo a qué unidad corresponde cada aviso. | `In review` | [#32](https://github.com/Alexinho01/alborada-project/issues/32) |
+| **HU033** | Lista de la Unidad | Patrulla, etapa, papeles y contacto de emergencia de cada beneficiario. | `In progress` | [#33](https://github.com/Alexinho01/alborada-project/issues/33) |
+| **HU034** | Asistencia de la Unidad | Pasar la lista de cada reunión y ver el porcentaje de cada uno. | `In progress` | [#34](https://github.com/Alexinho01/alborada-project/issues/34) |
+| **HU035** | Calendario de Eventos | Los eventos de las unidades y del grupo en un solo lugar. | `In progress` | [#35](https://github.com/Alexinho01/alborada-project/issues/35) |
+| **HU036** | Rol del Comité de Apoderados | Permite ingresar actividades de grupo sin ver datos de otras familias. | `In progress` | [#36](https://github.com/Alexinho01/alborada-project/issues/36) |
 
 
 ## 2. Diagramas de Secuencia
@@ -240,7 +245,7 @@ graph TD
     G --> H[Registra la transferencia y se descuenta del saldo de la unidad]
 ```
 
-### 3.9 Publicación de una Noticia (HU025)
+### 3.9 Publicación de un Aviso (HU025, HU032)
 
 ```mermaid
 flowchart TD
@@ -252,6 +257,23 @@ flowchart TD
     E --> F{"¿Está bien?"}
     F -->|No| A
     F -->|Sí| G[Publicar]
-    G --> H[La ven las familias que corresponde]
+    G --> H[Lo ven las familias que corresponde]
     G --> I[Queda en el registro de cambios]
+```
+
+### 3.10 Ingreso de un Evento (HU035, HU036)
+
+```mermaid
+flowchart TD
+    A[Escribir el nombre y la fecha del evento] --> B{"¿Quién lo ingresa?"}
+    B -->|Dirigente de unidad| C[Queda a nombre de su unidad]
+    B -->|Dirigente de grupo, Tesorero o Comité| D[Queda para todo el grupo]
+    C --> E{"¿Coincide con otro evento?"}
+    D --> E
+    E -->|Sí| F[El sistema avisa con cuál]
+    F --> G{"¿Guardar igual?"}
+    G -->|No| A
+    G -->|Sí| H[Aparece en el calendario]
+    E -->|No| H
+    H --> I[Queda en el registro de cambios]
 ```

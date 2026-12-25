@@ -183,5 +183,31 @@ El receso, el retiro y el cambio de unidad se confirman en dos pasos. Primero el
 - Del apoderado: nombre y correo o teléfono.
 - El apoderado autoriza el uso de los datos. Se guardan la fecha y el texto que aceptó \*.
 - La autorización para enviar avisos por WhatsApp se pide por separado.
-- La ficha médica todavía no se guarda \*.
-- En las noticias no se escriben nombres de quienes deben ni datos de salud, porque las leen muchas familias.
+- Del contacto de emergencia: nombre y teléfono, para llamar si pasa algo en una actividad.
+- La asistencia, la patrulla y la etapa las ven solo los dirigentes de la unidad, los de grupo y el administrador.
+- La ficha médica todavía no se guarda \*. Solo se marca si la familia la entregó, igual que la autorización de imagen.
+- En los avisos no se escriben nombres de quienes deben ni datos de salud, porque los leen muchas familias.
+
+## 9. Etapas, patrullas y asistencia
+
+El dirigente pone la etapa actual cuando la entrega. El sistema calcula la que corresponde con la fecha de nacimiento y la destaca si es distinta.
+
+| Unidad | Etapas y edad en que comienzan |
+| :--- | :--- |
+| Golondrinas | Pichón (7), Aprendiz (8), Viajera (9), Guía de Vuelo (10) |
+| Lobatos | Lobezno (7), Saltador (8), Diestro (9), Cazador (10) |
+| Guías | Alba (11), Amanecer (12), Luz (13), Resplandor (14) |
+| Scouts | Cernícalo (11), Halcón (12), Águila (13), Cóndor (14) |
+| Pioneros | Sendero y Cumbre. Dependen de los objetivos, no de la edad |
+| Caminantes | Fuego y Antorcha. Dependen de los objetivos, no de la edad |
+
+- Solo Guías y Scouts se organizan en patrullas.
+- En cada reunión se marca si el beneficiario vino, faltó o justificó.
+- El porcentaje de asistencia divide las veces que vino por las reuniones con actividad. Justificar no cuenta como asistir.
+- Los días sin actividad no se cuentan.
+
+## 10. Calendario
+
+- Cada unidad ingresa sus eventos. Los de todo el grupo los ingresan los dirigentes de grupo, el tesorero o el Comité de Apoderados.
+- Los dirigentes ven los eventos de todas las unidades. Los apoderados ven los del grupo y los de la unidad de sus beneficiarios.
+- Si dos eventos coinciden, el sistema avisa y deja guardar.

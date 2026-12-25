@@ -67,10 +67,10 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `GET /api/beneficiarios/{id}/saldo` | Ver el saldo y sus movimientos | Tesorero, administrador y sus apoderados | HU031 |
 | `POST /api/credenciales/{deudaId}/anular` | Anular una credencial agregada por error | Tesorero y administrador | HU022 |
 | `GET /api/mis-deudas` | Ver la credencial propia | Con sesión | HU017 |
-| `GET /api/noticias` | Leer las noticias, de 20 en 20 | Con sesión, según su rol y unidad | HU025 |
-| `POST /api/noticias` | Publicar una noticia | Dirigentes, tesorero y administrador | HU025 |
-| `PUT /api/noticias/{id}` | Corregir el título y el texto | Quien la publicó | HU025 |
-| `DELETE /api/noticias/{id}` | Quitar una noticia | Quien la publicó o el administrador | HU025 |
+| `GET /api/noticias` | Leer los avisos, de 20 en 20 | Con sesión, según su rol y unidad | HU025 |
+| `POST /api/noticias` | Publicar un aviso | Dirigentes, tesorero y administrador | HU025 |
+| `PUT /api/noticias/{id}` | Corregir el título y el texto | Quien lo publicó | HU025 |
+| `DELETE /api/noticias/{id}` | Quitar un aviso | Quien lo publicó o el administrador | HU025 |
 | `GET /api/credenciales` | Ver las credenciales de dirigentes y apoderados | Tesorero y administrador | HU017 |
 | `POST /api/credenciales` | Agregar una credencial | Tesorero y administrador | HU017 |
 | `GET /api/pagos` | Ver el historial de pagos | Tesorero y administrador | HU018 |
