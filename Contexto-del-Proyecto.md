@@ -118,6 +118,9 @@ erDiagram
     usuarios ||--o{ gastos : sube
     gastos ||--|| boletas : tiene
     unidades ||--o{ transferencias : recibe
+    beneficiarios ||--o{ cambios : tiene
+    unidades ||--o{ cambios : "entrega o recibe"
+    usuarios ||--o{ cambios : pide
     unidades ||--o{ solicitudes : pide
     usuarios ||--o{ solicitudes : envía
     transferencias |o--o{ gastos : devuelve
@@ -277,6 +280,17 @@ erDiagram
         bytea archivo
         bigint gasto_id FK
     }
+    cambios {
+        bigint id PK
+        varchar tipo
+        date desde
+        varchar estado
+        text respuesta
+        bigint beneficiario_id FK
+        bigint unidad_id FK
+        bigint unidad_nueva_id FK
+        bigint usuario_id FK
+    }
     solicitudes {
         bigint id PK
         bigint monto
@@ -340,6 +354,7 @@ erDiagram
 | `eventos` | El calendario. La unidad queda vacía si es de todo el grupo |
 | `gastos` | Las compras de las unidades y los gastos del grupo, de formación y de los campamentos |
 | `boletas` | La foto o el PDF de cada boleta |
+| `cambios` | Los recesos, retiros, vueltas y cambios de unidad, desde cuándo rigen y si se aceptaron |
 | `solicitudes` | Lo que una unidad pide para gastar más, la respuesta y cuánto puso el grupo |
 | `transferencias` | Lo que se devolvió a cada unidad, una vez por mes |
 | `valores` | El valor de la cuota y la credencial, y desde cuándo rige |

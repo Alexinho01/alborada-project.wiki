@@ -78,6 +78,12 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `PUT /api/beneficiarios/{id}/progresion` | Cambiar patrulla, etapa y papeles entregados | Dirigentes de la unidad y administrador | HU033 |
 | `PUT /api/beneficiarios/{id}/contacto` | Cambiar el contacto de emergencia | Dirigentes de la unidad y administrador | HU033 |
 | `GET /api/unidad/dirigentes` | Ver quiénes son los dirigentes de la unidad | Dirigentes de la unidad | HU045 |
+| `GET /api/cambios` | Ver los pedidos de receso, retiro, vuelta y cambio de unidad que esperan respuesta | Tesorero, administrador, Responsable y Asistente de Grupo y Responsable de Unidad, cada uno los suyos | HU047, HU049 |
+| `GET /api/beneficiarios/{id}/cambios` | Ver en qué está un beneficiario y qué pasaría con cada cambio | Responsable de esa unidad, dirigentes de grupo, tesorero y administrador | HU046, HU048, HU049 |
+| `POST /api/beneficiarios/{id}/cambios` | Pedir un receso, un retiro, una vuelta o un cambio de unidad | Responsable de esa unidad y administrador. El tesorero, todo menos el cambio de unidad. Los de grupo, solo el cambio de unidad | HU046, HU048, HU049 |
+| `PUT /api/cambios/{id}/respuesta` | Aceptar o rechazar un pedido | Tesorero y administrador. El cambio de unidad: Responsable de la unidad nueva, dirigentes de grupo y administrador | HU047, HU048, HU049 |
+| `POST /api/cambios/{id}/cancelar` | Cancelar un pedido | Quien lo pudo pedir. Si ya se aceptó y su fecha no llega: tesorero y administrador | HU046, HU049 |
+| `GET /api/beneficiarios/{id}/asistencia` | Ver la asistencia de un beneficiario en todas sus unidades | Los mismos que ven su ficha | HU049 |
 | `GET /api/patrullas` | Ver las patrullas | Dirigentes y administrador | HU033 |
 | `POST`, `PUT` y `DELETE /api/patrullas` | Crear, corregir o quitar una patrulla sin integrantes | Dirigentes de la unidad y administrador | HU033 |
 | `GET /api/asistencia` | Ver la asistencia de un período | Dirigentes y administrador | HU034 |
