@@ -44,10 +44,11 @@
 | **HU038** | Revisión de Rendiciones | El tesorero revisa las compras y registra la devolución. | `Done` | [#38](https://github.com/Alexinho01/alborada-project/issues/38) |
 | **HU039** | Solicitud para Gastar Más | La unidad pide dinero antes de gastar más de lo que tiene. | `Done` | [#39](https://github.com/Alexinho01/alborada-project/issues/39) |
 | **HU040** | Gastos del Grupo y de Formación | El tesorero anota cada gasto con su boleta. | `Done` | [#40](https://github.com/Alexinho01/alborada-project/issues/40) |
-| **HU041** | Creación de un Campamento | El tesorero anota los costos y el sistema calcula el precio. | `In progress` | [#41](https://github.com/Alexinho01/alborada-project/issues/41) |
-| **HU042** | Abonos de un Campamento | Las familias pagan en varias veces. | `In progress` | [#42](https://github.com/Alexinho01/alborada-project/issues/42) |
-| **HU043** | Desglose del Campamento | El apoderado ve por qué cuesta lo que cuesta. | `In progress` | [#43](https://github.com/Alexinho01/alborada-project/issues/43) |
-| **HU044** | Gastos de un Campamento | Compara lo previsto, lo juntado y lo gastado. | `In progress` | [#44](https://github.com/Alexinho01/alborada-project/issues/44) |
+| **HU041** | Creación de un Campamento | El tesorero anota los costos y el sistema calcula el precio. | `In review` | [#41](https://github.com/Alexinho01/alborada-project/issues/41) |
+| **HU042** | Abonos de un Campamento | Las familias pagan en varias veces. | `In review` | [#42](https://github.com/Alexinho01/alborada-project/issues/42) |
+| **HU043** | Desglose del Campamento | El apoderado ve por qué cuesta lo que cuesta. | `In review` | [#43](https://github.com/Alexinho01/alborada-project/issues/43) |
+| **HU044** | Gastos de un Campamento | Compara lo previsto, lo juntado y lo gastado. | `In review` | [#44](https://github.com/Alexinho01/alborada-project/issues/44) |
+| **HU045** | Dirigentes de la Unidad | El inicio muestra quiénes son los dirigentes de la unidad y su cargo. | `In progress` | [#45](https://github.com/Alexinho01/alborada-project/issues/45) |
 
 
 ## 2. Diagramas de Secuencia

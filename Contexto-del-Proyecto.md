@@ -122,6 +122,11 @@ erDiagram
     usuarios ||--o{ solicitudes : envía
     transferencias |o--o{ gastos : devuelve
     cobros |o--o{ gastos : "tiene gastos"
+    cobros ||--o{ costos : "se compone de"
+    costos |o--o{ gastos : "se paga con"
+    eventos |o--o| cobros : "da la fecha"
+    deudas ||--o{ abonos : "se paga en partes"
+    pagos ||--o{ abonos : cubre
     usuarios |o--o{ unidades : "es tesorero de unidad"
 
     unidades {
@@ -211,7 +216,25 @@ erDiagram
         numeric valor_venta
         integer obligatorias
         date vence
+        numeric monto_apoderado
+        integer dirigentes
         bigint unidad_id FK
+        bigint evento_id FK
+    }
+    costos {
+        bigint id PK
+        text nombre
+        bigint valor
+        integer cantidad
+        integer dias
+        varchar pagan
+        bigint cobro_id FK
+    }
+    abonos {
+        bigint id PK
+        numeric monto
+        bigint deuda_id FK
+        bigint pago_id FK
     }
     movimientos_saldo {
         bigint id PK
@@ -244,6 +267,7 @@ erDiagram
         text motivo
         bigint unidad_id FK
         bigint cobro_id FK
+        bigint costo_id FK
         bigint usuario_id FK
         bigint transferencia_id FK
     }
@@ -305,14 +329,16 @@ erDiagram
 | `beneficiarios_apoderados` | Quién es apoderado de quién |
 | `deudas` | Cuotas, credenciales y cobros extraordinarios. Cada deuda es de un beneficiario o de un usuario, nunca de los dos |
 | `pagos` | Los pagos registrados |
-| `cobros` | Los cobros extraordinarios. La unidad queda vacía si es para todo el grupo |
+| `cobros` | Los cobros extraordinarios, los beneficios y los campamentos. La unidad queda vacía si es para todo el grupo |
+| `costos` | Cada cosa que se paga en un campamento: bus, camión, estadía u otra |
+| `abonos` | Cada parte que se pagó de un campamento |
 | `movimientos_saldo` | Lo que cada beneficiario juntó al vender y en qué lo usó |
 | `noticias` | Los avisos. La unidad queda vacía si es para todo el grupo |
 | `patrullas` | Las patrullas de Guías y Scouts |
 | `reuniones` | Los días de cada unidad, con o sin actividad |
 | `asistencias` | Si cada beneficiario vino, faltó o justificó en una reunión |
 | `eventos` | El calendario. La unidad queda vacía si es de todo el grupo |
-| `gastos` | Las compras de las unidades y los gastos del grupo y de formación |
+| `gastos` | Las compras de las unidades y los gastos del grupo, de formación y de los campamentos |
 | `boletas` | La foto o el PDF de cada boleta |
 | `solicitudes` | Lo que una unidad pide para gastar más, la respuesta y cuánto puso el grupo |
 | `transferencias` | Lo que se devolvió a cada unidad, una vez por mes |

@@ -49,6 +49,8 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Ver el dinero de la unidad | Todas | Todas | No | Su unidad | No | No |
 | Revisar rendiciones y registrar la transferencia | Sí | Sí | No | No | No | No |
 | Anotar y anular gastos del grupo y de formación | Sí | Sí | No | No | No | No |
+| Crear campamentos y anotar sus pagos y gastos | Sí | Sí | No | No | No | No |
+| Ver en qué se usa lo que cuesta un campamento | Sí | Sí | Sí | Sí | No | Los de su familia |
 | Ver boletas | Todas | Todas | No | Las de su unidad | Las de su unidad | No |
 | Ver el calendario | Todo | Todo | Todo | Todo | Todo | El del grupo y el de sus beneficiarios activos |
 | Ingresar eventos | Todos | Los del grupo | Los del grupo | Su unidad | Su unidad | No |

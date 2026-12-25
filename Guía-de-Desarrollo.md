@@ -98,6 +98,14 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `GET /api/gastos` | Ver los gastos del grupo y de formación | Tesorero y administrador | HU040 |
 | `POST /api/gastos` | Anotar un gasto con su boleta | Tesorero y administrador | HU040 |
 | `POST /api/gastos/{id}/anular` | Anular un gasto con su motivo | Tesorero y administrador | HU040 |
+| `GET /api/campamentos` | Ver los campamentos | Tesorero y administrador | HU041 |
+| `GET /api/campamentos/posibles` | Ver quiénes pueden ir y los eventos del calendario | Tesorero y administrador | HU041 |
+| `POST /api/campamentos` | Crear un campamento con sus costos | Tesorero y administrador | HU041 |
+| `GET /api/campamentos/{id}` | Ver un campamento, quiénes van y sus gastos | Tesorero y administrador | HU041, HU044 |
+| `PUT /api/campamentos/{id}` | Corregir un campamento | Tesorero y administrador | HU041 |
+| `POST /api/campamentos/{id}/anular` | Anular un campamento con su motivo | Tesorero y administrador | HU041 |
+| `POST /api/campamentos/{id}/abonos` | Anotar una parte pagada | Tesorero y administrador | HU042 |
+| `GET /api/campamentos/{id}/desglose` | Ver por qué cuesta lo que cuesta | Tesorero, administrador, Responsable y Asistente de Grupo, Responsable de Unidad y el apoderado de quien va | HU043 |
 | `GET /api/boletas/{gastoId}` | Ver una boleta | Dirigentes de la unidad que compró, tesorero y administrador | HU037, HU040 |
 | `GET /api/credenciales` | Ver las credenciales de dirigentes y apoderados | Tesorero y administrador | HU017 |
 | `POST /api/credenciales` | Agregar una credencial | Tesorero y administrador | HU017 |
