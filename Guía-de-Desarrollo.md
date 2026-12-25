@@ -11,7 +11,7 @@ graph LR
         S --> R[Repositories]
     end
     R --> DB[(PostgreSQL)]
-    S -. "por crear" .-> M[Servicio de correo]
+    S -- "envía el enlace de la contraseña" --> M[Servicio de correo]
 ```
 
 | Carpeta | Qué contiene |
@@ -37,7 +37,7 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `GET` y `POST /api/usuarios` | Ver y crear cuentas | Administrador | HU007 |
 | `PUT /api/usuarios/{id}` | Corregir los datos, los roles y la unidad de una cuenta | Administrador | HU016 |
 | `PUT` y `DELETE /api/usuarios/{id}/activa` | Activar o desactivar una cuenta | Administrador | HU016 |
-| `POST /api/usuarios/{id}/enlace` | Entregar un enlace nuevo | Administrador | HU008 |
+| `POST /api/usuarios/{id}/enlace` | Entregar un enlace nuevo y enviarlo por correo | Administrador | HU008, HU012 |
 | `GET /api/registro-cambios` | Ver el registro de cambios | Administrador | HU011 |
 | `POST /api/beneficiarios/inscribir` | Inscribir con su apoderado | Dirigentes y administrador | HU014 |
 | `POST /api/beneficiarios/{id}/apoderados` | Agregar al segundo apoderado | Dirigentes de la unidad y administrador | HU015 |
