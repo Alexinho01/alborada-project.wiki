@@ -40,10 +40,10 @@
 | **HU034** | Asistencia de la Unidad | Pasar la lista de cada reunión y ver el porcentaje de cada uno. | `Done` | [#34](https://github.com/Alexinho01/alborada-project/issues/34) |
 | **HU035** | Calendario de Eventos | Los eventos de las unidades y del grupo en un solo lugar. | `Done` | [#35](https://github.com/Alexinho01/alborada-project/issues/35) |
 | **HU036** | Rol del Comité de Apoderados | Permite ingresar actividades de grupo sin ver datos de otras familias. | `In progress` | [#36](https://github.com/Alexinho01/alborada-project/issues/36) |
-| **HU037** | Rendición de Compras | El dirigente sube cada compra con su boleta. | `Ready` | [#37](https://github.com/Alexinho01/alborada-project/issues/37) |
-| **HU038** | Revisión de Rendiciones | El tesorero revisa las compras y registra la devolución. | `Ready` | [#38](https://github.com/Alexinho01/alborada-project/issues/38) |
+| **HU037** | Rendición de Compras | El dirigente sube cada compra con su boleta. | `In progress` | [#37](https://github.com/Alexinho01/alborada-project/issues/37) |
+| **HU038** | Revisión de Rendiciones | El tesorero revisa las compras y registra la devolución. | `In progress` | [#38](https://github.com/Alexinho01/alborada-project/issues/38) |
 | **HU039** | Solicitud para Gastar Más | La unidad pide dinero antes de gastar más de lo que tiene. | `Ready` | [#39](https://github.com/Alexinho01/alborada-project/issues/39) |
-| **HU040** | Gastos del Grupo y de Formación | El tesorero anota cada gasto con su boleta. | `Ready` | [#40](https://github.com/Alexinho01/alborada-project/issues/40) |
+| **HU040** | Gastos del Grupo y de Formación | El tesorero anota cada gasto con su boleta. | `In progress` | [#40](https://github.com/Alexinho01/alborada-project/issues/40) |
 
 
 ## 2. Diagramas de Secuencia
