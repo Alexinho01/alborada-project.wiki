@@ -36,9 +36,9 @@
 | **HU030** | Pago con Saldo del Beneficiario | Pagar cuotas, campamentos o eventos con lo que juntó al vender. | `Done` | [#30](https://github.com/Alexinho01/alborada-project/issues/30) |
 | **HU031** | Saldo a Favor del Beneficiario | El apoderado ve el saldo y en qué se usó. | `Done` | [#31](https://github.com/Alexinho01/alborada-project/issues/31) |
 | **HU032** | Avisos con el Logo de la Unidad | Reconocer de un vistazo a qué unidad corresponde cada aviso. | `In review` | [#32](https://github.com/Alexinho01/alborada-project/issues/32) |
-| **HU033** | Lista de la Unidad | Patrulla, etapa, papeles y contacto de emergencia de cada beneficiario. | `In progress` | [#33](https://github.com/Alexinho01/alborada-project/issues/33) |
-| **HU034** | Asistencia de la Unidad | Pasar la lista de cada reunión y ver el porcentaje de cada uno. | `In progress` | [#34](https://github.com/Alexinho01/alborada-project/issues/34) |
-| **HU035** | Calendario de Eventos | Los eventos de las unidades y del grupo en un solo lugar. | `In progress` | [#35](https://github.com/Alexinho01/alborada-project/issues/35) |
+| **HU033** | Lista de la Unidad | Patrulla, etapa, papeles y contacto de emergencia de cada beneficiario. | `In review` | [#33](https://github.com/Alexinho01/alborada-project/issues/33) |
+| **HU034** | Asistencia de la Unidad | Pasar la lista de cada reunión y ver el porcentaje de cada uno. | `In review` | [#34](https://github.com/Alexinho01/alborada-project/issues/34) |
+| **HU035** | Calendario de Eventos | Los eventos de las unidades y del grupo en un solo lugar. | `In review` | [#35](https://github.com/Alexinho01/alborada-project/issues/35) |
 | **HU036** | Rol del Comité de Apoderados | Permite ingresar actividades de grupo sin ver datos de otras familias. | `In progress` | [#36](https://github.com/Alexinho01/alborada-project/issues/36) |
 
 
