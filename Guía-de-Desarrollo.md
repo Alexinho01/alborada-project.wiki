@@ -39,7 +39,7 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `PUT` y `DELETE /api/usuarios/{id}/activa` | Activar o desactivar una cuenta | Administrador | HU016 |
 | `POST /api/usuarios/{id}/enlace` | Entregar un enlace nuevo y enviarlo por correo | Administrador | HU008, HU012 |
 | `GET /api/registro-cambios` | Ver el registro de cambios | Administrador | HU011 |
-| `POST /api/beneficiarios/inscribir` | Inscribir con su apoderado | Dirigentes y administrador | HU014 |
+| `POST /api/beneficiarios/inscribir` | Inscribir con el nombre del beneficiario y los datos de su apoderado | Dirigentes y administrador | HU014, HU050 |
 | `POST /api/beneficiarios/{id}/apoderados` | Agregar al segundo apoderado | Dirigentes de la unidad y administrador | HU015 |
 | `DELETE /api/beneficiarios/{id}/apoderados/{apoderadoId}` | Quitar a un apoderado | Dirigentes de la unidad y administrador | HU015 |
 | `GET /api/valores` | Ver los valores de cada año | Tesorero, administrador y Responsable de Grupo | HU020 |

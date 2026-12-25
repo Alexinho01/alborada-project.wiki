@@ -53,7 +53,7 @@
 | **HU047** | Confirmación del Receso o Retiro | El tesorero lo confirma y deja de cobrarse. | `Done` | [#47](https://github.com/Alexinho01/alborada-project/issues/47) |
 | **HU048** | Vuelta al Grupo | Quien vuelve recupera sus datos y no paga los meses en que no vino. | `Done` | [#48](https://github.com/Alexinho01/alborada-project/issues/48) |
 | **HU049** | Cambio de Unidad | La unidad siguiente recibe a la persona con sus datos. | `Done` | [#49](https://github.com/Alexinho01/alborada-project/issues/49) |
-| **HU050** | Inscripción Corta | El dirigente inscribe con pocos datos y la familia completa el resto. | `Backlog` | [#50](https://github.com/Alexinho01/alborada-project/issues/50) |
+| **HU050** | Inscripción Corta | El dirigente inscribe con pocos datos y la familia completa el resto. | `In review` | [#50](https://github.com/Alexinho01/alborada-project/issues/50) |
 | **HU051** | Datos de Entrada de la Familia | El apoderado completa y corrige sus datos y los de su beneficiario. | `Backlog` | [#51](https://github.com/Alexinho01/alborada-project/issues/51) |
 | **HU052** | Crear una Actividad por Pasos | Cuatro preguntas para crear una actividad. | `Backlog` | [#52](https://github.com/Alexinho01/alborada-project/issues/52) |
 | **HU053** | Confirmación de Actividades de Grupo | El grupo y el comité se ponen de acuerdo antes de avisar a las familias. | `Backlog` | [#53](https://github.com/Alexinho01/alborada-project/issues/53) |
@@ -155,13 +155,13 @@ sequenceDiagram
 ```
 
 ## 3. Diagramas de Flujo
-### 3.1 Inscripción de un Beneficiario (HU014)
+### 3.1 Inscripción de un Beneficiario (HU014, HU050)
 
 ``` mermaid
 graph TD
-    A[El dirigente ingresa los datos del beneficiario y su apoderado] --> B{"¿Puede inscribir en esa unidad?"}
+    A[El dirigente ingresa los nombres y un celular o un correo] --> B{"¿Puede inscribir en esa unidad?"}
     B -- No --> X[Se rechaza]
-    B -- "Sí" --> C{"¿El RUT ya está inscrito?"}
+    B -- "Sí" --> C{"¿Ese apoderado ya tiene un beneficiario con ese nombre?"}
     C -- "Sí" --> X
     C -- No --> D{"¿El apoderado ya tiene cuenta?"}
     D -- "Sí" --> E[Se usa la misma cuenta]
@@ -174,7 +174,7 @@ graph TD
     I -- No --> K[El dirigente confirma que el apoderado puede entrar]
 ```
 
-Todo se guarda junto. Si un paso falla, no se guarda nada.
+Todo se guarda junto. Si un paso falla, no se guarda nada. Después la familia completa el RUT, la fecha de nacimiento y los demás datos.
 
 ### 3.2 Creación de la Contraseña (HU008)
 
