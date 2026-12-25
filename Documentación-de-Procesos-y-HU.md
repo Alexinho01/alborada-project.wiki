@@ -15,7 +15,7 @@
 | **HU009** | Inicio de Sesión | Entrar con correo o teléfono. | `Done` | [#9](https://github.com/Alexinho01/alborada-project/issues/9) |
 | **HU010** | Cambio de Rol | Elegir con qué rol se trabaja. | `Done` | [#10](https://github.com/Alexinho01/alborada-project/issues/10) |
 | **HU011** | Registro de Cambios | Quién hizo cada cambio y cuándo. | `Done` | [#11](https://github.com/Alexinho01/alborada-project/issues/11) |
-| **HU012** | Envío de Enlace por Correo | El sistema envía el enlace al correo. | `Backlog` | [#12](https://github.com/Alexinho01/alborada-project/issues/12) |
+| **HU012** | Envío de Enlace por Correo | El sistema envía el enlace al correo. | `In progress` | [#12](https://github.com/Alexinho01/alborada-project/issues/12) |
 | **HU013** | Gestión de Beneficiarios y Apoderados | Beneficiarios de la unidad y sus apoderados. Se divide en HU014 y HU015. | `Done` | [#13](https://github.com/Alexinho01/alborada-project/issues/13) |
 | **HU014** | Inscripción de Beneficiario | Inscribir al beneficiario con su apoderado. | `Done` | [#14](https://github.com/Alexinho01/alborada-project/issues/14) |
 | **HU015** | Segundo Apoderado | Agregar o quitar un segundo apoderado. | `Done` | [#15](https://github.com/Alexinho01/alborada-project/issues/15) |
@@ -49,10 +49,10 @@
 | **HU043** | Desglose del Campamento | El apoderado ve por qué cuesta lo que cuesta. | `Done` | [#43](https://github.com/Alexinho01/alborada-project/issues/43) |
 | **HU044** | Gastos de un Campamento | Compara lo previsto, lo juntado y lo gastado. | `Done` | [#44](https://github.com/Alexinho01/alborada-project/issues/44) |
 | **HU045** | Dirigentes de la Unidad | El inicio muestra quiénes son los dirigentes de la unidad y su cargo. | `Done` | [#45](https://github.com/Alexinho01/alborada-project/issues/45) |
-| **HU046** | Pedido de Receso o Retiro | El Responsable de Unidad avisa quién deja de venir y desde cuándo. | `In review` | [#46](https://github.com/Alexinho01/alborada-project/issues/46) |
-| **HU047** | Confirmación del Receso o Retiro | El tesorero lo confirma y deja de cobrarse. | `In review` | [#47](https://github.com/Alexinho01/alborada-project/issues/47) |
-| **HU048** | Vuelta al Grupo | Quien vuelve recupera sus datos y no paga los meses en que no vino. | `In review` | [#48](https://github.com/Alexinho01/alborada-project/issues/48) |
-| **HU049** | Cambio de Unidad | La unidad siguiente recibe a la persona con sus datos. | `In review` | [#49](https://github.com/Alexinho01/alborada-project/issues/49) |
+| **HU046** | Pedido de Receso o Retiro | El Responsable de Unidad avisa quién deja de venir y desde cuándo. | `Done` | [#46](https://github.com/Alexinho01/alborada-project/issues/46) |
+| **HU047** | Confirmación del Receso o Retiro | El tesorero lo confirma y deja de cobrarse. | `Done` | [#47](https://github.com/Alexinho01/alborada-project/issues/47) |
+| **HU048** | Vuelta al Grupo | Quien vuelve recupera sus datos y no paga los meses en que no vino. | `Done` | [#48](https://github.com/Alexinho01/alborada-project/issues/48) |
+| **HU049** | Cambio de Unidad | La unidad siguiente recibe a la persona con sus datos. | `Done` | [#49](https://github.com/Alexinho01/alborada-project/issues/49) |
 
 
 ## 2. Diagramas de Secuencia
