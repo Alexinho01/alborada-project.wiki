@@ -53,8 +53,8 @@
 | **HU047** | Confirmación del Receso o Retiro | El tesorero lo confirma y deja de cobrarse. | `Done` | [#47](https://github.com/Alexinho01/alborada-project/issues/47) |
 | **HU048** | Vuelta al Grupo | Quien vuelve recupera sus datos y no paga los meses en que no vino. | `Done` | [#48](https://github.com/Alexinho01/alborada-project/issues/48) |
 | **HU049** | Cambio de Unidad | La unidad siguiente recibe a la persona con sus datos. | `Done` | [#49](https://github.com/Alexinho01/alborada-project/issues/49) |
-| **HU050** | Inscripción Corta | El dirigente inscribe con pocos datos y la familia completa el resto. | `In review` | [#50](https://github.com/Alexinho01/alborada-project/issues/50) |
-| **HU051** | Datos de Entrada de la Familia | El apoderado completa y corrige sus datos y los de su beneficiario. | `In review` | [#51](https://github.com/Alexinho01/alborada-project/issues/51) |
+| **HU050** | Inscripción Corta | El dirigente inscribe con pocos datos y la familia completa el resto. | `Done` | [#50](https://github.com/Alexinho01/alborada-project/issues/50) |
+| **HU051** | Datos de Entrada de la Familia | El apoderado completa y corrige sus datos y los de su beneficiario. | `Done` | [#51](https://github.com/Alexinho01/alborada-project/issues/51) |
 | **HU052** | Crear una Actividad por Pasos | Cuatro preguntas para crear una actividad. | `Backlog` | [#52](https://github.com/Alexinho01/alborada-project/issues/52) |
 | **HU053** | Confirmación de Actividades de Grupo | El grupo y el comité se ponen de acuerdo antes de avisar a las familias. | `Backlog` | [#53](https://github.com/Alexinho01/alborada-project/issues/53) |
 | **HU054** | Respuesta a una Actividad | La familia dice si va o no va. | `Backlog` | [#54](https://github.com/Alexinho01/alborada-project/issues/54) |
