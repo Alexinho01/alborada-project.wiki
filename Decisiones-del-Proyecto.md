@@ -101,5 +101,9 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D42** | Las fechas de cobro usan la hora de Chile. | El servidor puede estar en otro país. | |
 | **D71** | Si el correo no se puede enviar, la inscripción queda hecha y el enlace se manda a mano. | Un problema del correo no debe frenar una inscripción. | Repetir la inscripción completa |
 | **D72** | El correo con el enlace va en texto simple. | El servicio de correo no cambia el enlace y se lee en cualquier teléfono. | Un correo con diseño e imágenes |
+| **D73** | El dirigente inscribe con pocos datos y la familia completa el resto al entrar. | Los escribe quien los conoce, y la inscripción no se frena. | Pedir todos los datos al inscribir |
+| **D74** | La ficha médica usa las mismas preguntas y el mismo formato de la Asociación. | La lee personal de salud y la Asociación pide su propio formulario. | Una ficha con preguntas propias |
+| **D75** | La ficha, la firma y los documentos de salud se guardan cifrados. | Son los datos más delicados del sistema. | Guardarlos como el resto de los datos |
+| **D76** | Los papeles se llenan en el sistema y además se entregan impresos. | El grupo debe llevarlos en físico a cada actividad. | Tenerlos solo en el sistema |
 | **D64** | Las boletas se guardan en la base de datos, en una tabla aparte. | Un solo respaldo guarda todo, y las listas no cargan los archivos. | Una carpeta del servidor o un servicio en la nube |
 | **D65** | Las compras de las unidades y los gastos del grupo y de formación van en una misma tabla. | Guardan los mismos datos y solo cambia de dónde sale el dinero. | Una tabla para cada tipo |

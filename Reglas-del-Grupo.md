@@ -225,7 +225,7 @@ El receso, el retiro y el cambio de unidad se confirman en dos pasos. Primero el
 - La autorización para enviar avisos por WhatsApp se pide por separado.
 - Del contacto de emergencia: nombre y teléfono, para llamar si pasa algo en una actividad.
 - La asistencia, la patrulla y la etapa las ven solo los dirigentes de la unidad, los de grupo y el administrador.
-- La ficha médica todavía no se guarda \*. Solo se marca si la familia la entregó, igual que la autorización de imagen.
+- La ficha médica se guarda cifrada. La ven los dirigentes de la unidad, los de grupo, el administrador y sus apoderados. El tesorero no. Queda anotado quién la abre.
 - En los avisos no se escriben nombres de quienes deben ni datos de salud, porque los leen muchas familias.
 
 ## 9. Etapas, patrullas y asistencia
@@ -249,5 +249,38 @@ El dirigente pone la etapa actual cuando la entrega. El sistema calcula la que c
 ## 10. Calendario
 
 - Cada unidad ingresa sus eventos. Los de todo el grupo los ingresan los dirigentes de grupo, el tesorero o el Comité de Apoderados.
+- Las reuniones de todo el grupo las agendan solo el Responsable o Asistente de Grupo y la presidencia del comité. Una parte confirma lo que agenda la otra.
+- Las demás actividades de grupo que ingresan el tesorero o el comité las confirma el Responsable o Asistente de Grupo.
+- Las familias ven una actividad de grupo cuando está confirmada. Si cambia el día, la hora o el lugar, se confirma de nuevo.
 - Los dirigentes ven los eventos de todas las unidades. Los apoderados ven los del grupo y los de la unidad de sus beneficiarios.
 - Si dos eventos coinciden, el sistema avisa y deja guardar.
+
+## 11. Actividades y papeles
+
+### 11.1 Respuesta de las familias
+
+- Al crear una actividad, el dirigente elige si solo avisa, si pide confirmar la asistencia o si pide una autorización.
+- La familia puede cambiar su respuesta. Decir que no va no borra los cobros.
+- A una reunión de apoderados responde cada apoderado por sí mismo.
+- Una actividad online no pide autorización.
+
+### 11.2 Papeles para asistir
+
+| Papel | Quién lo llena | Cuándo se entrega impreso |
+| :--- | :--- | :--- |
+| Autorización de participación | El apoderado | En cada actividad que la pide |
+| Ficha médica y sus documentos | El apoderado | En cada actividad que pide autorización \* |
+| Permiso de fotos y videos | El apoderado. Es voluntario | No hace falta para asistir |
+
+- Sin la autorización y la ficha médica, impresas y firmadas, el beneficiario no puede ir.
+- Los papeles se llenan en el sistema, se firman con una foto de la firma o a mano, y se entregan al dirigente.
+- Si cambia el día o el lugar, la autorización se firma de nuevo.
+- Desde los 18 años llena el apoderado y firma el beneficiario \*.
+- Los dirigentes llenan sus propios papeles en su cuenta.
+
+### 11.3 Familias que no usan el sistema
+
+- El dirigente anota si va y qué papeles entregó.
+- Vale la última respuesta, y la familia la puede cambiar.
+- Si la familia ya respondió el permiso de fotos en el sistema, el dirigente no lo cambia.
+- De una ficha llenada a mano se guarda solo que se entregó, cuándo y quién la recibió.

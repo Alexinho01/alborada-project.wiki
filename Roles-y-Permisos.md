@@ -43,6 +43,9 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Leer avisos | Todos | Todos | Todos | Su unidad y el grupo | Su unidad y el grupo | Los del grupo y los de sus beneficiarios activos |
 | Publicar avisos | Grupo o unidad | Grupo o unidad | Grupo o unidad | Su unidad | Su unidad | No |
 | Corregir avisos | Los suyos | Los suyos | Los suyos | Los suyos | Los suyos | No |
+| Ver la ficha médica y sus documentos | Sí | No | Sí | Su unidad | Su unidad | Los de sus beneficiarios |
+| Llenar la ficha médica y las autorizaciones | Si es dirigente, la suya | Si es dirigente, la suya | La suya | La suya | La suya | Las de sus beneficiarios |
+| Confirmar actividades de grupo | Sí | No | Sí | No | No | No |
 | Quitar avisos | Todos | Los suyos | Los suyos | Los suyos | Los suyos | No |
 | Ver patrulla, etapa, papeles y contacto de emergencia | Sí | No | Sí | Su unidad | Su unidad | No |
 | Cambiar patrulla, etapa, papeles y contacto | Sí | No | No | Su unidad | Su unidad | No |
@@ -62,7 +65,7 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Ver el calendario | Todo | Todo | Todo | Todo | Todo | El del grupo y el de sus beneficiarios activos |
 | Ingresar eventos | Todos | Los del grupo | Los del grupo | Su unidad | Su unidad | No |
 
-El Comité de Apoderados ve todo el calendario e ingresa los eventos del grupo. No ve beneficiarios, cobros, pagos ni asistencia. Quien además es apoderado cambia de rol para ver lo de su familia.
+El Comité de Apoderados ve todo el calendario e ingresa los eventos del grupo. La presidencia del comité también agenda y confirma las reuniones de todo el grupo. No ve beneficiarios, cobros, pagos ni asistencia. Quien además es apoderado cambia de rol para ver lo de su familia.
 
 ## 3. Reglas de acceso
 

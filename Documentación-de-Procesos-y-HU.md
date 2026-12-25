@@ -53,6 +53,16 @@
 | **HU047** | Confirmación del Receso o Retiro | El tesorero lo confirma y deja de cobrarse. | `Done` | [#47](https://github.com/Alexinho01/alborada-project/issues/47) |
 | **HU048** | Vuelta al Grupo | Quien vuelve recupera sus datos y no paga los meses en que no vino. | `Done` | [#48](https://github.com/Alexinho01/alborada-project/issues/48) |
 | **HU049** | Cambio de Unidad | La unidad siguiente recibe a la persona con sus datos. | `Done` | [#49](https://github.com/Alexinho01/alborada-project/issues/49) |
+| **HU050** | Inscripción Corta | El dirigente inscribe con pocos datos y la familia completa el resto. | `Backlog` | [#50](https://github.com/Alexinho01/alborada-project/issues/50) |
+| **HU051** | Datos de Entrada de la Familia | El apoderado completa y corrige sus datos y los de su beneficiario. | `Backlog` | [#51](https://github.com/Alexinho01/alborada-project/issues/51) |
+| **HU052** | Crear una Actividad por Pasos | Cuatro preguntas para crear una actividad. | `Backlog` | [#52](https://github.com/Alexinho01/alborada-project/issues/52) |
+| **HU053** | Confirmación de Actividades de Grupo | El grupo y el comité se ponen de acuerdo antes de avisar a las familias. | `Backlog` | [#53](https://github.com/Alexinho01/alborada-project/issues/53) |
+| **HU054** | Respuesta a una Actividad | La familia dice si va o no va. | `Backlog` | [#54](https://github.com/Alexinho01/alborada-project/issues/54) |
+| **HU055** | Llenar la Ficha Médica | El apoderado la llena en la aplicación. | `Backlog` | [#55](https://github.com/Alexinho01/alborada-project/issues/55) |
+| **HU056** | Autorización de Participación | El apoderado autoriza y firma la asistencia a una actividad. | `Backlog` | [#56](https://github.com/Alexinho01/alborada-project/issues/56) |
+| **HU057** | Permiso de Fotos y Videos | La familia decide si autoriza el uso de la imagen y la voz. | `Backlog` | [#57](https://github.com/Alexinho01/alborada-project/issues/57) |
+| **HU058** | Entrega de Papeles Impresos | El dirigente marca los papeles que recibió. | `Backlog` | [#58](https://github.com/Alexinho01/alborada-project/issues/58) |
+| **HU059** | Papeles con el Formato de la Asociación | Los papeles se descargan con el formato oficial. | `Backlog` | [#59](https://github.com/Alexinho01/alborada-project/issues/59) |
 
 
 ## 2. Diagramas de Secuencia
@@ -321,4 +331,36 @@ flowchart TD
     G --> H[El tesorero sube cada boleta]
     F --> I[El sistema compara lo juntado con lo gastado]
     H --> I
+```
+
+### 3.13 Actividad con Autorización (HU052, HU054 a HU059)
+
+```mermaid
+flowchart TD
+    A[El dirigente crea la actividad y pide autorización] --> B{"¿Va el beneficiario?"}
+    B -->|No| C[Queda como No va y se puede cambiar]
+    B -->|Sí| D[El apoderado llena la ficha médica y la autorización]
+    D --> E[Las firma]
+    E --> F[Las imprime y las entrega]
+    F --> G[El dirigente marca lo que recibió]
+    G --> H{"¿Entregó los dos papeles?"}
+    H -->|No| I[Todavía no puede ir]
+    I --> F
+    H -->|Sí| J[Puede ir]
+    J --> K{"¿Cambia el día o el lugar?"}
+    K -->|Sí| L[Se firma de nuevo la autorización]
+    L --> E
+```
+
+### 3.14 Confirmación de una Actividad de Grupo (HU053)
+
+```mermaid
+flowchart TD
+    A{"¿Quién la ingresa?"} -->|Responsable o Asistente de Grupo| B[Si es una reunión, la revisa la presidencia del comité]
+    A -->|Tesorero o Comité| C[La revisa el Responsable o Asistente de Grupo]
+    B --> D{"¿Está de acuerdo?"}
+    C --> D
+    D -->|Pide otro día| E[Quien la ingresó cambia la fecha]
+    E --> D
+    D -->|Sí| F[Las familias la ven]
 ```
