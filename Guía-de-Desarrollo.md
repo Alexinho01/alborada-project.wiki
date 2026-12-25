@@ -35,6 +35,8 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `PUT /api/sesion/rol` | Cambiar de rol | Con sesión | HU010 |
 | `POST /api/contrasena` | Crear la contraseña con el enlace | Todos | HU008 |
 | `GET` y `POST /api/usuarios` | Ver y crear cuentas | Administrador | HU007 |
+| `PUT /api/usuarios/{id}` | Corregir los datos, los roles y la unidad de una cuenta | Administrador | HU016 |
+| `PUT` y `DELETE /api/usuarios/{id}/activa` | Activar o desactivar una cuenta | Administrador | HU016 |
 | `POST /api/usuarios/{id}/enlace` | Entregar un enlace nuevo | Administrador | HU008 |
 | `GET /api/registro-cambios` | Ver el registro de cambios | Administrador | HU011 |
 | `POST /api/beneficiarios/inscribir` | Inscribir con su apoderado | Dirigentes y administrador | HU014 |
