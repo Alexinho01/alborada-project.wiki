@@ -4,7 +4,7 @@
 
 | ID | Título | Descripción| Estado | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| **HU001** | Gestión de Cobros | Generación automática de deudas mensuales. Se divide en HU017 a HU021 y HU023. | `In progress` | [#1](https://github.com/Alexinho01/alborada-project/issues/1) |
+| **HU001** | Gestión de Cobros | Generación automática de deudas mensuales. Se divide en HU017 a HU021 y HU023. | `Done` | [#1](https://github.com/Alexinho01/alborada-project/issues/1) |
 | **HU002** | Estado de Deuda | Consulta de Estado Beneficiario/a | `Done` | [#2](https://github.com/Alexinho01/alborada-project/issues/2) |
 | **HU003** | Acceso a Información | Acceso a Información de Beneficiarios | `Backlog` | [#3](https://github.com/Alexinho01/alborada-project/issues/3) |
 | **HU004** | Pago de deudas | Pago de deudas asociadas a beneficiario | `Backlog` | [#4](https://github.com/Alexinho01/alborada-project/issues/4) |
@@ -26,7 +26,7 @@
 | **HU020** | Valores del Año | Cambiar el valor de la cuota y la credencial. | `Done` | [#20](https://github.com/Alexinho01/alborada-project/issues/20) |
 | **HU021** | Lista de Atrasados | Quién debe y cuánto, según el rol. | `Done` | [#21](https://github.com/Alexinho01/alborada-project/issues/21) |
 | **HU022** | Corrección de Cobros Extraordinarios | Corregir o anular un cobro hecho a una unidad o al grupo. | `Done` | [#22](https://github.com/Alexinho01/alborada-project/issues/22) |
-| **HU023** | Cambio de la Credencial Fuera de Abril | El administrador propone el valor y lo confirman el Tesorero y el Responsable de Grupo. | `In progress` | [#23](https://github.com/Alexinho01/alborada-project/issues/23) |
+| **HU023** | Cambio de la Credencial Fuera de Abril | La reemplazó la HU028. | `Done` | [#23](https://github.com/Alexinho01/alborada-project/issues/23) |
 | **HU024** | Inicio, Pagos y Perfil del Apoderado | Ver en una sola parte si está al día, qué debe y qué pagó. | `Done` | [#24](https://github.com/Alexinho01/alborada-project/issues/24) |
 | **HU025** | Noticias del Grupo y las Unidades | Informar a las familias de una unidad o de todo el grupo. | `Done` | [#25](https://github.com/Alexinho01/alborada-project/issues/25) |
 | **HU026** | Inicio del Tesorero | Ver el dinero del grupo, de formación y de cada unidad al entrar. | `Done` | [#26](https://github.com/Alexinho01/alborada-project/issues/26) |
@@ -49,6 +49,10 @@
 | **HU043** | Desglose del Campamento | El apoderado ve por qué cuesta lo que cuesta. | `Done` | [#43](https://github.com/Alexinho01/alborada-project/issues/43) |
 | **HU044** | Gastos de un Campamento | Compara lo previsto, lo juntado y lo gastado. | `Done` | [#44](https://github.com/Alexinho01/alborada-project/issues/44) |
 | **HU045** | Dirigentes de la Unidad | El inicio muestra quiénes son los dirigentes de la unidad y su cargo. | `Done` | [#45](https://github.com/Alexinho01/alborada-project/issues/45) |
+| **HU046** | Pedido de Receso o Retiro | El Responsable de Unidad avisa quién deja de venir y desde cuándo. | `In progress` | [#46](https://github.com/Alexinho01/alborada-project/issues/46) |
+| **HU047** | Confirmación del Receso o Retiro | El tesorero lo confirma y deja de cobrarse. | `In progress` | [#47](https://github.com/Alexinho01/alborada-project/issues/47) |
+| **HU048** | Vuelta al Grupo | Quien vuelve recupera sus datos y no paga los meses en que no vino. | `In progress` | [#48](https://github.com/Alexinho01/alborada-project/issues/48) |
+| **HU049** | Cambio de Unidad | La unidad siguiente recibe a la persona con sus datos. | `In progress` | [#49](https://github.com/Alexinho01/alborada-project/issues/49) |
 
 
 ## 2. Diagramas de Secuencia
@@ -227,21 +231,37 @@ graph TD
     D --> G[Queda en el registro de cambios]
 ```
 
-### 3.7 Receso o Retiro (etapa 4)
+### 3.7 Receso, Retiro y Vuelta (HU046 a HU048)
 
 ``` mermaid
 graph TD
-    A[El Responsable de Unidad pide el receso desde una fecha] --> B[Confirma en dos pasos]
-    B --> C[El tesorero lo confirma]
-    C --> D[La persona queda inactiva desde la fecha pedida]
-    D --> E["Se perdonan sus cuotas pendientes *"]
-    E --> F[No se crean más cuotas]
-    F --> G{"¿Vuelve?"}
-    G -- "Sí" --> H["Se activa y paga según la regla del día 15 *"]
-    G -- No --> I[Su historial se conserva]
+    A[El Responsable de Unidad elige receso, retiro o vuelta] --> B[Indica desde qué fecha]
+    B --> C[El sistema muestra lo que va a pasar]
+    C --> D[Escribe el nombre de la persona para confirmar]
+    D --> E{"¿El tesorero lo confirma?"}
+    E -- No --> F[Escribe el motivo y todo sigue igual]
+    E -- "Sí" --> G{"¿Ya llegó la fecha?"}
+    G -- No --> H[Queda anotado hasta ese día]
+    H --> I
+    G -- "Sí" --> I{"¿Qué se pidió?"}
+    I -- Receso --> J[No participa y no se le cobran cuotas]
+    I -- Retiro --> K[Además, su saldo queda para el grupo]
+    I -- Vuelta --> L[Participa y se le cobra desde que vuelve]
 ```
 
-### 3.8 Rendición de Compras (HU037, HU038)
+### 3.8 Cambio de Unidad (HU049)
+
+``` mermaid
+graph TD
+    A[El Responsable pide el cambio a la unidad siguiente] --> B[La unidad nueva ve nombre, edad y unidad de origen]
+    B --> C{"¿La recibe?"}
+    C -- No --> D[Escribe el motivo y la persona sigue en su unidad]
+    C -- "Sí" --> E[La persona pasa con sus datos]
+    E --> F[La unidad nueva le pone patrulla y etapa]
+    E --> G[Lo ya pagado se queda en la unidad anterior]
+```
+
+### 3.9 Rendición de Compras (HU037, HU038)
 
 ``` mermaid
 graph TD
@@ -254,7 +274,7 @@ graph TD
     G --> H[Registra la transferencia y se descuenta del saldo de la unidad]
 ```
 
-### 3.9 Publicación de un Aviso (HU025, HU032)
+### 3.10 Publicación de un Aviso (HU025, HU032)
 
 ```mermaid
 flowchart TD
@@ -270,7 +290,7 @@ flowchart TD
     G --> I[Queda en el registro de cambios]
 ```
 
-### 3.10 Ingreso de un Evento (HU035, HU036)
+### 3.11 Ingreso de un Evento (HU035, HU036)
 
 ```mermaid
 flowchart TD
@@ -287,7 +307,7 @@ flowchart TD
     H --> I[Queda en el registro de cambios]
 ```
 
-### 3.11 Campamento (HU041 a HU044)
+### 3.12 Campamento (HU041 a HU044)
 
 ```mermaid
 flowchart TD

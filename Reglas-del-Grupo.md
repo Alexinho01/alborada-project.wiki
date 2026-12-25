@@ -167,11 +167,22 @@ Los dos funcionan igual. La persona queda inactiva y nunca se borra.
 - Las cuotas pendientes se perdonan y quedan en el historial \*.
 - La credencial no se perdona. Si la persona vuelve ese año, la debe pagar.
 - Las cuotas pagadas por adelantado no se devuelven \*.
+- No se pregunta la razón, porque puede ser algo de salud o de la familia.
+- Si la persona tiene pagos de un campamento, el sistema avisa y no lo impide.
+- Hay un solo pedido a la vez por persona. El Responsable de Unidad lo puede cancelar mientras espera.
+
+La diferencia está en el saldo de beneficios: en un receso se guarda, y en un retiro queda para el grupo.
+
+### 4.1 Vuelta
+
+- La pide el Responsable de Unidad y la confirma el tesorero. También sirve para quien se retiró.
+- Los meses en que no participó no se cobran.
 - Al volver se aplica la regla del día 15 \*.
+- Si no tiene la credencial de la temporada, la debe pagar.
 
 ## 5. Cambio de unidad
 
-Solo se puede pasar a la unidad siguiente, y un dirigente de esa unidad debe aceptar.
+Solo se puede pasar a la unidad siguiente. Lo pide el Responsable de la unidad actual y lo acepta el Responsable de la nueva. Los dirigentes de grupo y el administrador también pueden pedir o aceptar.
 
 ```mermaid
 graph LR
@@ -182,7 +193,10 @@ graph LR
     P --> C[Caminantes]
 ```
 
-Lo que ya se pagó se queda en la unidad anterior.
+- Lo que ya se pagó se queda en la unidad anterior \*. Lo que se pague después cuenta para la nueva.
+- Antes de aceptar, la unidad nueva ve solo el nombre, la edad y la unidad de donde viene.
+- Al aceptar, la persona sale de su patrulla y queda sin etapa. La unidad nueva le pone las suyas.
+- Sus datos, su asistencia y sus pagos la acompañan.
 
 ## 6. Dinero de la unidad
 

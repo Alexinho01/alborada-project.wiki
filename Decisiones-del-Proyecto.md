@@ -53,6 +53,9 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D49** | El pago de una credencial no se anula después de su temporada. | Quedaría vencida y no se podría volver a registrar. |
 | **D66** | El precio de un campamento lo calcula el sistema con sus costos y quiénes van. | Evita sacar la cuenta en una planilla y permite mostrarles el desglose a las familias. |
 | **D67** | El dinero de cada campamento se cuenta aparte del dinero del grupo. | Se ve si lo juntado alcanza para lo que se debe pagar. |
+| **D68** | Los recesos, retiros, vueltas y cambios de unidad van en una sola tabla. | Los cuatro son un pedido que alguien responde, con una fecha y un estado. |
+| **D69** | No se pregunta la razón de un receso, y el registro no guarda el motivo de un rechazo. | Puede ser un tema de salud o de la familia. |
+| **D70** | Los dirigentes saben si un beneficiario tiene saldo, pero no cuánto. | El monto lo necesitan solo el tesorero, el administrador y sus apoderados. |
 
 ## 4. Receso y dinero de la unidad
 

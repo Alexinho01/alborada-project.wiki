@@ -37,7 +37,7 @@ El sistema se construye por etapas. En cada una se hace primero el backend y des
 | 1 | Cuentas, inicio de sesión, roles y registro de cambios | HU006 a HU012, HU016 | Entrada, contraseña, cambio de rol, cuentas y registro de cambios listos. Falta el correo. |
 | 2 | Beneficiarios y apoderados | HU013 a HU015 | Inscripción y segundo apoderado listos. Falta la autorización de datos. |
 | 3 | Cuotas, credencial, pagos y atrasados | HU001, HU002, HU005, HU017 a HU024, HU026 a HU028 | Backend y pantallas del apoderado y del tesorero listos. Lista de atrasados lista. |
-| 4 | Receso, retiro y cambio de unidad | Por crear | Pendiente |
+| 4 | Receso, retiro y cambio de unidad | HU046 a HU049 | En desarrollo |
 | 5 | Vista del dirigente y ficha médica | HU003, HU033, HU034, HU045 | Lista y asistencia de la unidad listas. Ficha médica pendiente. |
 | 6 | Dinero de la unidad, beneficios, rendiciones y campamentos | HU029 a HU031, HU037 a HU044 | Beneficios listos. Rendiciones, gastos y solicitudes listos. Campamentos listos. |
 | 7 | Eventos y avisos | HU025, HU032, HU035, HU036 | Avisos, calendario y rol del comité listos. |
