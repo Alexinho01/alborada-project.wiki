@@ -86,6 +86,7 @@ El sistema todavía no los considera \*.
 
 - El tesorero anota cada costo, como los buses, el camión y la estadía, y elige quiénes van.
 - El precio sale de dividir los costos entre los que pagan. Sube a la centena siguiente.
+- Las fechas salen del evento del calendario. Si el evento se mueve, el campamento también.
 - Pagan los beneficiarios y los apoderados que van. Los dirigentes en general no pagan.
 - El camión se divide solo entre los beneficiarios.
 - La estadía de los dirigentes se divide entre los beneficiarios y apoderados que van.
