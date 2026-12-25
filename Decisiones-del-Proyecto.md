@@ -94,3 +94,5 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D40** | Hibernate actualiza las tablas mientras no haya datos reales. | Es más rápido al comenzar. Se volverá a evaluar antes de guardar datos reales. | Flyway, por ahora |
 | **D41** | El correo se enviará con Brevo, usando SMTP común. | El dominio del grupo ya estaba registrado ahí, y se puede cambiar de servicio sin tocar el código. | La cuenta de correo de una persona |
 | **D42** | Las fechas de cobro usan la hora de Chile. | El servidor puede estar en otro país. | |
+| **D64** | Las boletas se guardan en la base de datos, en una tabla aparte. | Un solo respaldo guarda todo, y las listas no cargan los archivos. | Una carpeta del servidor o un servicio en la nube |
+| **D65** | Las compras de las unidades y los gastos del grupo y de formación van en una misma tabla. | Guardan los mismos datos y solo cambia de dónde sale el dinero. | Una tabla para cada tipo |
