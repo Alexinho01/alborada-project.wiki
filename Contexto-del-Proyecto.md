@@ -106,6 +106,14 @@ erDiagram
     usuarios ||--o{ pagos : registra
     usuarios ||--o{ enlaces_acceso : recibe
     usuarios |o--o{ registro_cambios : genera
+    usuarios ||--o{ noticias : publica
+    unidades |o--o{ noticias : recibe
+    unidades ||--o{ patrullas : tiene
+    patrullas |o--o{ beneficiarios : agrupa
+    unidades ||--o{ reuniones : hace
+    reuniones ||--o{ asistencias : anota
+    beneficiarios ||--o{ asistencias : tiene
+    unidades |o--o{ eventos : organiza
 
     unidades {
         bigint id PK
@@ -129,6 +137,49 @@ erDiagram
         varchar direccion
         boolean activo
         bigint unidad_id FK
+        bigint patrulla_id FK
+        text etapa
+        text contacto_nombre
+        varchar contacto_telefono
+        boolean ficha_medica
+        boolean autoriza_imagen
+    }
+    patrullas {
+        bigint id PK
+        text nombre
+        varchar color
+        bigint unidad_id FK
+    }
+    reuniones {
+        bigint id PK
+        date fecha
+        boolean hubo_actividad
+        bigint unidad_id FK
+    }
+    asistencias {
+        bigint id PK
+        varchar marca
+        bigint reunion_id FK
+        bigint beneficiario_id FK
+    }
+    eventos {
+        bigint id PK
+        text nombre
+        varchar tipo
+        date fecha
+        date fecha_fin
+        text encargado
+        integer valor
+        bigint unidad_id FK
+    }
+    noticias {
+        bigint id PK
+        text titulo
+        text texto
+        timestamp fecha
+        boolean eliminada
+        bigint unidad_id FK
+        bigint autor_id FK
     }
     deudas {
         bigint id PK
@@ -200,11 +251,17 @@ erDiagram
 | `unidades` | Las seis unidades del grupo |
 | `usuarios` | Las cuentas de todas las personas que entran al sistema |
 | `roles` y `usuarios_roles` | Los roles y quién los tiene |
-| `beneficiarios` | Los datos de cada beneficiario |
+| `beneficiarios` | Los datos de cada beneficiario, su etapa, su contacto de emergencia y si entregó sus papeles |
 | `beneficiarios_apoderados` | Quién es apoderado de quién |
 | `deudas` | Cuotas, credenciales y cobros extraordinarios. Cada deuda es de un beneficiario o de un usuario, nunca de los dos |
 | `pagos` | Los pagos registrados |
 | `cobros` | Los cobros extraordinarios. La unidad queda vacía si es para todo el grupo |
+| `movimientos_saldo` | Lo que cada beneficiario juntó al vender y en qué lo usó |
+| `noticias` | Los avisos. La unidad queda vacía si es para todo el grupo |
+| `patrullas` | Las patrullas de Guías y Scouts |
+| `reuniones` | Los días de cada unidad, con o sin actividad |
+| `asistencias` | Si cada beneficiario vino, faltó o justificó en una reunión |
+| `eventos` | El calendario. La unidad queda vacía si es de todo el grupo |
 | `valores` | El valor de la cuota y la credencial, y desde cuándo rige |
 | `enlaces_acceso` | Los enlaces para crear la contraseña |
 | `registro_cambios` | Quién hizo cada cambio y cuándo |

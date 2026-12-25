@@ -47,7 +47,7 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `GET /api/credenciales/posibles` | Ver a qué apoderados se les puede agregar la credencial | Tesorero y administrador | HU027 |
 | `GET /api/beneficiarios` | Ver los beneficiarios que permite el rol | Con sesión | HU002 |
 | `GET /api/beneficiarios/{id}` | Ver los datos y apoderados de un beneficiario | Según el rol | HU003 |
-| `GET /api/unidades` | Ver la lista de unidades | Con sesión | HU014 |
+| `GET /api/unidades` | Ver la lista de unidades | Con sesión, salvo el comité | HU014 |
 | `GET /api/beneficiarios/{id}/deudas` | Ver las deudas de un beneficiario | Según el rol, salvo Asistente de Unidad | HU002 |
 | `GET /api/atrasados` | Ver quién tiene deudas atrasadas | Tesorero, administrador, responsables y Asistente de Grupo | HU021 |
 | `POST /api/cobros` | Cobrar a una unidad o a todo el grupo | Tesorero y administrador | HU005 |
@@ -71,6 +71,16 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `POST /api/noticias` | Publicar un aviso | Dirigentes, tesorero y administrador | HU025 |
 | `PUT /api/noticias/{id}` | Corregir el título y el texto | Quien lo publicó | HU025 |
 | `DELETE /api/noticias/{id}` | Quitar un aviso | Quien lo publicó o el administrador | HU025 |
+| `GET /api/lista` | Ver la lista de la unidad con patrulla, etapa, papeles y contacto | Dirigentes y administrador | HU033 |
+| `PUT /api/beneficiarios/{id}/progresion` | Cambiar patrulla, etapa y papeles entregados | Dirigentes de la unidad y administrador | HU033 |
+| `PUT /api/beneficiarios/{id}/contacto` | Cambiar el contacto de emergencia | Dirigentes de la unidad y administrador | HU033 |
+| `GET /api/patrullas` | Ver las patrullas | Dirigentes y administrador | HU033 |
+| `POST`, `PUT` y `DELETE /api/patrullas` | Crear, corregir o quitar una patrulla sin integrantes | Dirigentes de la unidad y administrador | HU033 |
+| `GET /api/asistencia` | Ver la asistencia de un período | Dirigentes y administrador | HU034 |
+| `PUT /api/asistencia/{fecha}` | Pasar o corregir la lista de un día | Dirigentes de la unidad | HU034 |
+| `GET /api/eventos` | Ver el calendario | Con sesión, según su rol | HU035 |
+| `POST`, `PUT` y `DELETE /api/eventos` | Ingresar, corregir o quitar un evento | Dirigentes en su unidad. Los del grupo: dirigentes de grupo, tesorero y comité. Todos: administrador | HU035 |
+| `PUT` y `DELETE /api/usuarios/{id}/comite` | Dar o quitar el rol del comité | Administrador | HU036 |
 | `GET /api/credenciales` | Ver las credenciales de dirigentes y apoderados | Tesorero y administrador | HU017 |
 | `POST /api/credenciales` | Agregar una credencial | Tesorero y administrador | HU017 |
 | `GET /api/pagos` | Ver el historial de pagos | Tesorero y administrador | HU018 |
