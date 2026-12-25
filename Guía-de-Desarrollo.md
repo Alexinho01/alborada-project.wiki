@@ -42,6 +42,7 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `POST /api/beneficiarios/inscribir` | Inscribir con el nombre del beneficiario y los datos de su apoderado | Dirigentes y administrador | HU014, HU050 |
 | `POST /api/beneficiarios/{id}/apoderados` | Agregar al segundo apoderado | Dirigentes de la unidad y administrador | HU015 |
 | `DELETE /api/beneficiarios/{id}/apoderados/{apoderadoId}` | Quitar a un apoderado | Dirigentes de la unidad y administrador | HU015 |
+| `GET` y `PUT /api/mis-datos` | Ver, completar y corregir sus propios datos y los de sus beneficiarios | Apoderado | HU051 |
 | `GET /api/valores` | Ver los valores de cada año | Tesorero, administrador y Responsable de Grupo | HU020 |
 | `POST /api/valores` | Cambiar un valor | Tesorero y administrador | HU020 |
 | `POST /api/valores/credencial` | Cambiar el valor de la credencial de esta temporada | Tesorero y administrador | HU028 |

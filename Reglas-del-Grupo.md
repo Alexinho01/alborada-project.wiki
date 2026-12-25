@@ -219,8 +219,11 @@ El receso, el retiro y el cambio de unidad se confirman en dos pasos. Primero el
 ## 8. Privacidad
 
 - Se guardan solo los datos que el grupo necesita.
-- Del beneficiario: nombre, RUT, fecha de nacimiento, unidad y dirección. La dirección es opcional.
-- Del apoderado: nombre y correo o teléfono.
+- Del beneficiario: nombre, RUT, fecha de nacimiento, unidad, nacionalidad, género, nombre social y dirección. El nombre social y la dirección son opcionales.
+- Del apoderado: nombre, RUT y correo o teléfono.
+- La nacionalidad, el género, el nombre social y el RUT del apoderado los piden los formularios de la Asociación.
+- La familia completa sus datos la primera vez que entra y no puede usar el resto del sistema hasta terminar. Después los corrige cuando quiera.
+- Para cambiar el celular o el correo de la cuenta se pide la contraseña, porque con ellos se entra.
 - El apoderado autoriza el uso de los datos. Se guardan la fecha y el texto que aceptó \*.
 - La autorización para enviar avisos por WhatsApp se pide por separado.
 - Del contacto de emergencia: nombre y teléfono, para llamar si pasa algo en una actividad.

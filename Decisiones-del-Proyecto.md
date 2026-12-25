@@ -105,5 +105,7 @@ Cada decisión dice qué se eligió y por qué. Las reglas completas están en [
 | **D74** | La ficha médica usa las mismas preguntas y el mismo formato de la Asociación. | La lee personal de salud y la Asociación pide su propio formulario. | Una ficha con preguntas propias |
 | **D75** | La ficha, la firma y los documentos de salud se guardan cifrados. | Son los datos más delicados del sistema. | Guardarlos como el resto de los datos |
 | **D76** | Los papeles se llenan en el sistema y además se entregan impresos. | El grupo debe llevarlos en físico a cada actividad. | Tenerlos solo en el sistema |
+| **D77** | El bloqueo por datos incompletos se revisa en el servidor, en cada consulta del apoderado. | Ocultar las páginas no alcanza para proteger los datos. | Revisarlo solo en la pantalla |
+| **D78** | Si un RUT ya está inscrito, el sistema avisa sin decir de quién es. El RUT del apoderado no se compara con otras cuentas. | Nadie debe averiguar quién tiene cuenta. | Mostrar el nombre de la otra persona |
 | **D64** | Las boletas se guardan en la base de datos, en una tabla aparte. | Un solo respaldo guarda todo, y las listas no cargan los archivos. | Una carpeta del servidor o un servicio en la nube |
 | **D65** | Las compras de las unidades y los gastos del grupo y de formación van en una misma tabla. | Guardan los mismos datos y solo cambia de dónde sale el dinero. | Una tabla para cada tipo |

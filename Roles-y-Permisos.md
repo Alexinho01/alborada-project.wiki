@@ -27,6 +27,7 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Confirmar un receso, un retiro o una vuelta | Sí | Sí | No | No | No | No |
 | Pedir un cambio de unidad | Sí | No | Sí | Su unidad | No | No |
 | Aceptar un cambio de unidad | Sí | No | Sí | Hacia su unidad | No | No |
+| Completar y corregir los datos de la familia | No | No | No | No | No | Los suyos y los de sus beneficiarios |
 | Agregar o quitar al segundo apoderado | Sí | No | No | Su unidad | Su unidad | No |
 | Cambiar valores y crear cobros | Sí | Sí | No | No | No | No |
 | Cambiar el valor de la credencial fuera de abril | Sí | Sí | No | No | No | No |

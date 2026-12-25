@@ -54,7 +54,7 @@
 | **HU048** | Vuelta al Grupo | Quien vuelve recupera sus datos y no paga los meses en que no vino. | `Done` | [#48](https://github.com/Alexinho01/alborada-project/issues/48) |
 | **HU049** | Cambio de Unidad | La unidad siguiente recibe a la persona con sus datos. | `Done` | [#49](https://github.com/Alexinho01/alborada-project/issues/49) |
 | **HU050** | Inscripción Corta | El dirigente inscribe con pocos datos y la familia completa el resto. | `In review` | [#50](https://github.com/Alexinho01/alborada-project/issues/50) |
-| **HU051** | Datos de Entrada de la Familia | El apoderado completa y corrige sus datos y los de su beneficiario. | `Backlog` | [#51](https://github.com/Alexinho01/alborada-project/issues/51) |
+| **HU051** | Datos de Entrada de la Familia | El apoderado completa y corrige sus datos y los de su beneficiario. | `In review` | [#51](https://github.com/Alexinho01/alborada-project/issues/51) |
 | **HU052** | Crear una Actividad por Pasos | Cuatro preguntas para crear una actividad. | `Backlog` | [#52](https://github.com/Alexinho01/alborada-project/issues/52) |
 | **HU053** | Confirmación de Actividades de Grupo | El grupo y el comité se ponen de acuerdo antes de avisar a las familias. | `Backlog` | [#53](https://github.com/Alexinho01/alborada-project/issues/53) |
 | **HU054** | Respuesta a una Actividad | La familia dice si va o no va. | `Backlog` | [#54](https://github.com/Alexinho01/alborada-project/issues/54) |
@@ -364,3 +364,21 @@ flowchart TD
     E --> D
     D -->|Sí| F[Las familias la ven]
 ```
+
+### 3.15 Datos de Entrada de la Familia (HU051)
+
+``` mermaid
+graph TD
+    A[El apoderado entra al sistema] --> B{"¿Faltan datos suyos o de sus beneficiarios?"}
+    B -- No --> C[Ve el inicio]
+    B -- "Sí" --> D[Completa solo lo que falta]
+    D --> E{"¿Cambió su celular o su correo?"}
+    E -- "Sí" --> F[Escribe su contraseña]
+    F --> G{"¿Es correcta?"}
+    G -- No --> F
+    G -- "Sí" --> H[Se guarda todo junto]
+    E -- No --> H
+    H --> C
+```
+
+Después de 5 contraseñas equivocadas, la cuenta se bloquea 15 minutos, igual que al entrar. Si más adelante inscriben a otro beneficiario suyo, el sistema le pide solo esos datos. Los puede corregir cuando quiera en Mi perfil.
