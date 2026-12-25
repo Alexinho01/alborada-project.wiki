@@ -44,6 +44,8 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Pasar la lista | No | No | No | Su unidad | Su unidad | No |
 | Subir compras con su boleta | No | No | No | Su unidad | Su unidad | No |
 | Elegir al tesorero de unidad | No | No | No | Su unidad | No | No |
+| Pedir más dinero para la unidad | No | No | No | Su unidad | No | No |
+| Aceptar o rechazar solicitudes de dinero | Sí | Sí | No | No | No | No |
 | Ver el dinero de la unidad | Todas | Todas | No | Su unidad | No | No |
 | Revisar rendiciones y registrar la transferencia | Sí | Sí | No | No | No | No |
 | Anotar y anular gastos del grupo y de formación | Sí | Sí | No | No | No | No |

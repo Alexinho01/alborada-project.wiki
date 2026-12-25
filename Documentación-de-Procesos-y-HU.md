@@ -42,7 +42,7 @@
 | **HU036** | Rol del Comité de Apoderados | Permite ingresar actividades de grupo sin ver datos de otras familias. | `In review` | [#36](https://github.com/Alexinho01/alborada-project/issues/36) |
 | **HU037** | Rendición de Compras | El dirigente sube cada compra con su boleta. | `In review` | [#37](https://github.com/Alexinho01/alborada-project/issues/37) |
 | **HU038** | Revisión de Rendiciones | El tesorero revisa las compras y registra la devolución. | `In review` | [#38](https://github.com/Alexinho01/alborada-project/issues/38) |
-| **HU039** | Solicitud para Gastar Más | La unidad pide dinero antes de gastar más de lo que tiene. | `In progress` | [#39](https://github.com/Alexinho01/alborada-project/issues/39) |
+| **HU039** | Solicitud para Gastar Más | La unidad pide dinero antes de gastar más de lo que tiene. | `In review` | [#39](https://github.com/Alexinho01/alborada-project/issues/39) |
 | **HU040** | Gastos del Grupo y de Formación | El tesorero anota cada gasto con su boleta. | `In review` | [#40](https://github.com/Alexinho01/alborada-project/issues/40) |
 | **HU041** | Creación de un Campamento | El tesorero anota los costos y el sistema calcula el precio. | `Ready` | [#41](https://github.com/Alexinho01/alborada-project/issues/41) |
 | **HU042** | Abonos de un Campamento | Las familias pagan en varias veces. | `Ready` | [#42](https://github.com/Alexinho01/alborada-project/issues/42) |

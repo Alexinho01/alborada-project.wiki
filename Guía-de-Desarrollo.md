@@ -91,6 +91,10 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `GET /api/rendiciones/{unidadId}/{mes}` | Ver la rendición de una unidad | Tesorero y administrador | HU038 |
 | `PUT /api/gastos/{id}/revision` | Aceptar o rechazar una compra | Tesorero y administrador | HU038 |
 | `POST /api/rendiciones/{unidadId}/{mes}/transferencia` | Registrar la transferencia y cerrar el mes | Tesorero y administrador | HU038 |
+| `POST /api/solicitudes` | Pedir más dinero | Responsable de Unidad | HU039 |
+| `GET /api/solicitudes/unidad` | Ver las solicitudes de la unidad | Responsable de Unidad | HU039 |
+| `GET /api/solicitudes` | Ver las solicitudes de todas las unidades | Tesorero y administrador | HU039 |
+| `PUT /api/solicitudes/{id}/respuesta` | Aceptar o rechazar una solicitud | Tesorero y administrador | HU039 |
 | `GET /api/gastos` | Ver los gastos del grupo y de formación | Tesorero y administrador | HU040 |
 | `POST /api/gastos` | Anotar un gasto con su boleta | Tesorero y administrador | HU040 |
 | `POST /api/gastos/{id}/anular` | Anular un gasto con su motivo | Tesorero y administrador | HU040 |

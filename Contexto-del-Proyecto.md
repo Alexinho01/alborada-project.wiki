@@ -118,6 +118,8 @@ erDiagram
     usuarios ||--o{ gastos : sube
     gastos ||--|| boletas : tiene
     unidades ||--o{ transferencias : recibe
+    unidades ||--o{ solicitudes : pide
+    usuarios ||--o{ solicitudes : envía
     transferencias |o--o{ gastos : devuelve
     cobros |o--o{ gastos : "tiene gastos"
     usuarios |o--o{ unidades : "es tesorero de unidad"
@@ -251,6 +253,17 @@ erDiagram
         bytea archivo
         bigint gasto_id FK
     }
+    solicitudes {
+        bigint id PK
+        bigint monto
+        text motivo
+        varchar estado
+        date fecha
+        bigint aporte
+        text respuesta
+        bigint unidad_id FK
+        bigint usuario_id FK
+    }
     transferencias {
         bigint id PK
         varchar mes
@@ -301,6 +314,7 @@ erDiagram
 | `eventos` | El calendario. La unidad queda vacía si es de todo el grupo |
 | `gastos` | Las compras de las unidades y los gastos del grupo y de formación |
 | `boletas` | La foto o el PDF de cada boleta |
+| `solicitudes` | Lo que una unidad pide para gastar más, la respuesta y cuánto puso el grupo |
 | `transferencias` | Lo que se devolvió a cada unidad, una vez por mes |
 | `valores` | El valor de la cuota y la credencial, y desde cuándo rige |
 | `enlaces_acceso` | Los enlaces para crear la contraseña |
