@@ -164,7 +164,9 @@ graph TD
     B -- "Sí" --> C{"¿Ese apoderado ya tiene un beneficiario con ese nombre?"}
     C -- "Sí" --> X
     C -- No --> D{"¿El apoderado ya tiene cuenta?"}
-    D -- "Sí" --> E[Se usa la misma cuenta]
+    D -- "Sí" --> N{"¿El nombre coincide con el de la cuenta?"}
+    N -- "Sí" --> E[Se usa la misma cuenta]
+    N -- No --> X
     D -- No --> F[Se crea la cuenta y su enlace]
     E --> G[Se guarda el beneficiario con su apoderado]
     F --> G
