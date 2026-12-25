@@ -74,8 +74,10 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `PUT /api/noticias/{id}` | Corregir el título y el texto | Quien lo publicó | HU025 |
 | `DELETE /api/noticias/{id}` | Quitar un aviso | Quien lo publicó o el administrador | HU025 |
 | `GET /api/lista` | Ver la lista de la unidad con patrulla, etapa, papeles y contacto | Dirigentes y administrador | HU033 |
+| `PUT /api/beneficiarios/{id}` | Corregir nombre, RUT, fecha de nacimiento y dirección | Dirigentes de la unidad, dirigentes de grupo y administrador | HU013 |
 | `PUT /api/beneficiarios/{id}/progresion` | Cambiar patrulla, etapa y papeles entregados | Dirigentes de la unidad y administrador | HU033 |
 | `PUT /api/beneficiarios/{id}/contacto` | Cambiar el contacto de emergencia | Dirigentes de la unidad y administrador | HU033 |
+| `GET /api/unidad/dirigentes` | Ver quiénes son los dirigentes de la unidad | Dirigentes de la unidad | HU045 |
 | `GET /api/patrullas` | Ver las patrullas | Dirigentes y administrador | HU033 |
 | `POST`, `PUT` y `DELETE /api/patrullas` | Crear, corregir o quitar una patrulla sin integrantes | Dirigentes de la unidad y administrador | HU033 |
 | `GET /api/asistencia` | Ver la asistencia de un período | Dirigentes y administrador | HU034 |
@@ -111,6 +113,7 @@ El código está en `src/main/java/com/test/alboradaproject/`.
 | `POST /api/credenciales` | Agregar una credencial | Tesorero y administrador | HU017 |
 | `GET /api/pagos` | Ver el historial de pagos | Tesorero y administrador | HU018 |
 | `POST /api/pagos` | Registrar un pago | Tesorero y administrador | HU018 |
+| `GET /api/pagos/anulados` | Ver los pagos anulados, de 50 en 50 | Tesorero y administrador | HU019 |
 | `POST /api/pagos/{id}/anular` | Anular un pago con su motivo | Tesorero y administrador | HU019 |
 
 Después de entrar o salir, el frontend debe llamar a `GET /api/sesion` antes de enviar otro cambio. Esa llamada renueva la protección CSRF. Sin ella, el servidor responde 403.

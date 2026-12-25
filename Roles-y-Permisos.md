@@ -22,6 +22,7 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Crear cuentas y entregar un segundo enlace | Sí | No | No | No | No | No |
 | Ver el registro de cambios | Sí | No | No | No | No | No |
 | Inscribir beneficiarios | Sí | No | Sí | Su unidad | Su unidad | No |
+| Corregir los datos de un beneficiario | Sí | No | Sí | Su unidad | Su unidad | No |
 | Agregar o quitar al segundo apoderado | Sí | No | No | Su unidad | Su unidad | No |
 | Cambiar valores y crear cobros | Sí | Sí | No | No | No | No |
 | Cambiar el valor de la credencial fuera de abril | Sí | Sí | No | No | No | No |
@@ -29,6 +30,7 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Crear beneficios y anotar ventas | Sí | Sí | No | No | No | No |
 | Ver el saldo de un beneficiario | Sí | Sí | No | No | No | Los de sus beneficiarios |
 | Registrar y anular pagos | Sí | Sí | No | No | No | No |
+| Ver los pagos anulados | Sí | Sí | No | No | No | No |
 | Ver deudas | Todas | Todas | Todas | Su unidad | Solo la credencial | Las de sus beneficiarios |
 | Ver su propia credencial | Sí | Sí | Sí | Sí | Sí | Sí |
 | Corregir y anular cobros extraordinarios | Sí | Sí | No | No | No | No |
@@ -41,6 +43,7 @@ Una persona puede tener varios roles, por ejemplo dirigente y apoderado. Arriba 
 | Ver patrulla, etapa, papeles y contacto de emergencia | Sí | No | Sí | Su unidad | Su unidad | No |
 | Cambiar patrulla, etapa, papeles y contacto | Sí | No | No | Su unidad | Su unidad | No |
 | Ver la asistencia | Sí | No | Sí | Su unidad | Su unidad | No |
+| Ver a los dirigentes de la unidad en el inicio | No | No | No | Su unidad | Su unidad | No |
 | Pasar la lista | No | No | No | Su unidad | Su unidad | No |
 | Subir compras con su boleta | No | No | No | Su unidad | Su unidad | No |
 | Elegir al tesorero de unidad | No | No | No | Su unidad | No | No |
