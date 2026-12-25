@@ -16,13 +16,13 @@
 | **HU010** | Cambio de Rol | Elegir con qué rol se trabaja. | `Done` | [#10](https://github.com/Alexinho01/alborada-project/issues/10) |
 | **HU011** | Registro de Cambios | Quién hizo cada cambio y cuándo. | `Done` | [#11](https://github.com/Alexinho01/alborada-project/issues/11) |
 | **HU012** | Envío de Enlace por Correo | El sistema envía el enlace al correo. | `Backlog` | [#12](https://github.com/Alexinho01/alborada-project/issues/12) |
-| **HU013** | Gestión de Beneficiarios y Apoderados | Beneficiarios de la unidad y sus apoderados. Se divide en HU014 y HU015. | `In review` | [#13](https://github.com/Alexinho01/alborada-project/issues/13) |
+| **HU013** | Gestión de Beneficiarios y Apoderados | Beneficiarios de la unidad y sus apoderados. Se divide en HU014 y HU015. | `Done` | [#13](https://github.com/Alexinho01/alborada-project/issues/13) |
 | **HU014** | Inscripción de Beneficiario | Inscribir al beneficiario con su apoderado. | `Done` | [#14](https://github.com/Alexinho01/alborada-project/issues/14) |
 | **HU015** | Segundo Apoderado | Agregar o quitar un segundo apoderado. | `Done` | [#15](https://github.com/Alexinho01/alborada-project/issues/15) |
 | **HU016** | Edición de Cuentas | Corregir datos, cambiar roles o desactivar una cuenta. | `Done` | [#16](https://github.com/Alexinho01/alborada-project/issues/16) |
 | **HU017** | Creación de Cuotas y Credencial | El sistema crea las cuotas de cada mes y la credencial de cada año. | `Done` | [#17](https://github.com/Alexinho01/alborada-project/issues/17) |
 | **HU018** | Registro de Pagos | El tesorero marca lo que recibió y el sistema suma. | `Done` | [#18](https://github.com/Alexinho01/alborada-project/issues/18) |
-| **HU019** | Anulación de Pagos | Corregir un pago mal registrado sin borrarlo. | `In review` | [#19](https://github.com/Alexinho01/alborada-project/issues/19) |
+| **HU019** | Anulación de Pagos | Corregir un pago mal registrado sin borrarlo. | `Done` | [#19](https://github.com/Alexinho01/alborada-project/issues/19) |
 | **HU020** | Valores del Año | Cambiar el valor de la cuota y la credencial. | `Done` | [#20](https://github.com/Alexinho01/alborada-project/issues/20) |
 | **HU021** | Lista de Atrasados | Quién debe y cuánto, según el rol. | `Done` | [#21](https://github.com/Alexinho01/alborada-project/issues/21) |
 | **HU022** | Corrección de Cobros Extraordinarios | Corregir o anular un cobro hecho a una unidad o al grupo. | `Done` | [#22](https://github.com/Alexinho01/alborada-project/issues/22) |
@@ -44,11 +44,11 @@
 | **HU038** | Revisión de Rendiciones | El tesorero revisa las compras y registra la devolución. | `Done` | [#38](https://github.com/Alexinho01/alborada-project/issues/38) |
 | **HU039** | Solicitud para Gastar Más | La unidad pide dinero antes de gastar más de lo que tiene. | `Done` | [#39](https://github.com/Alexinho01/alborada-project/issues/39) |
 | **HU040** | Gastos del Grupo y de Formación | El tesorero anota cada gasto con su boleta. | `Done` | [#40](https://github.com/Alexinho01/alborada-project/issues/40) |
-| **HU041** | Creación de un Campamento | El tesorero anota los costos y el sistema calcula el precio. | `In review` | [#41](https://github.com/Alexinho01/alborada-project/issues/41) |
-| **HU042** | Abonos de un Campamento | Las familias pagan en varias veces. | `In review` | [#42](https://github.com/Alexinho01/alborada-project/issues/42) |
-| **HU043** | Desglose del Campamento | El apoderado ve por qué cuesta lo que cuesta. | `In review` | [#43](https://github.com/Alexinho01/alborada-project/issues/43) |
-| **HU044** | Gastos de un Campamento | Compara lo previsto, lo juntado y lo gastado. | `In review` | [#44](https://github.com/Alexinho01/alborada-project/issues/44) |
-| **HU045** | Dirigentes de la Unidad | El inicio muestra quiénes son los dirigentes de la unidad y su cargo. | `In review` | [#45](https://github.com/Alexinho01/alborada-project/issues/45) |
+| **HU041** | Creación de un Campamento | El tesorero anota los costos y el sistema calcula el precio. | `Done` | [#41](https://github.com/Alexinho01/alborada-project/issues/41) |
+| **HU042** | Abonos de un Campamento | Las familias pagan en varias veces. | `Done` | [#42](https://github.com/Alexinho01/alborada-project/issues/42) |
+| **HU043** | Desglose del Campamento | El apoderado ve por qué cuesta lo que cuesta. | `Done` | [#43](https://github.com/Alexinho01/alborada-project/issues/43) |
+| **HU044** | Gastos de un Campamento | Compara lo previsto, lo juntado y lo gastado. | `Done` | [#44](https://github.com/Alexinho01/alborada-project/issues/44) |
+| **HU045** | Dirigentes de la Unidad | El inicio muestra quiénes son los dirigentes de la unidad y su cargo. | `Done` | [#45](https://github.com/Alexinho01/alborada-project/issues/45) |
 
 
 ## 2. Diagramas de Secuencia
